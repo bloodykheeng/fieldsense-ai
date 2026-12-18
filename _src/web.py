@@ -130,7 +130,7 @@ def shell(title: str, active: str, crumbs: list[str], user=MGMT, period="Quarter
         pw = seg_width(["Day", "Week", "Quarter", "Year"])
         rx -= pw + 20
         seg(s, rx, 16, ["Day", "Week", "Quarter", "Year"], period, h=36)
-        lab = {"Day": "Wed 30 Sep 2026", "Week": "W40 · 28 Sep – 2 Oct", "Quarter": f"{QUARTER} · {QUARTER_RANGE}",
+        lab = {"Day": "Wed 30 Sep 2026", "Month": "December 2026", "Week": "W40 · 28 Sep – 2 Oct", "Quarter": f"{QUARTER} · {QUARTER_RANGE}",
                "Year": "FY 2026 · Jan–Dec"}[period]
         lw = tw(lab, 13, 600) + 50
         rx -= lw + 12
@@ -280,107 +280,12 @@ def doc_thumb(s: SVG, x, y, w, h, kind, label, ok=True):
 
 # =====================================================================================
 def w00_sign_in():
-    s = SVG(W, H, "00 Sign in")
-    s.soft = True
-    s.rect(0, 0, W, H, fill="#F6F7F9", name="page background")
-    s.raw('<defs>'
-          '<radialGradient id="glowY"><stop offset="0" stop-color="#F18514" stop-opacity="0.22"/>'
-          '<stop offset="1" stop-color="#F18514" stop-opacity="0"/></radialGradient>'
-          '<radialGradient id="glowI"><stop offset="0" stop-color="#2C68B0" stop-opacity="0.35"/>'
-          '<stop offset="1" stop-color="#2C68B0" stop-opacity="0"/></radialGradient></defs>')
-    s.circle(260, 180, 520, fill="url(#glowY)", name="orange glow")
-    s.circle(1700, 940, 560, fill="url(#glowI)", name="blue glow")
-    with s.g("faint mark", opacity=0.05):
-        triangle(s, 1380, 60, 420)
-
-    wordmark(s, 64, 78, 26)
-    s.text(66, 102, "Field Force · by Nexa AI", 13, 400, MUTED)
-    with s.g("theme switch"):
-        s.circle(W - 84, 66, 22, fill=CARD, shadow=True)
-        s.icon("moon", W - 95, 55, 22, INK, 2)
-    s.link(W - 108, 42, 48, 48, "!theme")
-
-    # ---- floating product previews
-    with s.g("preview conversions", transform="rotate(-3 470 360)"):
-        x, y = 320, 290
-        s.rect(x, y, 300, 136, fill=CARD, rx=20, stroke=LINE)
-        s.text(x + 22, y + 32, "Q3 new customers (loans disbursed)", 13, 600, MUTED)
-        s.text(x + 22, y + 76, "786", 34, 700, INK)
-        s.icon("trendup", x + 130, y + 56, 18, GREEN, 2.4)
-        s.text(x + 152, y + 72, "+20%", 14, 700, GREEN_D)
-        sparkline(s, x + 22, y + 92, 256, 28, [9, 7, 3, 2, 2, 2, 2, 2, 3, 5, 11, 18, 26], GREEN)
-    with s.g("preview notification", transform="rotate(2 420 600)"):
-        x, y = 250, 540
-        s.rect(x, y, 350, 84, fill=CARD, rx=20, stroke=LINE)
-        s.circle(x + 40, y + 42, 20, fill=tint(GREEN, 0.15))
-        s.icon("check", x + 30, y + 32, 20, GREEN, 2.8)
-        s.text(x + 72, y + 36, "Lead created", 14.5, 700, INK)
-        s.text(x + 72, y + 58, "Aisha Nalubega · UGX 2M · by Sarah · 14:25", 12.5, 400, MUTED)
-    with s.g("preview plan kept", transform="rotate(3 1450 330)"):
-        x, y = 1310, 250
-        s.rect(x, y, 290, 150, fill=CARD, rx=20, stroke=LINE)
-        ring(s, x + 70, y + 75, 44, 10, 0.79, BRAND)
-        s.text(x + 70, y + 82, "79%", 18, 700, INK, anchor="middle")
-        s.text(x + 136, y + 64, "Prospect targets", 13, 600, MUTED)
-        s.text(x + 136, y + 88, "met this", 15, 700, INK)
-        s.text(x + 136, y + 108, "quarter", 15, 700, INK)
-    with s.g("preview live map", transform="rotate(-2 1500 640)"):
-        x, y = 1340, 540
-        s.rect(x, y, 320, 190, fill=CARD, rx=20, stroke=LINE)
-        m = StreetMap(s, x + 12, y + 12, 296, 118, seed=11, lake=False, dense=0.6)
-        for fx, fy, col in [(0.25, 0.4, GREEN), (0.5, 0.62, RED), (0.72, 0.35, BLUE)]:
-            map_pin(s, *m.P(fx, fy), col, None, 0.8)
-        agent_dot(s, *m.P(0.6, 0.3), "SN", GREEN)
-        s.text(x + 18, y + 158, "Sarah Namuli", 14, 700, INK)
-        s.text(x + 18, y + 177, "Prospecting · Kiwatule market · 32/50", 12, 400, MUTED)
-
-    # ---- the card
-    cw, ch = 480, 640
-    cx, cy = (W - cw) / 2, 200
-    s.rect(cx, cy, cw, ch, fill=CARD, rx=28, stroke=LINE, name="sign-in card")
-    fx, fw = cx + 48, cw - 96
-    with s.g("sign-in form"):
-        s.rect(fx, cy + 48, 52, 52, fill=BRAND, rx=16)
-        triangle(s, fx + 12, cy + 58, 28)
-        s.text(fx, cy + 150, "Welcome back", 30, 700, INK)
-        s.text(fx, cy + 180, "Sign in with your staff account.", 15, 400, MUTED)
-        button(s, fx, cy + 212, "Continue with Microsoft", "secondary", icon="sparkle", w=fw, h=50)
-        s.link(fx, cy + 212, fw, 50, "w01")
-        s.line(fx, cy + 296, fx + fw / 2 - 70, cy + 296, LINE)
-        s.text(fx + fw / 2, cy + 300, "or use your staff ID", 12.5, 400, MUTED, anchor="middle")
-        s.line(fx + fw / 2 + 70, cy + 296, fx + fw, cy + 296, LINE)
-        field(s, fx, cy + 322, fw, "Staff ID", "LU-0142", h=48, icon="user")
-        field(s, fx, cy + 404, fw, "Password", "••••••••••••", h=48, icon="lock")
-        s.text(fx + fw, cy + 418, "Forgot?", 13, 600, BRAND, anchor="end")
-        checkbox(s, fx, cy + 492, True)
-        s.text(fx + 28, cy + 506, "Keep me signed in on this computer", 13, 400, INK2)
-        button(s, fx, cy + 530, "Sign in", "primary", icon="arrowright", w=fw, h=52, size=15)
-        s.link(fx, cy + 530, fw, 52, "w01")
-        s.icon("fingerprint", fx, cy + 598, 16, GREEN, 2)
-        s.text(fx + 24, cy + 611, "Two-step verification is on for your account", 12.5, 400, MUTED)
-    with s.g("agent app link"):
-        s.rect(cx, cy + ch + 20, cw, 56, fill=CARD, rx=18, stroke=LINE)
-        s.rect(cx + 16, cy + ch + 32, 32, 32, fill=YELLOW, rx=10, shadow=False)
-        s.icon("phone", cx + 23, cy + ch + 39, 18, BRAND_D, 2)
-        s.text(cx + 62, cy + ch + 54, "In the field? Use the Android app", 14, 600, INK)
-        s.text(cx + cw - 20, cy + ch + 54, "Open →", 13, 700, BRAND, anchor="end")
-        s.link(cx, cy + ch + 20, cw, 56, "m02")
-    with s.g("demo sector switch"):
-        y = cy + ch + 96
-        s.text(cx + cw / 2, y + 4, "DEMO · SECTOR", 10.5, 700, FAINT, anchor="middle", spacing=0.8)
-        w = (cw - 24) / 4
-        for i, (nm, tgt) in enumerate([("Lending", "w01"), ("Distribution", "d01"), ("NGO", "n01"),
-                                       ("Investments", "i01")]):
-            x = cx + i * (w + 8)
-            s.rect(x, y + 16, w, 36, fill=BRAND if i == 0 else CARD, rx=18, stroke=None if i == 0 else LINE)
-            s.text(x + w / 2, y + 39, nm, 13, 600, "#FFFFFF" if i == 0 else INK2, anchor="middle")
-            s.link(x, y + 16, w, 36, tgt)
-    s.text(W / 2, H - 28, "FieldSense AI by Nexa AI · client data protected under the Data Protection and "
-                         "Privacy Act, 2019", 12, 400, MUTED, anchor="middle")
-    return s
+    """The sign-in for the whole prototype (18 Dec 2026): FieldSense's own split screen, drawn in invest.py so the
+    Alpha edition and every industry sign in the same way."""
+    from invest import web_login
+    return web_login(general=True)
 
 
-# =====================================================================================
 def w01_overview():
     s = shell("01 Sales overview", "Overview", ["Sales", "Overview"])
     page_head(s, "Sales overview", f"All 14 branches · {AGENTS_N} sales agents · {ROS_N} relationship officers · "

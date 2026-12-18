@@ -8,8 +8,8 @@
 - **SalesCore is now FieldSense AI** (the client partner's request). Renamed in place: this repo (GitHub `bloodykheeng/fieldsense-ai`), its history and its Vercel project
   (`fieldsense-ai`, live at https://fieldsense-ai.vercel.app; the old `sales-core-field-force.vercel.app` still
   serves the same site). Local folders: `D:\coding\new wave\fieldsense ai\fieldsense-ai`. Older docs keep the old name where they record history.
-- **The Alpha edition**: `alpha.html`, the Investments industry only (`_src/sectors.py` key `i`, `NO_SWITCH`), for an
-  investment fund manager. Decisions: [docs/decisions.md](docs/decisions.md) (18 Dec rows).
+- **The Alpha edition**: `alpha.html`, the Investments industry only (`_src/invest.py`: Financial Advisors, Prospect → Lead → Investor,
+  appointments, the field map; it also draws the sign-in every edition uses), for an investment fund manager. Decisions: [docs/decisions.md](docs/decisions.md) (18 Dec rows).
 - **This repo is public.** Working notes with names (the client's WhatsApp requests, meeting walkthroughs,
   screenshots, the Alpha brainstorm and the requests log) live **outside** it, next to it: `..\notes\` (start with
   `requests.md` and `2026-12-18-alpha-demo-brainstorm.md`) and `..\walk through\`. Read them before working on a

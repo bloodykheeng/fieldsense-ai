@@ -148,86 +148,10 @@ SECTORS = {
                   photo="Photo of the support pack", consent="Household head agreed to this visit",
                   primary="Submit survey"),
     ),
-    # Investments (18 Dec 2026): a fund manager's advisers (Alpha Asset Managers' demo). The workflow follows how an
-    # insurer's agents sell (contacts, appointments, meetings, a proposal, an application with ID and signature
-    # photos, the first deposit, a standing order, approval by operations) and Letshego's base (GPS-verified meetings,
-    # maker-checker approvals, targets). Fund names and figures are illustrative, not Alpha's.
-    "i": dict(
-        name="Investments",
-        org="Alpha Asset Managers",
-        manager=("Agnes Nabwire", "Head of Sales", "AN"),
-        field_role="Investment Adviser", field_roles="Investment Advisers",
-        rep=("Esther Namata", "EN"),
-        search="Search clients, accounts, advisers…",
-        nav=[("OVERVIEW", [("Overview", "grid")])],
-        badges={},
-        page=("Business development", "6 teams · 62 investment advisers · Q3 2026 (1 Jul to 30 Sep) · sample data"),
-        kpis=[("calendar", VIOLET, "Meetings held", "3,412", "of 3,800 planned · 90%", 0.90, None, None),
-              ("users", TEAL, "Clients met", "2,286", "1,540 of them new", None, None, None),
-              ("file", BLUE, "Applications", "1,302", "57% of clients met", None, None, None),
-              ("usercheck", GREEN, "Accounts opened", "1,108", "85% of applications", None, None, "+18% vs Q2"),
-              ("coins", GREEN_D, "Money placed", "UGX 9.6B", "across the funds", None, None, None),
-              ("user", RED, "Active advisers", "58 / 62", "4 below 20 meetings a month", 58 / 62, None, None)],
-        funnel_title="Client to account", funnel_sub="Q3 2026 · all teams · clients met who opened an account",
-        funnel=[("Clients met", 2286, VIOLET), ("Applications", 1302, TEAL), ("Accounts opened", 1108, GREEN)],
-        funnel_of="of clients met",
-        table_title="Advisers, best and weakest", table_sub="Q3 2026 · meetings, accounts opened and money placed",
-        table_cols=[("ADVISER", 230, "start"), ("MEETINGS", 110, "end"), ("ACCOUNTS", 110, "end"),
-                    ("PLACED (UGX)", 140, "end"), ("CONVERSION", 120, "end")],
-        table_rows=[("Esther Namata", "EN", "Kampala Road team", "96", "38", "412.5M", "40%"),
-                    ("Daniel Okiror", "DO", "Ntinda team", "91", "34", "366.0M", "37%"),
-                    ("Brenda Achan", "BA", "Wandegeya team", "88", "31", "298.4M", "35%"),
-                    ("Peter Mugisha", "PM", "Entebbe team", "41", "6", "52.0M", "15%"),
-                    ("Brian Ouma", "BO", "Mukono team", "22", "2", "11.5M", "9%")],
-        side_title="Needs attention", side_sub="Flagged every morning from meetings, applications and accounts",
-        side_rows=[("No account number yet", "9 applications older than 7 days", "At risk"),
-                   ("Follow-ups this week", "26 clients to call back", "Due today"),
-                   ("Peter Mugisha", "9 meetings this month, rule is 20", "Behind"),
-                   ("Brian Ouma", "No meeting for 8 days", "Silent")],
-        hero=("TODAY'S MEETINGS", "3", "/5", "appointments · 2 to go", 0.6, "Kololo and Nakasero", "1 application",
-              [(4, "Mon"), (5, "Tue"), (3, "Wed")], "Meetings / day", "rule: 20 a month"),
-        stats=[("Meetings", "14", "this week", MUTED, VIOLET), ("Applications", "5", "recorded", GREEN_D, TEAL),
-               ("Accounts", "3", "opened", MUTED, GREEN)],
-        next_title="Next appointment", next_name="Sarah Nambi", next_sub="2:30 pm · Acacia Mall · school fees",
-        actions=[("Record application", "plus", "i04"), ("Calculator", "coins", "i08")],
-        list_title="Today's appointments", list_rows=[("John Ssemakula", "Met · calculator shared", "Completed"),
-                                                      ("Sarah Nambi", "2:30 pm · Acacia Mall", "Due today"),
-                                                      ("Diana Akello", "5:00 pm · her office", "Planned")],
-        nav_role="adviser", tabs=[("Home", "home", "i02")],
-        record=dict(title="Sarah Nambi", sub="Client · met through a colleague", ini="SN", color=VIOLET,
-                    chip=("Account opened", GREEN), facts=[("Phone", "0772 55··· ··"),
-                                                          ("Goal", "School fees in 2030"),
-                                                          ("Adviser", "Esther Namata"),
-                                                          ("Last meeting", "12 Dec · GPS verified, 9 m")],
-                    sec_title="Her accounts at Alpha", rows=[
-                        ("Alpha Income Fund", "Account AIF-20418 · UGX 2,000,000", "Account opened"),
-                        ("Alpha Dollar Fund", "Application APP-77310 · USD 1,000", "Application"),
-                        ("Pension mandate", "Talked about · follow up in March", "Follow-up")],
-                    extra_title="Her plan (from the calculator)", extra=[("Today", 0.25, AMBER, "UGX 2,000,000"),
-                                                                       ("Every month", 0.35, GREEN, "UGX 300,000"),
-                                                                       ("By 2030 at 12% a year", 0.75, TEAL, "UGX 28.4M")],
-                    primary=("Record application", "i04")),
-        form=dict(title="Record application", sub="Sarah Nambi · a new account",
-                  funds=[("Alpha Income Fund", "UGX · low risk · from UGX 100,000"),
-                         ("Alpha Dollar Fund", "USD · low to medium risk · from USD 1,000"),
-                         ("Separately managed account", "UGX / USD · bespoke · from UGX 200M"),
-                         ("Pension mandate", "for retirement benefit schemes")], fund_on=1,
-                  amounts=[("Amount", "USD 1,000"), ("Every month", "USD 100")],
-                  ids=[("Alpha application ID", "APP-77310", "From Alpha's system when the application is made"),
-                       ("Account number", "", "Enter it when Alpha opens the account")],
-                  primary="Save"),
-    ),
 }
 
-# The adviser's investment calculator (the same growth sum Alpha's own site shows: a deposit and a monthly
-# top-up growing at an assumed yearly rate, compounding daily); shared with the client, saved on their record.
-CALC = dict(product="Alpha Income Fund", rows=[("Today", "UGX 2,000,000"), ("Every month", "UGX 300,000"),
-                                                 ("For", "5 years"), ("At", "12% a year (illustration)")],
-               result="UGX 28.4M", paid_in="UGX 20.0M paid in", growth="UGX 8.4M growth",
-               bars=[(6.1, "1"), (10.7, "2"), (15.9, "3"), (21.8, "4"), (28.4, "5")])
-
-# Editions that are shown on their own (the Alpha demo): their screens draw no in-screen sector switch.
-NO_SWITCH = {"i"}
+# The Investments edition lives in invest.py (its own screens); every sector here draws the switch.
+NO_SWITCH: set[str] = set()
 
 STATUS_COLOR = {"Visited": GREEN, "Due today": AMBER, "Planned": MUTED, "Completed": TEAL, "Overdue": RED,
                 "Silent": RED, "At risk": AMBER, "Behind": RED, "Proposal shared": TEAL, "Proposal": TEAL,
@@ -319,10 +243,7 @@ def home(k):
     NAV_ITEMS[c["nav_role"]] = c["tabs"]
     s = phone(f"{k.upper()}2 {c['name']}: home ({c['field_role'].lower()})")
     # Search, not the loan calculator: a distributor or an NGO has no loans (1 Dec 2026).
-    if k == "i":
-        home_top(s, c["rep"][1], c["rep"][0], tool="calculator", tool_link="i08")
-    else:
-        home_top(s, c["rep"][1], c["rep"][0], tool="search", tool_link=c["tabs"][1][2])
+    home_top(s, c["rep"][1], c["rep"][0], tool="search", tool_link=c["tabs"][1][2])
     hero_card(s, 108, *c["hero"])
     s.text(PAD, 300, "This week", 15, 700, INK)
     stat_cards(s, 312, c["stats"])
@@ -424,10 +345,6 @@ def form(k):
         s.text(PAD + 40, y + 25, "Visit verified by GPS · saved on the phone", 12.5, 600, GREEN_D,
                maxw=MW - 2 * PAD - 52)
     y = 150
-    if k == "i":
-        _investment_form(s, f)
-        footer(s, f["primary"], f"{k}06", icon="send", secondary="Draft", sec_target=f"{k}03")
-        return s
     if k == "d":
         s.text(PAD, y, "Products", 15, 700, INK)
         y += 12
@@ -464,121 +381,6 @@ def form(k):
         checkbox(s, PAD + 2, y, checked=True)
         s.text(PAD + 30, y + 14, f["consent"], 12.5, 400, INK2, maxw=MW - 2 * PAD - 34)
     footer(s, f["primary"], f"{k}02", icon="send", secondary="Draft", sec_target=f"{k}03")
-    return s
-
-
-def _investment_form(s, f):
-    """Record an application (18 Dec 2026): the adviser picks the product, the amounts, and types the application ID
-    Alpha's own system gave; the account number is added when Alpha opens the account. No approvals here: Alpha's
-    system decides; this app watches the field work and links each client to their accounts."""
-    y = 150
-    s.text(PAD, y, "Product", 14, 700, INK)
-    y += 10
-    for i, (name, note) in enumerate(f["funds"]):
-        on = i == f["fund_on"]
-        s.rect(PAD, y, MW - 2 * PAD, 44, fill=CARD, rx=10, stroke=BRAND if on else LINE)
-        radio(s, PAD + 20, y + 22, on=on)
-        s.text(PAD + 38, y + 20, name, 13, 700 if on else 600, INK)
-        s.text(PAD + 38, y + 36, note, 11, 400, MUTED, maxw=MW - 2 * PAD - 50)
-        y += 50
-    y += 8
-    s.rect(PAD, y, MW - 2 * PAD, 2 * 38 + 8, fill=CARD, rx=12, stroke=LINE)
-    for i, (lab, val) in enumerate(f["amounts"]):
-        ry = y + 4 + i * 38
-        if i:
-            s.line(PAD + 14, ry, MW - PAD - 14, ry, LINE)
-        s.text(PAD + 14, ry + 24, lab, 12, 400, MUTED)
-        s.text(MW - PAD - 14, ry + 24, val, 13, 700, INK, anchor="end", maxw=220)
-    y += 2 * 38 + 8 + 16
-    for lab, val, hint in f["ids"]:
-        s.text(PAD, y, lab, 12.5, 700, INK)
-        y += 8
-        s.rect(PAD, y, MW - 2 * PAD, 40, fill=CARD, rx=10, stroke=BRAND if val else LINE, dash=None if val else "5 4")
-        s.text(PAD + 14, y + 25, val or "Not opened yet", 13, 600 if val else 400, INK if val else FAINT)
-        y += 54
-        s.text(PAD, y - 6, hint, 11, 400, MUTED, maxw=MW - 2 * PAD)
-        y += 14
-
-
-def calculator():
-    """I8: the adviser's investment calculator, shown to the client on the phone and shared (18 Dec 2026)."""
-    c = CALC
-    NAV_ITEMS["adviser"] = SECTORS["i"]["tabs"]
-    s = phone("I8 Investments: calculator")
-    app_bar(s, "Calculator", back="i02", sub="Show a client how their money could grow")
-    y = 96
-    s.rect(PAD, y, MW - 2 * PAD, 40, fill=CARD, rx=12, stroke=BRAND)
-    s.text(PAD + 14, y + 25, c["product"], 13.5, 700, INK)
-    s.text(MW - PAD - 14, y + 25, "Change", 12, 600, BRAND, anchor="end")
-    y += 52
-    s.rect(PAD, y, MW - 2 * PAD, 4 * 40 + 8, fill=CARD, rx=14, stroke=LINE)
-    for i, (lab, val) in enumerate(c["rows"]):
-        ry = y + 4 + i * 40
-        if i:
-            s.line(PAD + 14, ry, MW - PAD - 14, ry, LINE)
-        s.text(PAD + 14, ry + 25, lab, 12.5, 400, MUTED)
-        s.text(MW - PAD - 14, ry + 25, val, 13, 700, INK, anchor="end", maxw=220)
-    y += 4 * 40 + 8 + 16
-    s.rect(PAD, y, MW - 2 * PAD, 210, fill=tint(BRAND, 0.06), rx=18, stroke=LINE)
-    s.text(PAD + 16, y + 28, "IN 5 YEARS", 11, 700, MUTED, spacing=0.8)
-    s.text(PAD + 16, y + 62, c["result"], 28, 800, BRAND)
-    s.text(PAD + 16, y + 84, f"{c['paid_in']} · {c['growth']}", 12, 600, GREEN_D, maxw=MW - 2 * PAD - 32)
-    top = max(v for v, _ in c["bars"])
-    bw = (MW - 2 * PAD - 32 - 4 * 14) / 5
-    for i, (v, lab) in enumerate(c["bars"]):
-        h = 84 * v / top
-        bx = PAD + 16 + i * (bw + 14)
-        s.rect(bx, y + 186 - h, bw, h, fill=BRAND if i == 4 else tint(BRAND, 0.35), rx=6)
-        s.text(bx + bw / 2, y + 202, f"Yr {lab}", 10.5, 600, MUTED, anchor="middle")
-    y += 222
-    s.text(PAD, y, "Illustration only: the rate is assumed and real returns vary.", 11, 400, MUTED,
-           maxw=MW - 2 * PAD)
-    footer(s, "Share with the client", "i03", icon="send", secondary="Save", sec_target="i03")
-    return s
-
-
-def i_web_sign_in():
-    """I0: the console's sign-in in the Alpha edition: no sector chips, signs in to the overview."""
-    from web import W, H
-    from kit import wordmark
-    s = SVG(W, H, "I0 Investments: sign in")
-    s.rect(0, 0, W, H, fill="#F4F6FA")
-    wordmark(s, 64, 78, 26)
-    s.text(66, 104, "for Alpha Asset Managers", 13, 400, MUTED)
-    cw, ch = 480, 420
-    cx, cy = (W - cw) / 2, (H - ch) / 2 - 20
-    s.rect(cx, cy, cw, ch, fill=CARD, rx=28, stroke=LINE)
-    s.text(cx + 48, cy + 70, "Welcome back", 28, 700, INK)
-    s.text(cx + 48, cy + 98, "Sign in to follow your advisers' field work.", 14, 400, MUTED)
-    for i, (lab, val) in enumerate([("Email or username", "agnes.nabwire"), ("Password", "••••••••••••")]):
-        fy = cy + 130 + i * 86
-        s.text(cx + 48, fy, lab, 13, 600, INK2)
-        s.rect(cx + 48, fy + 10, cw - 96, 46, fill=CARD, rx=12, stroke=LINE)
-        s.text(cx + 66, fy + 39, val, 14, 400, INK)
-    button(s, cx + 48, cy + 320, "Sign in", "primary", w=cw - 96, h=48, size=15)
-    s.link(cx + 48, cy + 320, cw - 96, 48, "i01")
-    s.text(cx + cw / 2, cy + ch + 40, "Advisers in the field? Open the Android app →", 14, 600, BRAND, anchor="middle")
-    s.link(cx, cy + ch + 20, cw, 34, "i00b")
-    s.text(W / 2, H - 28, "FieldSense AI by Nexa AI · sample data", 12, 400, MUTED, anchor="middle")
-    return s
-
-
-def i_phone_sign_in():
-    """I0b: the adviser's sign-in in the Alpha edition: no sector chips, signs in to the adviser's home."""
-    from kit import triangle
-    from mobile import BG, m_field, gesture
-    s = phone("I0b Investments: adviser sign in", bg=BG, time="08:02")
-    s.rect(MW / 2 - 30, 90, 60, 60, fill=BRAND, rx=18)
-    triangle(s, MW / 2 - 17, 102, 34)
-    s.text(MW / 2, 186, "Sign in", 22, 700, INK, anchor="middle")
-    s.text(MW / 2, 210, "FieldSense AI · for Alpha's advisers", 13, 400, MUTED, anchor="middle")
-    y = 248
-    y += m_field(s, y, "Username, email or phone", "esther.namata", icon="user") + 12
-    y += m_field(s, y, "Password", "••••••••••", icon="lock", suffix="Show") + 24
-    button(s, PAD, y, "Sign in", "primary", w=MW - 2 * PAD, h=48, size=15)
-    s.link(PAD, y, MW - 2 * PAD, 48, "i02")
-    s.text(MW / 2, y + 80, "Works offline after the first sign-in", 12, 400, MUTED, anchor="middle")
-    gesture(s)
     return s
 
 
@@ -711,49 +513,6 @@ MORE = {
         me=dict(role="Field officer · Mityana", month=[("Visits", "112"), ("Surveys", "96"), ("Enrolled", "31")],
                 place=[("District", "Mityana"), ("Parishes", "Mityana 1, Mityana 2"), ("Manager", "Ruth Achieng")]),
     ),
-    "i": dict(
-        people="Advisers", records="Clients", trans="Accounts", rec_icon="user", trans_icon="file",
-        nav=[("OVERVIEW", [("Overview", "grid")]),
-             ("FIELD", [("Advisers", "users"), ("Clients", "user")]),
-             ("BUSINESS", [("Accounts", "file")])],
-        people_rows=[("Esther Namata", "EN", "Kampala Road team", "96", "38", "412.5M", "40%"),
-                     ("Daniel Okiror", "DO", "Ntinda team", "91", "34", "366.0M", "37%"),
-                     ("Brenda Achan", "BA", "Wandegeya team", "88", "31", "298.4M", "35%"),
-                     ("Ivan Ssebunya", "IS", "Kampala Road team", "80", "27", "251.0M", "34%"),
-                     ("Juliet Atim", "JA", "Ntinda team", "74", "22", "198.2M", "30%"),
-                     ("Peter Mugisha", "PM", "Entebbe team", "41", "6", "52.0M", "15%"),
-                     ("Brian Ouma", "BO", "Mukono team", "22", "2", "11.5M", "9%")],
-        rec_cols=[("CLIENT", 280, "start"), ("ADVISER", 200, "start"), ("LAST MEETING", 170, "start"),
-                  ("ACCOUNTS", 120, "end"), ("PLACED (UGX)", 150, "end"), ("STATUS", 170, "end")],
-        rec_rows=[("Sarah Nambi", "SN", "Bugolobi", "Esther Namata", "12 Dec", "1 + 1 applied", "7,300,000", "Account opened"),
-                  ("Paul Kintu", "PK", "Kololo", "Esther Namata", "Today 9:40 am", "2", "12,000,000", "Account opened"),
-                  ("John Ssemakula", "JS", "Naguru", "Esther Namata", "Yesterday", "0", "-", "Follow-up"),
-                  ("Grace Atuhaire", "GA", "Ntinda", "Daniel Okiror", "16 Dec", "0 + 1 applied", "-", "Application"),
-                  ("Halima Nakato", "HN", "Mukono", "Brian Ouma", "3 weeks ago", "1", "800,000", "Overdue"),
-                  ("Ivan Mutebi", "IM", "Kira", "Brenda Achan", "New contact", "0", "-", "New")],
-        trans_cols=[("ACCOUNT / APPLICATION", 250, "start"), ("CLIENT", 210, "start"), ("PRODUCT", 200, "start"),
-                    ("ADVISER", 170, "start"), ("AMOUNT", 130, "end"), ("STATUS", 170, "end")],
-        trans_rows=[("Application APP-77310", "AP", "18 Dec", "Sarah Nambi", "Alpha Dollar Fund", "Esther Namata", "USD 1,000", "Application"),
-                    ("Account AIF-20431", "AC", "opened 18 Dec", "Paul Kintu", "Alpha Income Fund", "Esther Namata", "UGX 2.0M", "Account opened"),
-                    ("Application APP-77298", "AP", "16 Dec", "Grace Atuhaire", "Alpha Dollar Fund", "Daniel Okiror", "USD 2,500", "Application"),
-                    ("Account AIF-20418", "AC", "opened 14 Dec", "Sarah Nambi", "Alpha Income Fund", "Esther Namata", "UGX 2.0M", "Account opened"),
-                    ("Account SMA-00317", "AC", "opened 9 Dec", "Kintu Holdings Ltd", "Separately managed", "Brenda Achan", "UGX 250M", "Account opened")],
-        list1=("Clients", "This week's list · 24 people", [
-            ("Sarah Nambi", "Appointment today 2:30 pm", "Due today"),
-            ("John Ssemakula", "Met yesterday · calculator shared", "Follow-up"),
-            ("Diana Akello", "Appointment Friday 5:00 pm", "Planned"),
-            ("Ivan Mutebi", "New contact · met at a wedding", "New"),
-            ("Paul Kintu", "2 accounts · Income, Dollar", "Account opened")]),
-        list2=("Accounts", "December · 9 applications · 6 opened", [
-            ("Sarah Nambi", "Alpha Dollar Fund · APP-77310", "Application"),
-            ("Paul Kintu", "Alpha Income Fund · AIF-20431", "Account opened"),
-            ("Grace Atuhaire", "Alpha Dollar Fund · APP-77298", "Application"),
-            ("Sarah Nambi", "Alpha Income Fund · AIF-20418", "Account opened")]),
-        list2_add="Record application",
-        me=dict(role="Investment Adviser · Kampala Road team", month=[("Meetings", "21"), ("Clients", "17"),
-                                                                      ("Accounts", "6")],
-                place=[("Team", "Kampala Road"), ("Area", "Kololo, Nakasero"), ("Team leader", "Agnes Nabwire")]),
-    ),
 }
 
 STATUS_COLOR.update({"Submitted": BLUE})
@@ -766,7 +525,7 @@ for _k, _m in MORE.items():
     _c["tabs"] = [("Home", "home", f"{_k}02"), (_m["records"], _m["rec_icon"], f"{_k}05"),
                   (_m["trans"], _m["trans_icon"], f"{_k}06"), ("Me", "user", f"{_k}07")]
     _c["actions"] = [(_c["actions"][0][0], _c["actions"][0][1], f"{_k}04"),
-                     (_c["actions"][1][0], _c["actions"][1][1], {"d": f"{_k}03", "i": f"{_k}08"}.get(_k, f"{_k}04"))]
+                     (_c["actions"][1][0], _c["actions"][1][1], {"d": f"{_k}03"}.get(_k, f"{_k}04"))]
     NAV_ITEMS[_c["nav_role"]] = _c["tabs"]
 
 SWITCH = [("Lending", "w01", "m03"), ("Distribution", "d01", "d02"), ("NGO", "n01", "n02"),
@@ -809,8 +568,7 @@ def sector_switch_phone(s, y, k, label="Switch sector (demo)"):
 def sector_shell(k, title, active, crumbs):
     c = SECTORS[k]
     return shell(title, active, crumbs, user=c["manager"], nav=c["nav"], nav_target=c["targets"], badges=c["badges"],
-                 search=c["search"], app_who=c["field_roles"], app_link=f"{k}02", home_target=f"{k}01",
-                 signout="i00" if k == "i" else "w00")
+                 search=c["search"], app_who=c["field_roles"], app_link=f"{k}02", home_target=f"{k}01")
 
 
 def _web_table(s, k, y, cols, rows, status_last=False, link=None):
@@ -938,7 +696,7 @@ def me(k):
         s.icon("logout", PAD + 14, y + 13, 22, RED, 2)
         s.text(PAD + 48, y + 21, "Sign out", 13.5, 600, RED)
         s.text(PAD + 48, y + 38, "All sent · sign back in offline with your PIN", 11.5, 400, MUTED)
-    s.link(PAD, y, MW - 2 * PAD, 48, "i00b" if k == "i" else "m02")
+    s.link(PAD, y, MW - 2 * PAD, 48, "m02")
     bottom_nav(s, "Me", role=c["nav_role"])
     return s
 
@@ -991,63 +749,9 @@ def n11_surveys():
     return records_web("n", "trans")
 
 
-def i01_overview():
-    return overview("i")
-
-
-def i02_home():
-    return home("i")
-
-
-def i03_record():
-    return record("i")
-
-
-def i04_record_application():
-    return form("i")
-
-
-def i05_clients():
-    return phone_list("i", 1)
-
-
-def i06_accounts():
-    return phone_list("i", 2)
-
-
-def i07_me():
-    return me("i")
-
-
-def i09_advisers():
-    return people("i")
-
-
-def i10_clients():
-    return records_web("i", "records")
-
-
-def i11_accounts():
-    return records_web("i", "trans")
-
-
-def i00_sign_in():
-    return i_web_sign_in()
-
-
-def i00b_sign_in():
-    return i_phone_sign_in()
-
-
-def i08_calculator():
-    return calculator()
-
-
-WEB_SCREENS = [d01_overview, d09_people, d10_outlets, d11_orders, n01_overview, n09_people, n10_households, n11_surveys,
-               i00_sign_in, i01_overview, i09_advisers, i10_clients, i11_accounts]
+WEB_SCREENS = [d01_overview, d09_people, d10_outlets, d11_orders, n01_overview, n09_people, n10_households, n11_surveys]
 MOBILE_SCREENS = [d02_home, d03_record, d04_form, d05_outlets, d06_orders, d07_me,
-                  n02_home, n03_record, n04_form, n05_households, n06_surveys, n07_me,
-                  i00b_sign_in, i02_home, i03_record, i04_record_application, i05_clients, i06_accounts, i07_me, i08_calculator]
+                  n02_home, n03_record, n04_form, n05_households, n06_surveys, n07_me]
 SCREENS = WEB_SCREENS + MOBILE_SCREENS
 
 # Shared platform screens (the same for every sector): the viewer keeps the chosen sector while on them.

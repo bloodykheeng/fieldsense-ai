@@ -13,11 +13,7 @@ managers, built on the architecture of the Letshego Field Sales system (internal
   Locations, users, reports, targets, plans and the field map are shared by every sector (`CORE_KEYS`). Sector switches
   also sit inside the mockup: both sign-in screens, each sector's web pages and the phone's Me. Light and dark mode, clickable hotspots. The viewer's
   **Sector** selector (Lending, Distribution, NGO) keeps the arrows, the list and the Web / App buttons in one sector.
-- **Alpha edition** (18 Dec 2026): `alpha.html` shows only the Investments industry (13 screens, i00 to i11: its
-  own web and phone sign-ins, the business development overview, advisers, clients, accounts; the adviser's home, a
-  client with their accounts, recording an application (Alpha's application ID, then the account number), the
-  clients and accounts tabs, Me and the investment calculator), opened on its sign-in, with no sector selector. Built by `build.py`
-  from the same screens (`write_alpha`); `noindex`. The general prototype lists Investments in its selector too.
+- **Alpha edition** (18 Dec 2026): `alpha.html` shows only the Investments industry (23 screens from `_src/invest.py`), opened on its sign-in, with no sector selector. Financial Advisors take a client from **Prospect** (name, phone, GPS, an optional place from region to village) to **Lead** (account opened on Alpha's system, first deposit paid, Alpha's application number recorded) to **Investor** (Alpha's account number entered); appointments go to a calendar; the home shows how the advisor is doing; a calculator shows a client how money could grow. The dashboard monitors: overview, field map, clients, a client's record and history, accounts, advisors, locations, users, roles and permissions, audit trail. Built by `build.py` (`write_alpha`); `noindex`. The general prototype lists Investments in its selector too.
 - **Data is sample data.** Names, figures and places are illustrative. The worked example is a lender (the Letshego
   flow: prospect, lead, KYC, loan application, approval, disbursement); other sectors follow (see `docs/`).
 - **Brand:** SalesCore's own colours (salescoresuite.com): blue `#044994` and orange `#F18514`. The mark redraws

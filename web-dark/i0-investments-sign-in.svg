@@ -1,31 +1,158 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
 <title>I0 Investments: sign in</title>
-<rect x="0.0" y="0.0" width="1920.0" height="1080.0" fill="#1B1F26"/>
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#1B1C3A" flood-opacity="0.07"/></filter></defs>
+<defs><linearGradient id="fsHero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#02142F"/><stop offset="0.55" stop-color="#03306A"/><stop offset="1" stop-color="#0A5CC0"/></linearGradient><radialGradient id="fsHeroGlow" cx="0.18" cy="0.92" r="0.7"><stop offset="0" stop-color="#F18514" stop-opacity="0.32"/><stop offset="1" stop-color="#F18514" stop-opacity="0"/></radialGradient></defs>
+<rect id="hero" x="0.0" y="0.0" width="1060.0" height="1080.0" fill="url(#fsHero)"/>
+<rect id="hero-glow" x="0.0" y="0.0" width="1060.0" height="1080.0" fill="url(#fsHeroGlow)"/>
+<g id="signal-rings" opacity="0.1">
+<circle cx="640.0" cy="610.0" r="150.0" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="640.0" cy="610.0" r="250.0" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="640.0" cy="610.0" r="360.0" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="640.0" cy="610.0" r="480.0" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="640.0" cy="610.0" r="610.0" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+</g>
+<g id="pin">
+<circle cx="640.0" cy="610.0" r="96.0" fill="#FFFFFF" fill-opacity="0.06"/>
+<path d="M640.0 669.4 C640.0 669.4 594.0 622.8 594.0 586.0 A46.0 46.0 0 1 1 686.0 586.0 C686.0 622.8 640.0 669.4 640.0 669.4 Z" fill="#FFFFFF"/>
+<circle cx="640.0" cy="586.0" r="18.9" fill="#F18514"/>
+</g>
+<g id="brand">
 <g id="fieldsense-wordmark">
 <g id="fieldsense-mark">
-<rect x="64.0" y="53.3" width="28.6" height="28.6" rx="7.15" fill="#2F6DB8"/>
-<path d="M75.12 77.53 C75.12 77.53 68.77 71.10 68.77 66.01 A6.36 6.36 0 1 1 81.48 66.01 C81.48 71.10 75.12 77.53 75.12 77.53 Z" fill="#FFFFFF"/>
-<circle cx="75.1" cy="66.0" r="2.6" fill="#F18514"/>
-<path d="M81.91 59.89 A9.14 9.14 0 0 1 83.19 70.30" fill="none" stroke="#F18514" stroke-width="1.9861111111111112" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M84.86 57.24 A13.11 13.11 0 0 1 86.70 72.17" fill="none" stroke="#F18514" stroke-width="1.9861111111111112" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="80.0" y="75.5" width="33.0" height="33.0" rx="8.25" fill="#2F6DB8"/>
+<path d="M92.83 103.46 C92.83 103.46 85.50 96.03 85.50 90.17 A7.33 7.33 0 1 1 100.17 90.17 C100.17 96.03 92.83 103.46 92.83 103.46 Z" fill="#FFFFFF"/>
+<circle cx="92.8" cy="90.2" r="3.0" fill="#F18514"/>
+<path d="M100.67 83.11 A10.54 10.54 0 0 1 102.14 95.12" fill="none" stroke="#F18514" stroke-width="2.2916666666666665" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104.07 80.05 A15.12 15.12 0 0 1 106.19 97.27" fill="none" stroke="#F18514" stroke-width="2.2916666666666665" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<text id="FieldSense" x="100.9" y="78.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="800" fill="#99C3F0">FieldSense</text>
-<text id="AI" x="242.3" y="78.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="800" fill="#F18514">AI</text>
+<text id="FieldSense" x="122.6" y="104.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF">FieldSense</text>
+<text id="AI" x="285.7" y="104.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="800" fill="#F18514">AI</text>
 </g>
-<text id="for-Alpha-Asset-Managers" x="66.0" y="104.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#9396AA">for Alpha Asset Managers</text>
-<rect x="720.0" y="310.0" width="480.0" height="420.0" rx="28" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
-<text id="Welcome-back" x="768.0" y="380.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="700" fill="#CBCCE7">Welcome back</text>
-<text id="Sign-in-to-follow-your-advis" x="768.0" y="408.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Sign in to follow your advisers' field work.</text>
-<text id="Email-or-username" x="768.0" y="440.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Email or username</text>
-<rect x="768.0" y="450.0" width="384.0" height="46.0" rx="12" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
-<text id="agnes-nabwire" x="786.0" y="479.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#CBCCE7">agnes.nabwire</text>
-<text id="Password" x="768.0" y="526.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Password</text>
-<rect x="768.0" y="536.0" width="384.0" height="46.0" rx="12" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
-<text id="layer" x="786.0" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#CBCCE7">••••••••••••</text>
+<text id="for-Alpha-Asset-Managers" x="82.0" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9DB8DA">for Alpha Asset Managers</text>
+</g>
+<g id="headline">
+<text id="See-the-field" x="80.0" y="250.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="54" font-weight="800" fill="#FFFFFF">See the field.</text>
+<text id="Grow-every-client" x="80.0" y="316.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="54" font-weight="800" fill="#F18514">Grow every client.</text>
+<text id="Visits-verified-by-GPS-a-pi" x="80.0" y="362.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="400" fill="#BFD2EA">Visits verified by GPS, a pipeline that fills itself, and the team on one map.</text>
+</g>
+<g id="moment-check-in">
+<rect id="check-in-card" x="760.0" y="440.0" width="260.0" height="86.0" rx="18" fill="#FFFFFF" stroke="#7FA3D3" stroke-width="1" fill-opacity="0.1"/>
+<g id="avatar-EN">
+<circle cx="796.0" cy="483.0" r="18.0" fill="#2C3B3B"/>
+<text id="EN" x="786.7" y="489.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.4" font-weight="600" fill="#A3F2EF">EN</text>
+</g>
+<text id="Eva-checked-in" x="824.0" y="476.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Eva checked in</text>
+<text id="Bweyogerere-8-m-away" x="824.0" y="498.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#BFD2EA">Bweyogerere · 8 m away</text>
+<circle cx="1000.0" cy="462.0" r="5.0" fill="#15925A"/>
+</g>
+<g id="moment-new-investor">
+<rect id="investor-card" x="230.0" y="700.0" width="280.0" height="86.0" rx="18" fill="#FFFFFF" stroke="#7FA3D3" stroke-width="1" fill-opacity="0.1"/>
+<rect x="250.0" y="722.0" width="42.0" height="42.0" rx="12" fill="#F18514"/>
+<g id="icon-wallet" transform="translate(260.0 732.0) scale(0.9167)">
+<path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2" fill="none" stroke="#FFFFFF" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" fill="none" stroke="#FFFFFF" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="New-investor" x="306.0" y="738.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">New investor</text>
+<text id="Alpha-Income-Fund-AIF-2043" x="306.0" y="760.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#BFD2EA">Alpha Income Fund · AIF-20431</text>
+</g>
+<g id="moment-today">
+<rect id="today-card" x="700.0" y="760.0" width="250.0" height="110.0" rx="18" fill="#FFFFFF" stroke="#7FA3D3" stroke-width="1" fill-opacity="0.1"/>
+<text id="MEETINGS-TODAY" x="722.0" y="792.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#9DB8DA" letter-spacing="0.8">MEETINGS TODAY</text>
+<text id="128" x="722.0" y="838.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="36" font-weight="800" fill="#FFFFFF">128</text>
+<rect x="830.0" y="840.0" width="9.0" height="18.0" rx="3" fill="#FFFFFF" fill-opacity="0.35"/>
+<rect x="845.0" y="832.0" width="9.0" height="26.0" rx="3" fill="#FFFFFF" fill-opacity="0.35"/>
+<rect x="860.0" y="836.0" width="9.0" height="22.0" rx="3" fill="#FFFFFF" fill-opacity="0.35"/>
+<rect x="875.0" y="824.0" width="9.0" height="34.0" rx="3" fill="#FFFFFF" fill-opacity="0.35"/>
+<rect x="890.0" y="828.0" width="9.0" height="30.0" rx="3" fill="#FFFFFF" fill-opacity="0.35"/>
+<rect x="905.0" y="816.0" width="9.0" height="42.0" rx="3" fill="#FFFFFF" fill-opacity="0.35"/>
+<rect x="920.0" y="810.0" width="9.0" height="48.0" rx="3" fill="#F18514" fill-opacity="1"/>
+</g>
+<g id="promises">
+<g id="icon-check" transform="translate(80.0 988.0) scale(0.7500)">
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#F18514" stroke-width="3.20" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Works-offline" x="106.0" y="1002.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#DCE7F5">Works offline</text>
+<g id="icon-check-2" transform="translate(310.0 988.0) scale(0.7500)">
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#F18514" stroke-width="3.20" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="GPS-verified-visits" x="336.0" y="1002.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#DCE7F5">GPS-verified visits</text>
+<g id="icon-check-3" transform="translate(540.0 988.0) scale(0.7500)">
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#F18514" stroke-width="3.20" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Audit-trail-on-every-change" x="566.0" y="1002.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#DCE7F5">Audit trail on every change</text>
+</g>
+<g id="theme-switch">
+<circle cx="1848.0" cy="72.0" r="22.0" fill="#1D1E27" filter="url(#soft)"/>
+<g id="icon-moon" transform="translate(1837.0 61.0) scale(0.9167)">
+<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="none" stroke="#CBCCE7" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g id="form">
+<text id="Sign-in" x="1210.0" y="250.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="36" font-weight="800" fill="#CBCCE7">Sign in</text>
+<text id="Welcome-back-Use-your-work" x="1210.0" y="286.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#9396AA">Welcome back. Use your work account.</text>
+<g id="field-Work-email-or-staff-ID">
+<text id="label" x="1210.0" y="344.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Work email or staff ID</text>
+<rect id="input" x="1210.0" y="352.0" width="560.0" height="52.0" rx="12" fill="#1D1E27" stroke="#393B45" stroke-width="1"/>
+<g id="icon-user" transform="translate(1222.0 369.0) scale(0.7500)">
+<path d="M12 3a5 5 0 1 0 0 10 5 5 0 1 0 0-10z" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 21a8 8 0 0 0-16 0" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="value" x="1250.0" y="383.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#CBCCE7">robert.kato</text>
+</g>
+<g id="field-Password">
+<text id="label-2" x="1210.0" y="444.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Password</text>
+<rect id="input-2" x="1210.0" y="452.0" width="560.0" height="52.0" rx="12" fill="#1D1E27" stroke="#393B45" stroke-width="1"/>
+<g id="icon-lock" transform="translate(1222.0 469.0) scale(0.7500)">
+<path d="M5 11h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2z" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7 11V7a5 5 0 0 1 10 0v4" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="value-2" x="1250.0" y="483.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#CBCCE7">••••••••••••</text>
+<text id="suffix" x="1724.7" y="482.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#9396AA">Show</text>
+</g>
+<g id="checkbox">
+<rect x="1210.0" y="512.0" width="18.0" height="18.0" rx="4" fill="#2F6DB8"/>
+<g id="icon-check-4" transform="translate(1212.0 514.0) scale(0.5833)">
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#FFFFFF" stroke-width="5.14" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text id="Keep-me-signed-in-on-this-co" x="1238.0" y="526.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#B0B1C7">Keep me signed in on this computer</text>
+<text id="Forgot-password" x="1661.6" y="526.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#99C3F0">Forgot password?</text>
 <g id="button-Sign-in">
-<rect x="768.0" y="630.0" width="384.0" height="48.0" rx="8" fill="#2F6DB8"/>
-<text id="Sign-in" x="936.7" y="659.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">Sign in</text>
+<rect x="1210.0" y="560.0" width="560.0" height="54.0" rx="12" fill="#2F6DB8"/>
+<g id="icon-arrowright" transform="translate(1452.1 578.0) scale(0.7500)">
+<path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 5l7 7-7 7" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Advisers-in-the-field-Open" x="813.0" y="770.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#99C3F0">Advisers in the field? Open the Android app →</text>
-<text id="FieldSense-AI-by-Nexa-AI-s" x="857.9" y="1052.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">FieldSense AI by Nexa AI · sample data</text>
+<text id="Sign-in-2" x="1478.1" y="592.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Sign in</text>
+</g>
+<line x1="1210.0" y1="650.0" x2="1460.0" y2="650.0" stroke="#282932" stroke-width="1"/>
+<line x1="1520.0" y1="650.0" x2="1770.0" y2="650.0" stroke="#282932" stroke-width="1"/>
+<text id="or" x="1483.9" y="655.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#9396AA">or</text>
+<g id="button-Microsoft">
+<rect x="1210.0" y="676.0" width="274.0" height="48.0" rx="12" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
+<g id="icon-grid" transform="translate(1303.5 691.0) scale(0.7500)">
+<path d="M4 3h6a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 3h6a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 12h6a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 16h6a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Microsoft" x="1329.5" y="705.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#CBCCE7">Microsoft</text>
+</g>
+<g id="button-Google">
+<rect x="1496.0" y="676.0" width="274.0" height="48.0" rx="12" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
+<g id="icon-globe" transform="translate(1597.0 691.0) scale(0.7500)">
+<path d="M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 12h20" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Google" x="1623.0" y="705.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#CBCCE7">Google</text>
+</g>
+<g id="icon-shield" transform="translate(1210.0 756.0) scale(0.7500)">
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="#A9F3D2" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 12l2 2 4-4" fill="none" stroke="#A9F3D2" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Protected-by-two-step-verifi" x="1236.0" y="770.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#9396AA">Protected by two-step verification</text>
+</g>
+<text id="Financial-Advisors-Open-the" x="1210.0" y="860.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#99C3F0">Financial Advisors? Open the Android app →</text>
+<text id="FieldSense-AI-by-Nexa-AI-s" x="1387.9" y="1044.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#AAACC0">FieldSense AI by Nexa AI · sample data</text>
 </svg>

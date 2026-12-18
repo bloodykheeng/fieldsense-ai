@@ -184,60 +184,9 @@ def m01_splash():
 
 
 def m02_sign_in():
-    s = phone("M2 Sign in", bg=BG, time="08:02")
-    with s.g("brand"):
-        s.rect(MW / 2 - 30, 70, 60, 60, fill=BRAND, rx=18)
-        triangle(s, MW / 2 - 17, 82, 34)
-        s.text(MW / 2, 166, "Sign in", 22, 700, INK, anchor="middle")
-        s.text(MW / 2, 190, "FieldSense AI", 13, 400, MUTED, anchor="middle")
-    y = 222
-    y += m_field(s, y, "Username, email or phone", "sarah.namuli", icon="user") + 12
-    y += m_field(s, y, "Password", "••••••••••", icon="lock", suffix="Show") + 4
-    s.text(MW - PAD, y + 14, "Forgot password?", 13, 600, BRAND, anchor="end")
-    y += 34
-    with s.g("remember"):
-        checkbox(s, PAD, y, True)
-        s.text(PAD + 28, y + 14, "Remember me for 7 days", 13, 400, INK2)
-    y += 40
-    button(s, PAD, y, "Sign in", "primary", w=MW - 2 * PAD, h=48, size=15)
-    s.link(PAD, y, MW - 2 * PAD, 48, "m02b")
-    y += 66
-    with s.g("or"):
-        s.line(PAD, y, MW / 2 - 22, y, LINE)
-        s.line(MW / 2 + 22, y, MW - PAD, y, LINE)
-        s.text(MW / 2, y + 4, "or", 12, 400, MUTED, anchor="middle")
-    y += 20
-    with s.g("google"):
-        s.rect(PAD, y, MW - 2 * PAD, 46, fill=CARD, rx=14, stroke=LINE)
-        s.text(MW / 2 - 70, y + 30, "G", 18, 700, "#4285F4", anchor="middle")
-        s.text(MW / 2 + 10, y + 29, "Continue with Google", 14, 600, INK, anchor="middle")
-        s.link(PAD, y, MW - 2 * PAD, 46, "m03")
-    s.text(MW / 2, y + 66, "Google works only for accounts your organisation made.", 11.5, 400, MUTED, anchor="middle")
-    with s.g("demo role switch"):
-        y = 650
-        s.text(MW / 2, y, "DEMO · SIGN IN AS", 10.5, 700, FAINT, anchor="middle", spacing=0.8)
-        bw = (MW - 2 * PAD - 10) / 2
-        for i, (ini, nm, role, tgt, col) in enumerate([("SN", "Sarah Namuli", "Sales Agent", "m03", BRAND),
-                                                       ("JB", "Joel Byaruhanga", "Relationship Officer", "m20",
-                                                        TEAL)]):
-            x = PAD + i * (bw + 10)
-            s.rect(x, y + 12, bw, 50, fill=CARD, rx=14, stroke=LINE)
-            avatar(s, x + 24, y + 37, 15, ini, col)
-            s.text(x + 46, y + 33, nm, 12.5, 700, INK, maxw=bw - 52)
-            s.text(x + 46, y + 50, role, 11, 400, MUTED, maxw=bw - 52)
-            s.link(x, y + 12, bw, 50, tgt)
-    with s.g("demo sector switch"):
-        # The same app for another sector (the viewer's Sector selector does the same: 1 Dec 2026).
-        y = 728
-        w = (MW - 2 * PAD - 18) / 4
-        for i, (nm, tgt) in enumerate([("Lending", "m03"), ("Distribution", "d02"), ("NGO", "n02"),
-                                       ("Investments", "i02")]):
-            x = PAD + i * (w + 6)
-            s.rect(x, y, w, 32, fill=BRAND if i == 0 else CARD, rx=16, stroke=None if i == 0 else LINE)
-            s.text(x + w / 2, y + 21, nm, 11, 600, "#FFFFFF" if i == 0 else INK2, anchor="middle")
-            s.link(x, y, w, 32, tgt)
-    gesture(s)
-    return s
+    """The app's sign-in (18 Dec 2026): the same FieldSense scene as the web, drawn in invest.py."""
+    from invest import phone_login
+    return phone_login(general=True)
 
 
 def m02b_code():

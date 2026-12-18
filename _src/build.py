@@ -15,6 +15,7 @@ sys.path.insert(0, HERE)
 
 import mobile  # noqa: E402
 import sectors  # noqa: E402
+import invest  # noqa: E402
 import theme  # noqa: E402
 import web  # noqa: E402
 import web2  # noqa: E402
@@ -262,8 +263,9 @@ def main():
     only = [a for a in sys.argv[1:] if not a.startswith("--")]
     built = []
     # Lending (the worked example) first, then each sector's screens (sectors.py: d.. Distribution, n.. NGO).
-    for folder, fns in (("web", sorted(web.SCREENS + web2.SCREENS, key=_order) + sectors.WEB_SCREENS),
-                        ("mobile", mobile.SCREENS + sectors.MOBILE_SCREENS)):
+    for folder, fns in (("web", sorted(web.SCREENS + web2.SCREENS, key=_order) + sectors.WEB_SCREENS
+                        + invest.WEB_SCREENS),
+                        ("mobile", mobile.SCREENS + sectors.MOBILE_SCREENS + invest.MOBILE_SCREENS)):
         os.makedirs(os.path.join(OUT, folder), exist_ok=True)
         for fn in fns:
             if only and not any(o in fn.__name__ for o in only):

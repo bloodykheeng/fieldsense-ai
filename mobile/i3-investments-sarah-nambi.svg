@@ -21,7 +21,7 @@
 <path d="M12 19l-7-7 7-7" fill="none" stroke="#1B1C3A" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Sarah-Nambi" x="56.0" y="48.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#1B1C3A">Sarah Nambi</text>
-<text id="Client-met-through-a-colle" x="56.0" y="67.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Client · met through a colleague</text>
+<text id="Lead-Kirinya" x="56.0" y="67.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Lead · Kirinya</text>
 <g id="icon-more" transform="translate(320.0 40.0) scale(1.0000)">
 <path d="M12 12h.01" fill="none" stroke="#1B1C3A" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M19 12h.01" fill="none" stroke="#1B1C3A" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
@@ -30,95 +30,84 @@
 </g>
 <g id="head">
 <g id="avatar-SN">
-<circle cx="42.0" cy="122.0" r="26.0" fill="#DFEAF8"/>
-<text id="SN" x="28.4" y="131.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="20.8" font-weight="600" fill="#346FC0">SN</text>
+<circle cx="42.0" cy="112.0" r="26.0" fill="#D9EBEB"/>
+<text id="SN" x="28.4" y="121.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="20.8" font-weight="600" fill="#117572">SN</text>
 </g>
-<text id="Sarah-Nambi-2" x="80.0" y="118.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1B1C3A">Sarah Nambi</text>
-<g id="chip-Account-opened">
-<rect x="80.0" y="128.0" width="119.8" height="22.0" rx="11.0" fill="#E3F2EB"/>
-<circle cx="94.0" cy="139.0" r="4.0" fill="#15925A"/>
-<text id="Account-opened" x="104.0" y="143.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#12804F">Account opened</text>
+<text id="Sarah-Nambi-2" x="80.0" y="108.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1B1C3A">Sarah Nambi</text>
+<text id="0772-55-added-2-Dec" x="80.0" y="128.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">0772 55··· ·· · added 2 Dec</text>
+<rect x="260.0" y="92.0" width="84.0" height="38.0" rx="12" fill="#E3F2EB"/>
+<g id="icon-call" transform="translate(270.0 101.0) scale(0.7500)">
+<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="#0E6B41" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<rect x="252.0" y="102.0" width="92.0" height="40.0" rx="12" fill="#E3F2EB"/>
-<g id="icon-pin" transform="translate(260.0 112.0) scale(0.7500)">
-<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z" fill="none" stroke="#0E6B41" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M12 7a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#0E6B41" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="Call" x="294.0" y="116.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0E6B41">Call</text>
 </g>
-<text id="Check-in" x="282.0" y="127.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0E6B41">Check in</text>
+<rect id="stages" x="16.0" y="150.0" width="328.0" height="84.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
+<line x1="92.7" y1="178.0" x2="166.0" y2="178.0" stroke="#3A7BD5" stroke-width="3"/>
+<circle cx="78.7" cy="178.0" r="12.0" fill="#3A7BD5" stroke="#3A7BD5" stroke-width="2.2"/>
+<g id="icon-check" transform="translate(71.7 171.0) scale(0.5833)">
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#FFFFFF" stroke-width="4.46" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<g id="facts">
-<rect x="16.0" y="170.0" width="328.0" height="168.0" rx="18" fill="#FFFFFE" filter="url(#soft)"/>
-<text id="Phone" x="30.0" y="199.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Phone</text>
-<text id="0772-55" x="266.9" y="199.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1B1C3A">0772 55··· ··</text>
-<line x1="30.0" y1="214.0" x2="330.0" y2="214.0" stroke="#E4E5EF" stroke-width="1"/>
-<text id="Goal" x="30.0" y="239.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Goal</text>
-<text id="School-fees-in-2030" x="220.2" y="239.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1B1C3A">School fees in 2030</text>
-<line x1="30.0" y1="254.0" x2="330.0" y2="254.0" stroke="#E4E5EF" stroke-width="1"/>
-<text id="Adviser" x="30.0" y="279.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Adviser</text>
-<text id="Esther-Namata" x="246.9" y="279.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1B1C3A">Esther Namata</text>
-<line x1="30.0" y1="294.0" x2="330.0" y2="294.0" stroke="#E4E5EF" stroke-width="1"/>
-<text id="Last-meeting" x="30.0" y="319.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Last meeting</text>
-<text id="12-Dec-GPS-verified-9-m" x="186.5" y="319.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1B1C3A">12 Dec · GPS verified, 9 m</text>
+<text id="Prospect" x="54.1" y="208.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B1C3A">Prospect</text>
+<text id="2-Dec" x="66.2" y="224.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#7D8099">2 Dec</text>
+<line x1="194.0" y1="178.0" x2="267.3" y2="178.0" stroke="#EFF0F6" stroke-width="3"/>
+<circle cx="180.0" cy="178.0" r="12.0" fill="#13827F" stroke="#13827F" stroke-width="2.2"/>
+<g id="icon-check-2" transform="translate(173.0 171.0) scale(0.5833)">
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#FFFFFF" stroke-width="4.46" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<g id="rows">
-<text id="Her-accounts-at-Alpha" x="16.0" y="356.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B1C3A">Her accounts at Alpha</text>
-<rect x="16.0" y="368.0" width="328.0" height="146.0" rx="18" fill="#FFFFFE" filter="url(#soft)"/>
-<text id="Alpha-Income-Fund" x="30.0" y="392.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1C3A">Alpha Income Fund</text>
-<text id="Account-AIF-20418-UGX-2-00" x="30.0" y="409.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">Account AIF-20418 · UGX 2,000,000</text>
-<g id="chip-Account-opened-2">
-<rect x="222.2" y="385.0" width="119.8" height="22.0" rx="11.0" fill="#E3F2EB"/>
-<circle cx="236.2" cy="396.0" r="4.0" fill="#15925A"/>
-<text id="Account-opened-2" x="246.2" y="400.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#12804F">Account opened</text>
+<text id="Lead" x="166.7" y="208.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B1C3A">Lead</text>
+<text id="APP-77310" x="155.7" y="224.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#7D8099">APP-77310</text>
+<circle cx="281.3" cy="178.0" r="12.0" fill="#FFFFFE" stroke="#15925A" stroke-width="2.2"/>
+<text id="Investor" x="258.4" y="208.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#7D8099">Investor</text>
+<text id="waiting" x="265.3" y="224.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#7D8099">waiting</text>
+<rect x="16.0" y="248.0" width="328.0" height="54.0" rx="14" fill="#FCF5E7"/>
+<g id="icon-calendar" transform="translate(30.0 264.0) scale(0.9167)">
+<path d="M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="none" stroke="#E39A0B" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 2v4" fill="none" stroke="#E39A0B" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2v4" fill="none" stroke="#E39A0B" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 10h18" fill="none" stroke="#E39A0B" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<line x1="30.0" y1="418.0" x2="330.0" y2="418.0" stroke="#E4E5EF" stroke-width="1"/>
-<text id="Alpha-Dollar-Fund" x="30.0" y="438.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1C3A">Alpha Dollar Fund</text>
-<text id="Application-APP-77310-USD" x="30.0" y="455.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">Application APP-77310 · USD 1,000</text>
+<text id="Next-Thu-20-Dec-10-00-am" x="62.0" y="271.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B1C3A">Next: Thu 20 Dec, 10:00 am</text>
+<text id="Bring-her-Alpha-account-numb" x="62.0" y="289.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4B4D6B">Bring her Alpha account number</text>
+<text id="Change" x="288.7" y="280.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#044994">Change</text>
+<rect x="16.0" y="316.0" width="328.0" height="144.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
+<text id="Goal" x="30.0" y="342.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Goal</text>
+<text id="School-fees-in-2030" x="220.2" y="342.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1B1C3A">School fees in 2030</text>
+<line x1="30.0" y1="354.0" x2="330.0" y2="354.0" stroke="#E4E5EF" stroke-width="1"/>
+<text id="Place" x="30.0" y="376.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Place</text>
+<text id="Kirinya-Bweyogerere" x="207.3" y="376.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1B1C3A">Kirinya · Bweyogerere</text>
+<line x1="30.0" y1="388.0" x2="330.0" y2="388.0" stroke="#E4E5EF" stroke-width="1"/>
+<text id="GPS" x="30.0" y="410.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">GPS</text>
+<text id="0-3398-32-6421" x="231.2" y="410.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#044994">0.3398, 32.6421 ↗</text>
+<line x1="30.0" y1="422.0" x2="330.0" y2="422.0" stroke="#E4E5EF" stroke-width="1"/>
+<text id="Calculator" x="30.0" y="444.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Calculator</text>
+<text id="UGX-28-4M-in-5-years" x="208.3" y="444.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1B1C3A">UGX 28.4M in 5 years</text>
+<text id="Accounts-at-Alpha" x="16.0" y="490.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B1C3A">Accounts at Alpha</text>
+<rect x="16.0" y="502.0" width="328.0" height="52.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
+<g id="icon-wallet" transform="translate(30.0 517.0) scale(0.8333)">
+<path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Alpha-Income-Fund" x="60.0" y="524.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B1C3A">Alpha Income Fund</text>
+<text id="APP-77310-UGX-100-000-paid" x="60.0" y="542.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">APP-77310 · UGX 100,000 paid</text>
 <g id="chip-Application">
-<rect x="248.3" y="431.0" width="93.7" height="22.0" rx="11.0" fill="#E6ECF5"/>
-<circle cx="262.3" cy="442.0" r="4.0" fill="#2E5FA8"/>
-<text id="Application" x="272.3" y="446.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#285494">Application</text>
-</g>
-<line x1="30.0" y1="464.0" x2="330.0" y2="464.0" stroke="#E4E5EF" stroke-width="1"/>
-<text id="Pension-mandate" x="30.0" y="484.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1C3A">Pension mandate</text>
-<text id="Talked-about-follow-up-in" x="30.0" y="501.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">Talked about · follow up in March</text>
-<g id="chip-Follow-up">
-<rect x="255.5" y="477.0" width="86.5" height="22.0" rx="11.0" fill="#FCF3E2"/>
-<circle cx="269.5" cy="488.0" r="4.0" fill="#E39A0B"/>
-<text id="Follow-up" x="279.5" y="492.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#C8880A">Follow-up</text>
-</g>
-</g>
-<g id="extra">
-<text id="Her-plan-from-the-calculato" x="16.0" y="538.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B1C3A">Her plan (from the calculator)</text>
-<rect x="16.0" y="550.0" width="328.0" height="132.0" rx="18" fill="#FFFFFE" filter="url(#soft)"/>
-<text id="Today" x="30.0" y="574.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1B1C3A">Today</text>
-<text id="UGX-2-000-000" x="253.4" y="574.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E39A0B">UGX 2,000,000</text>
-<g id="progress">
-<rect x="30.0" y="582.0" width="300.0" height="6.0" rx="3.0" fill="#EFF0F6"/>
-<rect x="30.0" y="582.0" width="75.0" height="6.0" rx="3.0" fill="#E39A0B"/>
-</g>
-<text id="Every-month" x="30.0" y="614.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1B1C3A">Every month</text>
-<text id="UGX-300-000" x="262.5" y="614.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#15925A">UGX 300,000</text>
-<g id="progress-2">
-<rect x="30.0" y="622.0" width="300.0" height="6.0" rx="3.0" fill="#EFF0F6"/>
-<rect x="30.0" y="622.0" width="105.0" height="6.0" rx="3.0" fill="#15925A"/>
-</g>
-<text id="By-2030-at-12-a-year" x="30.0" y="654.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1B1C3A">By 2030 at 12% a year</text>
-<text id="UGX-28-4M" x="270.8" y="654.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#13827F">UGX 28.4M</text>
-<g id="progress-3">
-<rect x="30.0" y="662.0" width="300.0" height="6.0" rx="3.0" fill="#EFF0F6"/>
-<rect x="30.0" y="662.0" width="225.0" height="6.0" rx="3.0" fill="#13827F"/>
-</g>
+<rect x="241.7" y="516.0" width="96.3" height="24.0" rx="12.0" fill="#E6ECF5"/>
+<circle cx="255.7" cy="528.0" r="4.0" fill="#2E5FA8"/>
+<text id="Application" x="265.7" y="532.3" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#285494">Application</text>
 </g>
 <g id="footer">
 <rect x="0.0" y="716.0" width="360.0" height="84.0" fill="#FFFFFE"/>
 <line x1="0.0" y1="716.0" x2="360.0" y2="716.0" stroke="#E4E5EF" stroke-width="1"/>
-<g id="button-Record-application">
-<rect x="16.0" y="730.0" width="328.0" height="48.0" rx="12" fill="#044994"/>
-<g id="icon-plus" transform="translate(107.6 745.0) scale(0.7500)">
-<path d="M12 5v14" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="button-Appointment">
+<rect x="16.0" y="730.0" width="100.0" height="48.0" rx="12" fill="#FFFFFE" stroke="#E4E5EF" stroke-width="1"/>
+<text id="Appointment" x="23.7" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">Appointment</text>
 </g>
-<text id="Record-application" x="133.6" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Record application</text>
+<g id="button-Record-account-number">
+<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#044994"/>
+<g id="icon-wallet-2" transform="translate(147.0 745.0) scale(0.7500)">
+<path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Record-account-number" x="173.0" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Record account number</text>
 </g>
 </g>
 <rect id="gesture-bar" x="126.0" y="792.0" width="108.0" height="4.0" rx="2" fill="#1B1C3A" fill-opacity="0.45"/>
