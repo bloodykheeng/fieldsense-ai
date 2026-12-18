@@ -409,8 +409,8 @@ next.forEach(([t, d], i) => {
   s.addText(d, T({ x: M + 0.9, y: y + 0.45, w: 7, h: 0.45, fontSize: 16, color: HEX.mist }));
 });
 s.addText("Try it now", T({ x: M, y: 5.6, w: 3, h: 0.4, fontSize: 16, bold: true, color: HEX.green }));
-s.addText("sales-core-field-force.vercel.app", T({ x: M, y: 6.0, w: 6, h: 0.45, fontSize: 18, color: HEX.white,
-  hyperlink: { url: "https://sales-core-field-force.vercel.app" } }));
+s.addText("fieldsense-ai.vercel.app", T({ x: M, y: 6.0, w: 6, h: 0.45, fontSize: 18, color: HEX.white,
+  hyperlink: { url: "https://fieldsense-ai.vercel.app" } }));
 s.addText("[Name, title] · Nexa AI · [phone] · [email]", T({ x: M, y: 6.55, w: 8, h: 0.4, fontSize: 15, color: HEX.mist }));
 phone(s, "dist-order.png", 9.6, 1.05, 5.3, "Taking an order in the SalesCore app");
 s.addNotes("Close by booking step one: a demo with their managers and a few field staff, on their own phones. Leave " +

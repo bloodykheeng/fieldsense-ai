@@ -5,8 +5,9 @@
 
 ## Renamed, and a client edition (18 Dec 2026)
 
-- **SalesCore is now FieldSense AI** (the client partner's request). Renamed in place: this repo, its history and its
-  Vercel project. Local folders: `D:\coding\new wave\fieldsense ai\fieldsense-ai`. Older docs keep the old name where they record history.
+- **SalesCore is now FieldSense AI** (the client partner's request). Renamed in place: this repo (GitHub `bloodykheeng/fieldsense-ai`), its history and its Vercel project
+  (`fieldsense-ai`, live at https://fieldsense-ai.vercel.app; the old `sales-core-field-force.vercel.app` still
+  serves the same site). Local folders: `D:\coding\new wave\fieldsense ai\fieldsense-ai`. Older docs keep the old name where they record history.
 - **The Alpha edition**: `alpha.html`, the Investments industry only (`_src/sectors.py` key `i`, `NO_SWITCH`), for an
   investment fund manager. Decisions: [docs/decisions.md](docs/decisions.md) (18 Dec rows).
 - **This repo is public.** Working notes with names (the client's WhatsApp requests, meeting walkthroughs,
@@ -19,8 +20,8 @@
 - **SalesCore** is **Nexa AI's** field force product, sold to organisations with staff in the field (lenders, banks and
   SACCOs, insurers, distributors, NGOs). **New Wave Technologies builds it behind the scenes and is paid by Nexa AI**:
   nothing New Wave appears in the product, the prototype or the pitch (1 Dec 2026).
-- This repo is the **clickable pitch prototype** (GitHub `bloodykheeng/sales-core-field-force`, branch `main`, live on
-  Vercel at https://sales-core-field-force.vercel.app/prototype.html, redeployed on every push).
+- This repo is the **clickable pitch prototype** (GitHub `bloodykheeng/fieldsense-ai`, branch `main`, live on
+  Vercel at https://fieldsense-ai.vercel.app/prototype.html, redeployed on every push).
 - It was copied from the **Letshego Field Sales** prototype (`D:\coding\new wave\letshego\mockups`) and rebranded. The
   real system behind it is Letshego's (`D:\coding\new wave\letshego\letshego-workspace`: Laravel API, Next.js
   dashboard, Flutter app); SalesCore deliveries will be built on that code.

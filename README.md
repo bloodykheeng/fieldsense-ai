@@ -4,9 +4,9 @@ The pitch prototype of **FieldSense AI** (renamed from SalesCore on 18 Dec 2026)
 (lenders, banks and SACCOs, insurers, distributors, NGOs). An Android app for field teams and a web console for
 managers, built on the architecture of the Letshego Field Sales system (internal: see CLAUDE.md).
 
-- **Live:** https://sales-core-field-force.vercel.app (Vercel, static, no build step; redeploys on every push). `vercel.json` serves `prototype.html` at `/` (no redirect, no flash); there is no `index.html` because Vercel serves an existing file before a rewrite.
+- **Live:** https://fieldsense-ai.vercel.app (Vercel, static, no build step; redeploys on every push). `vercel.json` serves `prototype.html` at `/` (no redirect, no flash); there is no `index.html` because Vercel serves an existing file before a rewrite.
 - **Presenter's briefing** (for whoever presents SalesCore, not for clients): [BRIEFING.md](BRIEFING.md), web
-  version at https://sales-core-field-force.vercel.app/briefing.html (the pitch, driving the prototype, a
+  version at https://fieldsense-ai.vercel.app/briefing.html (the pitch, driving the prototype, a
   walkthrough script, what you can promise, questions to ask, likely questions).
 - **Screens:** 83: lending, the full worked example (23 web, 40 Android), plus Distribution and NGO (10 each: overview,
   people, records and orders / surveys tables on the web; home, record, form, two tab lists and Me on the phone).

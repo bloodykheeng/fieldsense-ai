@@ -20,7 +20,7 @@ session (or another developer) can pick up exactly where things stand. Title hin
 > "Handoff note" boilerplate.
 
 ## Gather state
-This folder (`fieldsense ai/sales-core-field-force`) is **one git repo** (remote `bloodykheeng/sales-core-field-force`, deployed to
+This folder (`fieldsense ai/sales-core-field-force`) is **one git repo** (remote `bloodykheeng/fieldsense-ai`, deployed to
 Vercel on every push to `main`). Collect:
 
 - Current branch: `git branch --show-current`
@@ -74,7 +74,7 @@ _Date: <YYYY-MM-DD HH:mm> · Author: Claude_
 
 ## Where the record lives
 - Docs written or updated: <README.md, BRIEFING.md, …: the next session reads those before the note>
-- Live prototype: https://sales-core-field-force.vercel.app (once the repo is connected to Vercel)
+- Live prototype: https://fieldsense-ai.vercel.app (once the repo is connected to Vercel)
 - Session transcript: `~/.claude/projects/<slug>/<session-id>.jsonl` (~NN MB).
   **Grep it, never read it whole.** Last resort only, for something this note failed to capture.
 

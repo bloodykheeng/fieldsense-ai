@@ -45,12 +45,12 @@ PROTO = r"""<!doctype html>
 <meta property="og:site_name" content="FieldSense AI prototype">
 <meta property="og:title" content="FieldSense AI: clickable prototype">
 <meta property="og:description" content="Prospects, leads generated, KYC completed: route plans with targets, a field app with GPS, and dashboards showing which prospects became clients. Illustrative data.">
-<meta property="og:url" content="https://sales-core-field-force.vercel.app/prototype.html">
-<meta property="og:image" content="https://sales-core-field-force.vercel.app/og-image.png">
+<meta property="og:url" content="https://fieldsense-ai.vercel.app/prototype.html">
+<meta property="og:image" content="https://fieldsense-ai.vercel.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://sales-core-field-force.vercel.app/og-image.png">
+<meta name="twitter:image" content="https://fieldsense-ai.vercel.app/og-image.png">
 <style>
   :root { --bg:#08182E; --bar:#0B2547; --ink:#EAF2F5; --muted:#9FB0C4; --accent:#F18514; }
   html, body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:14px "Segoe UI", system-ui, sans-serif; overflow:hidden; }

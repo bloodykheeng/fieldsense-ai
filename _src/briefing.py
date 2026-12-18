@@ -166,7 +166,7 @@ def main():
 <meta name="description" content="For FieldSense AI presenters: how the product works, how to drive the prototype, what to say, what to promise.">
 <meta property="og:title" content="FieldSense AI: presenter's briefing">
 <meta property="og:description" content="The pitch, the walkthrough script, what you can promise, and the questions to ask.">
-<meta property="og:image" content="https://sales-core-field-force.vercel.app/og-image.png">
+<meta property="og:image" content="https://fieldsense-ai.vercel.app/og-image.png">
 <style>{CSS}</style>
 </head>
 <body>

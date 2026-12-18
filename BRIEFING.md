@@ -4,7 +4,7 @@
 > How the product works, how to drive the prototype, what to say at each screen, what you may promise and what you
 > may not, and the questions to ask. Read it once before your first demo; keep it open during the meeting.
 >
-> **Prototype:** https://sales-core-field-force.vercel.app. Every screen link below opens that screen directly.
+> **Prototype:** https://fieldsense-ai.vercel.app. Every screen link below opens that screen directly.
 
 **Contents:** [1. The 30-second version](#1-the-30-second-version) · [2. The pitch](#2-the-pitch-ready-today-fitted-in-a-month) · [3. Words](#3-words-you-will-hear) · [4. Driving the prototype](#4-driving-the-prototype) · [5. Three sectors](#5-one-platform-three-sectors) · [6. Who is who](#6-who-is-who-in-the-demo) · [7. Walkthrough](#7-walkthrough-script-about-15-minutes) · [8. What you can promise](#8-what-you-can-promise) · [9. Questions to ask](#9-questions-to-ask-the-client) · [10. Likely questions](#10-likely-questions-and-short-answers) · [11. Watch-outs](#11-watch-outs)
 
@@ -82,10 +82,10 @@ data.
 - **H** shows every clickable area (handy when you are lost); **F** is full screen; **D** or the moon switches light
   and dark.
 - **Demo shortcut (not a feature):** on the dashboard, **click the name at the bottom left** to switch between
-  Patricia (head of sales, [W01](https://sales-core-field-force.vercel.app/prototype.html#w01)) and Moses (branch
-  manager, [W01b](https://sales-core-field-force.vercel.app/prototype.html#w01b)).
+  Patricia (head of sales, [W01](https://fieldsense-ai.vercel.app/prototype.html#w01)) and Moses (branch
+  manager, [W01b](https://fieldsense-ai.vercel.app/prototype.html#w01b)).
 - **Demo shortcut (not a feature):** on the app's sign-in
-  ([M2](https://sales-core-field-force.vercel.app/prototype.html#m02)), tap **Sarah** (sales agent) or **Joel**
+  ([M2](https://fieldsense-ai.vercel.app/prototype.html#m02)), tap **Sarah** (sales agent) or **Joel**
   (relationship officer), or a sector button.
 
 ---
@@ -101,16 +101,16 @@ web). Distribution and NGO show the same platform after its first month of fitti
 | Customer | Prospect → lead → client | Outlet (shop, kiosk, wholesaler) | Household |
 | At the visit | Lead details, KYC, loan application | Order, stock check, shelf photos | Registration, survey, follow-up |
 | Manager sees | Funnel, approvals, money lent | Coverage, orders, value, strike rate | Reach, surveys, enrolments |
-| Start here (web) | [W01 Sales overview](https://sales-core-field-force.vercel.app/prototype.html#w01) | [D1 Overview](https://sales-core-field-force.vercel.app/prototype.html#d01) | [N1 Overview](https://sales-core-field-force.vercel.app/prototype.html#n01) |
-| Start here (app) | [M3 Sarah's home](https://sales-core-field-force.vercel.app/prototype.html#m03) | [D2 David's home](https://sales-core-field-force.vercel.app/prototype.html#d02) | [N2 Grace's home](https://sales-core-field-force.vercel.app/prototype.html#n02) |
+| Start here (web) | [W01 Sales overview](https://fieldsense-ai.vercel.app/prototype.html#w01) | [D1 Overview](https://fieldsense-ai.vercel.app/prototype.html#d01) | [N1 Overview](https://fieldsense-ai.vercel.app/prototype.html#n01) |
+| Start here (app) | [M3 Sarah's home](https://fieldsense-ai.vercel.app/prototype.html#m03) | [D2 David's home](https://fieldsense-ai.vercel.app/prototype.html#d02) | [N2 Grace's home](https://fieldsense-ai.vercel.app/prototype.html#n02) |
 
-Shared by every sector: [locations](https://sales-core-field-force.vercel.app/prototype.html#w11),
-[users](https://sales-core-field-force.vercel.app/prototype.html#w12),
-[roles and access](https://sales-core-field-force.vercel.app/prototype.html#w12c),
-[targets](https://sales-core-field-force.vercel.app/prototype.html#w10),
-[journey plans](https://sales-core-field-force.vercel.app/prototype.html#w10d),
-[field map](https://sales-core-field-force.vercel.app/prototype.html#w04) and
-[reports and audit](https://sales-core-field-force.vercel.app/prototype.html#w13).
+Shared by every sector: [locations](https://fieldsense-ai.vercel.app/prototype.html#w11),
+[users](https://fieldsense-ai.vercel.app/prototype.html#w12),
+[roles and access](https://fieldsense-ai.vercel.app/prototype.html#w12c),
+[targets](https://fieldsense-ai.vercel.app/prototype.html#w10),
+[journey plans](https://fieldsense-ai.vercel.app/prototype.html#w10d),
+[field map](https://fieldsense-ai.vercel.app/prototype.html#w04) and
+[reports and audit](https://fieldsense-ai.vercel.app/prototype.html#w13).
 
 **Pick the sector closest to the client before the meeting** and lead with it. Show the other two for a minute at
 the end: "the same platform, set up for a distributor and for an NGO".
@@ -121,14 +121,14 @@ the end: "the same platform, set up for a distributor and for an NGO".
 
 | Person | Role | Where you meet them |
 |---|---|---|
-| **Patricia Nankya** | Head of Sales, all branches | [W01](https://sales-core-field-force.vercel.app/prototype.html#w01) |
-| **Moses Okello** | Branch manager, Kampala East | [W01b](https://sales-core-field-force.vercel.app/prototype.html#w01b), [W04](https://sales-core-field-force.vercel.app/prototype.html#w04), approvals |
-| **Sarah Namuli** | Sales agent: finds prospects, makes leads | [M3](https://sales-core-field-force.vercel.app/prototype.html#m03), [W03](https://sales-core-field-force.vercel.app/prototype.html#w03) |
-| **Joel Byaruhanga** | Relationship officer: visits leads, KYC, loan applications | [M20](https://sales-core-field-force.vercel.app/prototype.html#m20) |
-| **Christine Apio** | Officer whose check-in was refused (1.4 km away) | [W04](https://sales-core-field-force.vercel.app/prototype.html#w04) |
-| **Florence Nambi** | The customer in the story | [M9](https://sales-core-field-force.vercel.app/prototype.html#m09), [W06](https://sales-core-field-force.vercel.app/prototype.html#w06) |
-| **David Okello** · **Grace Atim** | Sales rep · sales manager (Distribution) | [D2](https://sales-core-field-force.vercel.app/prototype.html#d02), [D1](https://sales-core-field-force.vercel.app/prototype.html#d01) |
-| **Grace Nakato** · **Ruth Achieng** | Field officer · programme manager (NGO) | [N2](https://sales-core-field-force.vercel.app/prototype.html#n02), [N1](https://sales-core-field-force.vercel.app/prototype.html#n01) |
+| **Patricia Nankya** | Head of Sales, all branches | [W01](https://fieldsense-ai.vercel.app/prototype.html#w01) |
+| **Moses Okello** | Branch manager, Kampala East | [W01b](https://fieldsense-ai.vercel.app/prototype.html#w01b), [W04](https://fieldsense-ai.vercel.app/prototype.html#w04), approvals |
+| **Sarah Namuli** | Sales agent: finds prospects, makes leads | [M3](https://fieldsense-ai.vercel.app/prototype.html#m03), [W03](https://fieldsense-ai.vercel.app/prototype.html#w03) |
+| **Joel Byaruhanga** | Relationship officer: visits leads, KYC, loan applications | [M20](https://fieldsense-ai.vercel.app/prototype.html#m20) |
+| **Christine Apio** | Officer whose check-in was refused (1.4 km away) | [W04](https://fieldsense-ai.vercel.app/prototype.html#w04) |
+| **Florence Nambi** | The customer in the story | [M9](https://fieldsense-ai.vercel.app/prototype.html#m09), [W06](https://fieldsense-ai.vercel.app/prototype.html#w06) |
+| **David Okello** · **Grace Atim** | Sales rep · sales manager (Distribution) | [D2](https://fieldsense-ai.vercel.app/prototype.html#d02), [D1](https://fieldsense-ai.vercel.app/prototype.html#d01) |
+| **Grace Nakato** · **Ruth Achieng** | Field officer · programme manager (NGO) | [N2](https://fieldsense-ai.vercel.app/prototype.html#n02), [N1](https://fieldsense-ai.vercel.app/prototype.html#n01) |
 
 **The story to tell (lending), Florence Nambi:** Sarah met her at Kiwatule market and saved her as a prospect. The
 next day Florence wanted UGX 6M for a sewing machine, so Sarah made her a lead. Moses put her on Joel's visit plan.
@@ -141,49 +141,49 @@ it; when the loan is disbursed she becomes a customer, counted for Sarah, Joel a
 
 Lending, start to finish. Swap in the client's sector where you can.
 
-1. **[W00 Sign in](https://sales-core-field-force.vercel.app/prototype.html#w00):** "One sign-in for head office,
+1. **[W00 Sign in](https://fieldsense-ai.vercel.app/prototype.html#w00):** "One sign-in for head office,
    branches and the field, with a code to the email on every new sign-in."
-2. **[W01 Sales overview](https://sales-core-field-force.vercel.app/prototype.html#w01)** (Patricia): "The whole field
+2. **[W01 Sales overview](https://fieldsense-ai.vercel.app/prototype.html#w01)** (Patricia): "The whole field
    on one page: prospects, leads, KYC completed, 786 loans disbursed this quarter. Every number opens the list behind
    it. Down here: who needs attention today, flagged automatically."
-3. **[W02 Agents](https://sales-core-field-force.vercel.app/prototype.html#w02) → [W03 Sarah](https://sales-core-field-force.vercel.app/prototype.html#w03):**
+3. **[W02 Agents](https://fieldsense-ai.vercel.app/prototype.html#w02) → [W03 Sarah](https://fieldsense-ai.vercel.app/prototype.html#w03):**
    "Each agent against their target, and where Sarah actually worked this quarter, from GPS."
-4. **Switch to Moses** (click the name, bottom left) → **[W01b Kampala East today](https://sales-core-field-force.vercel.app/prototype.html#w01b):**
-   "A branch manager sees their branch only, today." → **[W04 Field map](https://sales-core-field-force.vercel.app/prototype.html#w04):**
+4. **Switch to Moses** (click the name, bottom left) → **[W01b Kampala East today](https://fieldsense-ai.vercel.app/prototype.html#w01b):**
+   "A branch manager sees their branch only, today." → **[W04 Field map](https://fieldsense-ai.vercel.app/prototype.html#w04):**
    "Christine's check-in was refused: she was 1.4 km from the customer. It must be within 50 m. That is how you know
    visits really happened."
-5. **[W10 Targets](https://sales-core-field-force.vercel.app/prototype.html#w10) → [W10b Sarah's week](https://sales-core-field-force.vercel.app/prototype.html#w10b),**
-   then **[W10d Journey plans](https://sales-core-field-force.vercel.app/prototype.html#w10d) → [W10e Kiwatule leads](https://sales-core-field-force.vercel.app/prototype.html#w10e):**
+5. **[W10 Targets](https://fieldsense-ai.vercel.app/prototype.html#w10) → [W10b Sarah's week](https://fieldsense-ai.vercel.app/prototype.html#w10b),**
+   then **[W10d Journey plans](https://fieldsense-ai.vercel.app/prototype.html#w10d) → [W10e Kiwatule leads](https://fieldsense-ai.vercel.app/prototype.html#w10e):**
    "Targets say where to work and how much; journey plans say whom to visit, in order."
-6. **The app as Sarah** ([M2](https://sales-core-field-force.vercel.app/prototype.html#m02) → Sarah):
-   [M3 Home](https://sales-core-field-force.vercel.app/prototype.html#m03) (today's target 32 of 50) →
-   **Add prospect** → [M5](https://sales-core-field-force.vercel.app/prototype.html#m05) (name, phone, location in
-   seconds) → [M6 My prospects](https://sales-core-field-force.vercel.app/prototype.html#m06) →
-   [M7 Aisha](https://sales-core-field-force.vercel.app/prototype.html#m07) → **Make a lead** →
-   [M7b](https://sales-core-field-force.vercel.app/prototype.html#m07b) → [M7c Lead created](https://sales-core-field-force.vercel.app/prototype.html#m07c).
+6. **The app as Sarah** ([M2](https://fieldsense-ai.vercel.app/prototype.html#m02) → Sarah):
+   [M3 Home](https://fieldsense-ai.vercel.app/prototype.html#m03) (today's target 32 of 50) →
+   **Add prospect** → [M5](https://fieldsense-ai.vercel.app/prototype.html#m05) (name, phone, location in
+   seconds) → [M6 My prospects](https://fieldsense-ai.vercel.app/prototype.html#m06) →
+   [M7 Aisha](https://fieldsense-ai.vercel.app/prototype.html#m07) → **Make a lead** →
+   [M7b](https://fieldsense-ai.vercel.app/prototype.html#m07b) → [M7c Lead created](https://fieldsense-ai.vercel.app/prototype.html#m07c).
    Say: "All of this works with no network."
-7. **The app as Joel** ([M2](https://sales-core-field-force.vercel.app/prototype.html#m02) → Joel):
-   [M20 Home](https://sales-core-field-force.vercel.app/prototype.html#m20) → **Plan** →
-   [M21b Kiwatule leads](https://sales-core-field-force.vercel.app/prototype.html#m21b) → **Check in** at Florence →
-   [M9 her record](https://sales-core-field-force.vercel.app/prototype.html#m09) ("checked in 9 m away") →
-   [M10](https://sales-core-field-force.vercel.app/prototype.html#m10) and
-   [M11](https://sales-core-field-force.vercel.app/prototype.html#m11) (details, ID, photos) →
-   [M13 KYC checks](https://sales-core-field-force.vercel.app/prototype.html#m13) →
-   [M14 calculator](https://sales-core-field-force.vercel.app/prototype.html#m14) →
-   [M15 submit](https://sales-core-field-force.vercel.app/prototype.html#m15) →
-   [M16b check out](https://sales-core-field-force.vercel.app/prototype.html#m16b).
-8. **Back on the web: [W06 Florence](https://sales-core-field-force.vercel.app/prototype.html#w06):** "Her whole
-   journey on one page: who did what, when and where." → [W07 Approvals](https://sales-core-field-force.vercel.app/prototype.html#w07) →
-   [W08 Decision](https://sales-core-field-force.vercel.app/prototype.html#w08): "Everything the officer captured, in
+7. **The app as Joel** ([M2](https://fieldsense-ai.vercel.app/prototype.html#m02) → Joel):
+   [M20 Home](https://fieldsense-ai.vercel.app/prototype.html#m20) → **Plan** →
+   [M21b Kiwatule leads](https://fieldsense-ai.vercel.app/prototype.html#m21b) → **Check in** at Florence →
+   [M9 her record](https://fieldsense-ai.vercel.app/prototype.html#m09) ("checked in 9 m away") →
+   [M10](https://fieldsense-ai.vercel.app/prototype.html#m10) and
+   [M11](https://fieldsense-ai.vercel.app/prototype.html#m11) (details, ID, photos) →
+   [M13 KYC checks](https://fieldsense-ai.vercel.app/prototype.html#m13) →
+   [M14 calculator](https://fieldsense-ai.vercel.app/prototype.html#m14) →
+   [M15 submit](https://fieldsense-ai.vercel.app/prototype.html#m15) →
+   [M16b check out](https://fieldsense-ai.vercel.app/prototype.html#m16b).
+8. **Back on the web: [W06 Florence](https://fieldsense-ai.vercel.app/prototype.html#w06):** "Her whole
+   journey on one page: who did what, when and where." → [W07 Approvals](https://fieldsense-ai.vercel.app/prototype.html#w07) →
+   [W08 Decision](https://fieldsense-ai.vercel.app/prototype.html#w08): "Everything the officer captured, in
    one place. The officer who prepared it can never approve it."
-9. **[W12 Users](https://sales-core-field-force.vercel.app/prototype.html#w12) → [W12c Roles](https://sales-core-field-force.vercel.app/prototype.html#w12c) → [W13 Audit](https://sales-core-field-force.vercel.app/prototype.html#w13):**
+9. **[W12 Users](https://fieldsense-ai.vercel.app/prototype.html#w12) → [W12c Roles](https://fieldsense-ai.vercel.app/prototype.html#w12c) → [W13 Audit](https://fieldsense-ai.vercel.app/prototype.html#w13):**
    "Who can see and do what, and a record of every change."
-10. **Other sectors, one minute each:** [D1](https://sales-core-field-force.vercel.app/prototype.html#d01) →
-    [D2 David's home](https://sales-core-field-force.vercel.app/prototype.html#d02) →
-    [D4 New order](https://sales-core-field-force.vercel.app/prototype.html#d04); then
-    [N1](https://sales-core-field-force.vercel.app/prototype.html#n01) →
-    [N2 Grace's home](https://sales-core-field-force.vercel.app/prototype.html#n02) →
-    [N4 Survey](https://sales-core-field-force.vercel.app/prototype.html#n04). "Same platform, their words, their forms."
+10. **Other sectors, one minute each:** [D1](https://fieldsense-ai.vercel.app/prototype.html#d01) →
+    [D2 David's home](https://fieldsense-ai.vercel.app/prototype.html#d02) →
+    [D4 New order](https://fieldsense-ai.vercel.app/prototype.html#d04); then
+    [N1](https://fieldsense-ai.vercel.app/prototype.html#n01) →
+    [N2 Grace's home](https://fieldsense-ai.vercel.app/prototype.html#n02) →
+    [N4 Survey](https://fieldsense-ai.vercel.app/prototype.html#n04). "Same platform, their words, their forms."
 11. **Close with the month:** "This is ready today. Give us a week with your team and we fit it to you; about a month
     from yes, your people are using it. Next step: a live demo on your own phones."
 
@@ -267,9 +267,9 @@ is spent fitting it to you, not testing whether it works.
 - **Lead with the client's sector** and the problem they told you about; don't walk all 83 screens.
 - **Never say "we will build"**. Say "we set up", "we fit", "we add". The product exists.
 - **Some screens show integrations that are on request:** the face match score and credit check on
-  [W08](https://sales-core-field-force.vercel.app/prototype.html#w08), the ID check on
-  [M11](https://sales-core-field-force.vercel.app/prototype.html#m11), and the scheduled reports and integrations on
-  [W13](https://sales-core-field-force.vercel.app/prototype.html#w13). If asked: "that connects to the national ID /
+  [W08](https://fieldsense-ai.vercel.app/prototype.html#w08), the ID check on
+  [M11](https://fieldsense-ai.vercel.app/prototype.html#m11), and the scheduled reports and integrations on
+  [W13](https://fieldsense-ai.vercel.app/prototype.html#w13). If asked: "that connects to the national ID /
   credit bureau service; we add it when you have access".
 - **Sign-in:** the web sign-in shows "Continue with Microsoft" and the app "Continue with Google". Google sign-in
   exists today; Microsoft is on request.
