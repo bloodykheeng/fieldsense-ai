@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FieldSense AI for Alpha · Prototype</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Clickable prototype of FieldSense AI, the field force platform from Nexa AI (sample data): the Android field app (prospects, leads, KYC with NIRA ID) and the web console for branch managers and head office.">
+<meta name="theme-color" content="#044994">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FieldSense AI prototype">
+<meta property="og:title" content="FieldSense AI: clickable prototype">
+<meta property="og:description" content="Prospects, leads generated, KYC completed: route plans with targets, a field app with GPS, and dashboards showing which prospects became clients. Illustrative data.">
+<meta property="og:url" content="https://sales-core-field-force.vercel.app/prototype.html">
+<meta property="og:image" content="https://sales-core-field-force.vercel.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sales-core-field-force.vercel.app/og-image.png">
+<style>
+  :root { --bg:#08182E; --bar:#0B2547; --ink:#EAF2F5; --muted:#9FB0C4; --accent:#F18514; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:14px "Segoe UI", system-ui, sans-serif; overflow:hidden; }
+  body.fs #stage { inset:0; }
+  body.fs #bar { transform:translateY(100%); transition:transform .25s; }
+  body.fs.peek #bar { transform:none; }
+  #stage { position:absolute; inset:0 0 44px 0; display:flex; align-items:center; justify-content:center; }
+  #frame { position:relative; }
+  #frame.mobile { border:10px solid #0A101C; border-radius:36px; box-shadow:0 0 0 2px #333; overflow:hidden; }
+  #frame img { display:block; width:100%; height:100%; user-select:none; -webkit-user-drag:none; transition:opacity .15s; }
+  #frame.loading img { opacity:.25; }
+  #msg { position:absolute; inset:0; display:none; align-items:center; justify-content:center; text-align:center; color:#fff; background:rgba(20,20,43,.85); font-size:15px; padding:20px; }
+  #frame.failed #msg { display:flex; }
+  #ready { color:var(--muted); font-size:12.5px; }
+  .hot { position:absolute; cursor:pointer; border-radius:6px; }
+  .flash .hot, .show .hot { background:rgba(251,212,5,.20); outline:2px solid rgba(251,212,5,.85); }
+  .flash .hot { transition:background .6s, outline-color .6s; }
+  #bar { position:absolute; left:0; right:0; bottom:0; height:44px; background:var(--bar); display:flex; align-items:center; gap:10px; padding:0 14px; }
+  #bar button, #bar select { background:#1F3354; color:var(--ink); border:1px solid #2E4A73; border-radius:6px; height:30px; padding:0 10px; font:inherit; cursor:pointer; }
+  #bar select { max-width:340px; }
+  #bar .sp { flex:1; }
+  #bar button.on { background:var(--accent); color:#0F1726; border-color:var(--accent); font-weight:600; }
+  #bar > * { white-space:nowrap; flex-shrink:0; }
+  #bar .hint { overflow:hidden; text-overflow:ellipsis; flex-shrink:1; min-width:0; }
+  @media (max-width:1500px) { #bar .hint { display:none; } }
+  /* phones */
+  #rotate { position:absolute; left:50%; bottom:52px; transform:translateX(-50%); background:#1F3354; color:var(--ink); font-size:12.5px; padding:6px 12px; border-radius:999px; display:none; white-space:nowrap; }
+  body.small.portrait.webscreen #rotate { display:block; }
+  @media (max-width:760px) {
+    #bar { gap:6px; padding:0 8px; }
+    #bar .pill, #bar #ready, #bar .sp, #bar .long { display:none; }
+    #bar select { flex:1 1 auto; min-width:0; max-width:none; }
+    #bar button { padding:0 9px; }
+    #frame.mobile { border:0; border-radius:0; box-shadow:none; }
+  }
+  #bar .hint { color:var(--muted); font-size:12.5px; }
+  #bar .pill { color:#0F1726; background:var(--accent); border-radius:10px; padding:1px 8px; font-weight:600; font-size:12px; }
+</style></head><body>
+<div id="stage"><div id="frame"><img id="img" alt=""><div id="msg">This screen could not load. Check the internet connection, then press → or pick it again.</div></div></div>
+<div id="rotate">Turn your phone sideways for the web screens</div>
+<div id="bar">
+  <button id="prev" title="Previous (←)">&#8592;</button>
+  <select id="sector" style="display:none"><option value="lending">Lending</option><option value="distribution">Distribution</option><option value="ngo">NGO</option><option value="investments">Investments</option></select>
+  <select id="pick"></select>
+  <button id="next" title="Next (→)">&#8594;</button>
+  <button id="web">Web<span class="long"> console</span></button><button id="mob">Adviser<span class="long"> app (Android)</span></button>
+  <button id="fs" title="Full screen (F) · Esc to exit">&#x26F6;<span class="long"> Full screen</span></button>
+  <span id="ready"></span><span class="sp"></span>
+  <span class="hint">← → keys · H hotspots · F full screen · D dark mode · Esc exit</span>
+  <span class="pill">Illustrative data</span>
+</div>
+<script>
+const SCREENS = [{"key": "i01", "title": "I1 Investments: overview", "src": "web/i1-investments-overview.svg", "w": 1920, "h": 1080, "mobile": false, "sector": "investments", "links": [[14, 124, 236, 40, "i01"], [14, 192, 236, 40, "i09"], [14, 234, 236, 40, "i10"], [14, 302, 236, 40, "i11"], [14, 344, 236, 40, "i11"], [16, 900, 232, 88, "i02"], [0, 1004, 208, 76, "i01"], [212, 1020, 40, 44, "w00"], [1736, 14, 38, 40, "!theme"], [1239.4, 428, 648.6, 52, "i10"], [1239.4, 480, 648.6, 52, "i10"], [1239.4, 532, 648.6, 52, "i10"], [1239.4, 584, 648.6, 52, "i09"], [296, 350, 923.4, 300, "i10"], [296, 782.0, 1592, 52.8, "i09"], [296, 834.8, 1592, 52.8, "i09"], [296, 887.6, 1592, 52.8, "i09"], [296, 940.4, 1592, 52.8, "i09"], [296, 993.2, 1592, 52.8, "i09"]]}, {"key": "i09", "title": "I9 Investments: advisers", "src": "web/i9-investments-advisers.svg", "w": 1920, "h": 1080, "mobile": false, "sector": "investments", "links": [[14, 124, 236, 40, "i01"], [14, 192, 236, 40, "i09"], [14, 234, 236, 40, "i10"], [14, 302, 236, 40, "i11"], [14, 344, 236, 40, "i11"], [16, 900, 232, 88, "i02"], [0, 1004, 208, 76, "i01"], [212, 1020, 40, 44, "w00"], [1736, 14, 38, 40, "!theme"], [296, 230, 1592, 72, "i10"], [296, 302, 1592, 72, "i10"], [296, 374, 1592, 72, "i10"], [296, 446, 1592, 72, "i10"], [296, 518, 1592, 72, "i10"], [296, 590, 1592, 72, "i10"], [296, 662, 1592, 72, "i10"]]}, {"key": "i10", "title": "I10 Investments: investors", "src": "web/i10-investments-investors.svg", "w": 1920, "h": 1080, "mobile": false, "sector": "investments", "links": [[14, 124, 236, 40, "i01"], [14, 192, 236, 40, "i09"], [14, 234, 236, 40, "i10"], [14, 302, 236, 40, "i11"], [14, 344, 236, 40, "i11"], [16, 900, 232, 88, "i02"], [0, 1004, 208, 76, "i01"], [212, 1020, 40, 44, "w00"], [1736, 14, 38, 40, "!theme"]]}, {"key": "i11", "title": "I11 Investments: applications", "src": "web/i11-investments-applications.svg", "w": 1920, "h": 1080, "mobile": false, "sector": "investments", "links": [[14, 124, 236, 40, "i01"], [14, 192, 236, 40, "i09"], [14, 234, 236, 40, "i10"], [14, 302, 236, 40, "i11"], [14, 344, 236, 40, "i11"], [16, 900, 232, 88, "i02"], [0, 1004, 208, 76, "i01"], [212, 1020, 40, 44, "w00"], [1736, 14, 38, 40, "!theme"], [296, 230, 1592, 72, "i09"], [296, 302, 1592, 72, "i09"], [296, 374, 1592, 72, "i09"], [296, 446, 1592, 72, "i09"], [296, 518, 1592, 72, "i09"]]}, {"key": "i02", "title": "I2 Investments: home (investment adviser)", "src": "mobile/i2-investments-home-investment-adviser.svg", "w": 360, "h": 800, "mobile": true, "sector": "investments", "links": [[304, 50, 40, 40, "i05"], [16, 430, 328, 60, "i03"], [30.0, 494, 145.0, 36, "i04"], [185.0, 494, 145.0, 36, "i05"], [16, 582, 328, 42, "i03"], [16, 624, 328, 42, "i03"], [16, 666, 328, 42, "i03"], [12.0, 716, 84.0, 64, "i02"], [96.0, 716, 84.0, 64, "i05"], [180.0, 716, 84.0, 64, "i06"], [264.0, 716, 84.0, 64, "i07"]]}, {"key": "i03", "title": "I3 Investments: Sarah Nambi", "src": "mobile/i3-investments-sarah-nambi.svg", "w": 360, "h": 800, "mobile": true, "sector": "investments", "links": [[0, 24, 56, 56, "!back:i02"], [252, 102, 92, 40, "i04"], [16, 730, 328, 48, "i04"]]}, {"key": "i04", "title": "I4 Investments: investment application", "src": "mobile/i4-investments-investment-application.svg", "w": 360, "h": 800, "mobile": true, "sector": "investments", "links": [[0, 24, 56, 56, "!back:i03"], [16, 730, 100, 48, "i03"], [128, 730, 216, 48, "i06"]]}, {"key": "i05", "title": "I5 Investments: contacts", "src": "mobile/i5-investments-contacts.svg", "w": 360, "h": 800, "mobile": true, "sector": "investments", "links": [[16, 96, 328, 62, "i03"], [16, 166, 328, 62, "i03"], [16, 236, 328, 62, "i03"], [16, 306, 328, 62, "i03"], [16, 376, 328, 62, "i03"], [12.0, 716, 84.0, 64, "i02"], [96.0, 716, 84.0, 64, "i05"], [180.0, 716, 84.0, 64, "i06"], [264.0, 716, 84.0, 64, "i07"]]}, {"key": "i06", "title": "I6 Investments: applications", "src": "mobile/i6-investments-applications.svg", "w": 360, "h": 800, "mobile": true, "sector": "investments", "links": [[16, 96, 328, 62, "i03"], [16, 166, 328, 62, "i03"], [16, 236, 328, 62, "i03"], [16, 306, 328, 62, "i03"], [16, 650, 328, 46, "i04"], [12.0, 716, 84.0, 64, "i02"], [96.0, 716, 84.0, 64, "i05"], [180.0, 716, 84.0, 64, "i06"], [264.0, 716, 84.0, 64, "i07"]]}, {"key": "i07", "title": "I7 Investments: me (investment adviser)", "src": "mobile/i7-investments-me-investment-adviser.svg", "w": 360, "h": 800, "mobile": true, "sector": "investments", "links": [[16, 466, 328, 48, "m02"], [12.0, 716, 84.0, 64, "i02"], [96.0, 716, 84.0, 64, "i05"], [180.0, 716, 84.0, 64, "i06"], [264.0, 716, 84.0, 64, "i07"]]}];
+const AUTO = { m01: ['m02', 1800] };  // splash moves on by itself
+let order = [];
+// The sector switch: the arrows, the screen list and the Web / App buttons stay inside one sector.
+const START = { lending: ['w00', 'm01'], distribution: ['d01', 'd02'], ngo: ['n01', 'n02'], investments: ['i01', 'i02'] };
+let sector = null;
+function setSector(sec) {
+  if (sec === sector) return;
+  sector = sec; document.getElementById('sector').value = sec;
+  // Shared platform screens (locations, users, reports, targets, plans, field map) belong to every sector.
+  const mine = SCREENS.filter(s => s.sector === sec || s.sector === 'core');
+  order = mine.map(s => s.key);
+  pick.innerHTML = '';
+  mine.forEach(s => { const o = document.createElement('option');
+    o.value = s.key; o.textContent = s.title; pick.appendChild(o); });
+}
+const byKey = Object.fromEntries(SCREENS.map(s => [s.key, s]));
+// Download every screen up front so the walkthrough keeps working if the connection drops.
+let theme = 'light';
+try { theme = localStorage.getItem('fieldsense-theme') || 'light'; } catch (e) {}
+const srcOf = s => theme === 'dark' ? s.src.replace(/^(web|mobile)\//, '$1-dark/') : s.src;
+const CACHE = {}; let loaded = 0;
+function preload() {
+  loaded = 0;
+  SCREENS.forEach(s => {
+    const im = new Image();
+    im.onload = () => { loaded++; document.getElementById('ready').textContent =
+      loaded === SCREENS.length ? '✓ Offline-ready' : `Loading ${loaded}/${SCREENS.length}…`; };
+    im.src = srcOf(s); CACHE[theme + s.key] = im;
+  });
+}
+preload();
+const img = document.getElementById('img'), frame = document.getElementById('frame'), pick = document.getElementById('pick');
+let cur = null, showAll = location.search.includes('show');
+function fit() {
+  if (!cur) return;
+  const s = byKey[cur], st = document.getElementById('stage');
+  const small = innerWidth <= 760;
+  document.body.classList.toggle('small', small);
+  document.body.classList.toggle('portrait', innerHeight > innerWidth);
+  document.body.classList.toggle('webscreen', !s.mobile);
+  const pad = small ? 0 : (s.mobile ? 60 : 16), bw = (s.mobile && !small) ? 20 : 0;
+  const k = Math.min((st.clientWidth - pad) / s.w, (st.clientHeight - pad) / s.h, small ? 3 : (s.mobile ? 1.1 : 1));
+  frame.style.width = (s.w * k + bw) + 'px'; frame.style.height = (s.h * k + bw) + 'px';
+}
+const hist = [];   // screens visited, so app back arrows return to where you came from
+function back(fallback) { const prev = hist.pop(); go(prev && byKey[prev] ? prev : fallback, true, false); }
+function go(key, push = true, record = true) {
+  if (!byKey[key]) key = order[0] || 'i01';
+  const sec = byKey[key].sector;
+  setSector(sec === 'core' ? (sector || 'investments') : sec);
+  if (record && cur && cur !== key) { hist.push(cur); if (hist.length > 60) hist.shift(); }
+  cur = key; const s = byKey[key];
+  frame.className = s.mobile ? 'mobile' : ''; if (showAll) frame.classList.add('show');
+  const cached = CACHE[theme + key];
+  if (cached && cached.complete && cached.naturalWidth) { img.src = cached.src; }
+  else {
+    frame.classList.add('loading');
+    img.onload = () => frame.classList.remove('loading', 'failed');
+    img.onerror = () => { frame.classList.remove('loading'); frame.classList.add('failed'); };
+    img.src = srcOf(s);
+  }
+  frame.querySelectorAll('.hot').forEach(h => h.remove());
+  s.links.forEach(([x, y, w, h, t]) => {
+    const isBack = t.startsWith('!back:'), isTab = t.startsWith('!tab:');
+    const dest = isTab ? t.slice(5) : t;
+    if (t !== '!theme' && !isBack && !byKey[dest]) return;
+    const a = document.createElement('div'); a.className = 'hot';
+    a.title = t === '!theme' ? 'Light / dark mode' : (isBack ? 'Back' : byKey[dest].title);
+    Object.assign(a.style, { left: x / s.w * 100 + '%', top: y / s.h * 100 + '%', width: w / s.w * 100 + '%', height: h / s.h * 100 + '%' });
+    a.onclick = e => { e.stopPropagation(); if (t === '!theme') toggleTheme(); else if (isBack) back(t.slice(6));
+      else if (isTab) go(dest, true, false); else go(t); };
+    frame.appendChild(a);
+  });
+  pick.value = key; fit();
+  document.getElementById('web').classList.toggle('on', !s.mobile);
+  document.getElementById('mob').classList.toggle('on', s.mobile);
+  clearTimeout(window._auto); if (AUTO[key]) window._auto = setTimeout(() => go(AUTO[key][0]), AUTO[key][1]);
+  if (push) history.replaceState(null, '', '#' + key);
+}
+frame.addEventListener('click', () => { frame.classList.add('flash'); setTimeout(() => frame.classList.remove('flash'), 700); });
+function step(d) { const i = order.indexOf(cur); go(order[(i + d + order.length) % order.length]); }
+document.getElementById('prev').onclick = () => step(-1);
+document.getElementById('next').onclick = () => step(1);
+document.getElementById('web').onclick = () => go(START[sector][0]);
+document.getElementById('mob').onclick = () => go(START[sector][1]);
+document.getElementById('sector').onchange = e => go(START[e.target.value][innerWidth <= 760 ? 1 : 0]);
+pick.onchange = () => go(pick.value);
+addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') step(1); else if (e.key === 'ArrowLeft') step(-1);
+  else if (e.key.toLowerCase() === 'h') { showAll = !showAll; frame.classList.toggle('show', showAll); }
+});
+// the moon buttons in the console's top bar and on the app's Me screen switch light / dark
+function toggleTheme() {
+  theme = theme === 'dark' ? 'light' : 'dark';
+  try { localStorage.setItem('fieldsense-theme', theme); } catch (e) {}
+  preload(); go(cur, false);
+}
+addEventListener('keydown', e => { if (e.key.toLowerCase() === 'd' && e.target.tagName !== 'SELECT') toggleTheme(); });
+const fsBtn = document.getElementById('fs');
+function toggleFs() { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); }
+fsBtn.onclick = toggleFs;
+document.addEventListener('fullscreenchange', () => {
+  const on = !!document.fullscreenElement;
+  document.body.classList.toggle('fs', on);
+  fsBtn.innerHTML = on ? '&#x2715; Exit full screen' : '&#x26F6; Full screen';
+  setTimeout(fit, 50);
+});
+// in full screen the bar hides; move the mouse to the bottom edge to bring it back
+addEventListener('mousemove', e => document.body.classList.toggle('peek', e.clientY > innerHeight - 70));
+addEventListener('keydown', e => { if (e.key.toLowerCase() === 'f' && e.target.tagName !== 'SELECT') toggleFs(); });
+addEventListener('resize', fit);
+go(location.hash.slice(1) || (innerWidth <= 760 ? 'i02' : 'i01'), false);
+</script></body></html>

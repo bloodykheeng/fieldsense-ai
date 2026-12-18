@@ -1,6 +1,6 @@
-# SalesCore Field Force: clickable prototype
+# FieldSense AI (formerly SalesCore): clickable prototype
 
-The pitch prototype of **SalesCore**, the field force platform Nexa AI sells to organisations with staff in the field
+The pitch prototype of **FieldSense AI** (renamed from SalesCore on 18 Dec 2026), the field force platform Nexa AI sells to organisations with staff in the field
 (lenders, banks and SACCOs, insurers, distributors, NGOs). An Android app for field teams and a web console for
 managers, built on the architecture of the Letshego Field Sales system (internal: see CLAUDE.md).
 
@@ -13,6 +13,10 @@ managers, built on the architecture of the Letshego Field Sales system (internal
   Locations, users, reports, targets, plans and the field map are shared by every sector (`CORE_KEYS`). Sector switches
   also sit inside the mockup: both sign-in screens, each sector's web pages and the phone's Me. Light and dark mode, clickable hotspots. The viewer's
   **Sector** selector (Lending, Distribution, NGO) keeps the arrows, the list and the Web / App buttons in one sector.
+- **Alpha edition** (18 Dec 2026): `alpha.html` shows only the Investments industry (screens i01 to i11: the
+  distribution overview, advisers, investors, applications; the adviser's home, an investor, the investment
+  application, contacts, applications and Me), opened on its overview, with no sector selector. Built by `build.py`
+  from the same screens (`write_alpha`); `noindex`. The general prototype lists Investments in its selector too.
 - **Data is sample data.** Names, figures and places are illustrative. The worked example is a lender (the Letshego
   flow: prospect, lead, KYC, loan application, approval, disbursement); other sectors follow (see `docs/`).
 - **Brand:** SalesCore's own colours (salescoresuite.com): blue `#044994` and orange `#F18514`. The mark redraws

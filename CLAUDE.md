@@ -1,7 +1,18 @@
-# SalesCore Field Force: prototype (agent notes)
+# FieldSense AI (formerly SalesCore): prototype (agent notes)
 
 **Start every session here, then the newest note in `.claude/handoffs/` (`/handoffpass`), then
 [docs/decisions.md](docs/decisions.md).** `/handoff` writes a new note when a session ends.
+
+## Renamed, and a client edition (18 Dec 2026)
+
+- **SalesCore is now FieldSense AI** (the client partner's request). Renamed in place: this repo, its history and its
+  Vercel project. Local folders: `D:\coding\new wave\fieldsense ai\fieldsense-ai`. Older docs keep the old name where they record history.
+- **The Alpha edition**: `alpha.html`, the Investments industry only (`_src/sectors.py` key `i`, `NO_SWITCH`), for an
+  investment fund manager. Decisions: [docs/decisions.md](docs/decisions.md) (18 Dec rows).
+- **This repo is public.** Working notes with names (the client's WhatsApp requests, meeting walkthroughs,
+  screenshots, the Alpha brainstorm and the requests log) live **outside** it, next to it: `..\notes\` (start with
+  `requests.md` and `2026-12-18-alpha-demo-brainstorm.md`) and `..\walk through\`. Read them before working on a
+  client edition; never copy names or screenshots into this repo.
 
 ## What this is
 
@@ -13,7 +24,7 @@
 - It was copied from the **Letshego Field Sales** prototype (`D:\coding\new wave\letshego\mockups`) and rebranded. The
   real system behind it is Letshego's (`D:\coding\new wave\letshego\letshego-workspace`: Laravel API, Next.js
   dashboard, Flutter app); SalesCore deliveries will be built on that code.
-- Nexa AI's own material (their deck and a fields sheet) is in `D:\coding\new wave\sales core field force\resources`;
+- Nexa AI's own material (their deck and a fields sheet) is in `D:\coding\new wave\fieldsense ai\resources`;
   what we think of it: [docs/review-of-nexa-deck.md](docs/review-of-nexa-deck.md).
 
 ## How the prototype is made
@@ -56,5 +67,5 @@ python check_text.py         # text past the screen edge, out of its box, or int
 
 See the newest `.claude/handoffs/` note. In short (1 Dec 2026): rebranded and live, with the **industry switch**
 (Lending in full; Distribution and NGO: four screens each, `_src/sectors.py`). The **pitch deck** for Nexa AI is built
-from the prototype's screens: `_deck/build.js` writes `D:\coding\new wave\sales core field force\deck\SalesCore Field Force - Nexa AI.pptx`
+from the prototype's screens: `_deck/build.js` writes `D:\coding\new wave\fieldsense ai\deck\SalesCore Field Force - Nexa AI.pptx`
 ([_deck/README.md](_deck/README.md); rebuild it when the screens change).

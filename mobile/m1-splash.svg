@@ -16,16 +16,14 @@
 <circle cx="300.0" cy="700.0" r="190.0" fill="none" stroke="#FFFFFF" stroke-width="34"/>
 <circle cx="40.0" cy="150.0" r="120.0" fill="none" stroke="#FFFFFF" stroke-width="22"/>
 </g>
-<g id="salescore-mark">
+<g id="fieldsense-mark">
 <rect x="132.0" y="270.0" width="96.0" height="96.0" rx="24.0" fill="#044994"/>
-<path d="M150.7 344.7 L168.0 327.3 L186.7 335.3 L206.7 312.7" fill="none" stroke="#FFFFFF" stroke-width="5.866666666666667" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="150.7" cy="344.7" r="6.7" fill="#FFFFFF"/>
-<circle cx="168.0" cy="327.3" r="6.7" fill="#FFFFFF"/>
-<circle cx="186.7" cy="335.3" r="6.7" fill="#FFFFFF"/>
-<path d="M145.33 318.00 Q174.67 311.33 200.00 292.67" fill="none" stroke="#F18514" stroke-width="8.533333333333333" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M214.7 282.0 L192.0 286.0 L210.7 303.3 Z" fill="#F18514"/>
+<path d="M169.33 351.33 C169.33 351.33 148.00 329.73 148.00 312.67 A21.33 21.33 0 1 1 190.67 312.67 C190.67 329.73 169.33 351.33 169.33 351.33 Z" fill="#FFFFFF"/>
+<circle cx="169.3" cy="312.7" r="8.8" fill="#F18514"/>
+<path d="M192.13 292.13 A30.67 30.67 0 0 1 196.40 327.07" fill="none" stroke="#F18514" stroke-width="6.666666666666666" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M202.03 283.23 A44.00 44.00 0 0 1 208.19 333.33" fill="none" stroke="#F18514" stroke-width="6.666666666666666" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<text id="SalesCore" x="85.1" y="420.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">SalesCore</text>
+<text id="FieldSense-AI" x="49.3" y="420.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">FieldSense AI</text>
 <text id="Field-Force" x="139.5" y="452.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="400" fill="#BFD3E0">Field Force</text>
 <g id="loader">
 <circle cx="164.0" cy="560.0" r="4.0" fill="#F18514" fill-opacity="1.0"/>

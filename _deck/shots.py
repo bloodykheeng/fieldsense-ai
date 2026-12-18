@@ -3,7 +3,7 @@ import subprocess
 from pathlib import Path
 
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
-REPO = Path(r"D:/coding/new wave/sales core field force/sales-core-field-force")
+REPO = Path(r"D:/coding/new wave/fieldsense ai/sales-core-field-force")
 IMG = Path(__file__).with_name("img")
 
 SHOTS = {

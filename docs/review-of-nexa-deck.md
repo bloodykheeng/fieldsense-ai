@@ -1,6 +1,6 @@
 # Review of the Nexa AI material (1 Dec 2026)
 
-Two files from Eisah, in `D:\coding\new wave\sales core field force\resources` (from the Drive folder "RTG Letshedgo"):
+Two files from Eisah, in `D:\coding\new wave\fieldsense ai\resources` (from the Drive folder "RTG Letshedgo"):
 
 - **Nexa AI Field Force Management Solution.pptx**: 14 slides, "Nexa AI, powered by SalesCore".
 - **Letshego Salesforce App.xlsx**: one sheet, "Proposed Fields": the Letshego field set (prospect: name, contact, GPS;

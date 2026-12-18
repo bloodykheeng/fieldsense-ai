@@ -374,7 +374,7 @@ def w00_sign_in():
             s.rect(x, y + 16, w, 36, fill=BRAND if i == 0 else CARD, rx=18, stroke=None if i == 0 else LINE)
             s.text(x + w / 2, y + 39, nm, 13, 600, "#FFFFFF" if i == 0 else INK2, anchor="middle")
             s.link(x, y + 16, w, 36, tgt)
-    s.text(W / 2, H - 28, "SalesCore by Nexa AI · client data protected under the Data Protection and "
+    s.text(W / 2, H - 28, "FieldSense AI by Nexa AI · client data protected under the Data Protection and "
                          "Privacy Act, 2019", 12, 400, MUTED, anchor="middle")
     return s
 

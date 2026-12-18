@@ -1,4 +1,4 @@
-"""Build every SalesCore mockup as SVG (for Adobe XD), write prototype.html, optionally render PNG previews.
+"""Build every FieldSense AI mockup as SVG (for Adobe XD), write prototype.html, optionally render PNG previews.
 
     python build.py            # SVGs only
     python build.py --png      # SVGs + PNG previews via headless Chrome
@@ -35,15 +35,15 @@ def slug(title: str) -> str:
 
 PROTO = r"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SalesCore Field Force · Prototype</title>
-<meta name="description" content="Clickable prototype of SalesCore, the field force platform from Nexa AI (sample data): the Android field app (prospects, leads, KYC with NIRA ID) and the web console for branch managers and head office.">
+<title>FieldSense AI · Prototype</title>
+<meta name="description" content="Clickable prototype of FieldSense AI, the field force platform from Nexa AI (sample data): the Android field app (prospects, leads, KYC with NIRA ID) and the web console for branch managers and head office.">
 <meta name="theme-color" content="#044994">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="SalesCore Field Force prototype">
-<meta property="og:title" content="SalesCore Field Force: clickable prototype">
+<meta property="og:site_name" content="FieldSense AI prototype">
+<meta property="og:title" content="FieldSense AI: clickable prototype">
 <meta property="og:description" content="Prospects, leads generated, KYC completed: route plans with targets, a field app with GPS, and dashboards showing which prospects became clients. Illustrative data.">
 <meta property="og:url" content="https://sales-core-field-force.vercel.app/prototype.html">
 <meta property="og:image" content="https://sales-core-field-force.vercel.app/og-image.png">
@@ -93,7 +93,7 @@ PROTO = r"""<!doctype html>
 <div id="rotate">Turn your phone sideways for the web screens</div>
 <div id="bar">
   <button id="prev" title="Previous (←)">&#8592;</button>
-  <select id="sector" title="Sector: the same SalesCore core, set up for each kind of client"><option value="lending">Lending</option><option value="distribution">Distribution</option><option value="ngo">NGO</option></select>
+  <select id="sector" title="Sector: the same FieldSense AI core, set up for each kind of client"><option value="lending">Lending</option><option value="distribution">Distribution</option><option value="ngo">NGO</option><option value="investments">Investments</option></select>
   <select id="pick"></select>
   <button id="next" title="Next (→)">&#8594;</button>
   <button id="web">Web<span class="long"> console</span></button><button id="mob">Agent<span class="long"> app (Android)</span></button>
@@ -107,7 +107,7 @@ const SCREENS = __DATA__;
 const AUTO = { m01: ['m02', 1800] };  // splash moves on by itself
 let order = [];
 // The sector switch: the arrows, the screen list and the Web / App buttons stay inside one sector.
-const START = { lending: ['w00', 'm01'], distribution: ['d01', 'd02'], ngo: ['n01', 'n02'] };
+const START = { lending: ['w00', 'm01'], distribution: ['d01', 'd02'], ngo: ['n01', 'n02'], investments: ['i01', 'i02'] };
 let sector = null;
 function setSector(sec) {
   if (sec === sector) return;
@@ -122,7 +122,7 @@ function setSector(sec) {
 const byKey = Object.fromEntries(SCREENS.map(s => [s.key, s]));
 // Download every screen up front so the walkthrough keeps working if the connection drops.
 let theme = 'light';
-try { theme = localStorage.getItem('salescore-theme') || 'light'; } catch (e) {}
+try { theme = localStorage.getItem('fieldsense-theme') || 'light'; } catch (e) {}
 const srcOf = s => theme === 'dark' ? s.src.replace(/^(web|mobile)\//, '$1-dark/') : s.src;
 const CACHE = {}; let loaded = 0;
 function preload() {
@@ -198,7 +198,7 @@ addEventListener('keydown', e => {
 // the moon buttons in the console's top bar and on the app's Me screen switch light / dark
 function toggleTheme() {
   theme = theme === 'dark' ? 'light' : 'dark';
-  try { localStorage.setItem('salescore-theme', theme); } catch (e) {}
+  try { localStorage.setItem('fieldsense-theme', theme); } catch (e) {}
   preload(); go(cur, false);
 }
 addEventListener('keydown', e => { if (e.key.toLowerCase() === 'd' && e.target.tagName !== 'SELECT') toggleTheme(); });
@@ -222,13 +222,39 @@ go(location.hash.slice(1) || (innerWidth <= 760 ? 'm01' : 'w00'), false);
 
 def write_prototype(built):
     import json
-    sector_of = {"d": "distribution", "n": "ngo"}
+    sector_of = {"d": "distribution", "n": "ngo", "i": "investments"}
     data = [{"key": key, "title": title, "src": f"{folder}/{name}.svg", "w": w, "h": h, "mobile": folder == "mobile",
              "sector": "core" if key in sectors.CORE_KEYS else sector_of.get(key[0], "lending"), "links": links}
             for folder, name, w, h, path, key, title, links in built]
     with open(os.path.join(OUT, "prototype.html"), "w", encoding="utf-8") as f:
         f.write(PROTO.replace("__DATA__", json.dumps(data)))
     print("prototype.html", sum(len(d["links"]) for d in data), "hotspots")
+    write_alpha([d for d in data if d["sector"] == "investments"])
+
+
+def write_alpha(data):
+    """alpha.html: the Alpha edition (18 Dec 2026). Only the Investments screens, opened on their overview, with no
+    sector selector: Eisah asked for a demo that speaks to Alpha's business, "not NGO, Distribution, Loan". The same
+    viewer as prototype.html; kept out of search engines."""
+    import json
+    page = PROTO.replace("__DATA__", json.dumps(data))
+    reps = [
+        ("<title>FieldSense AI · Prototype</title>", "<title>FieldSense AI for Alpha · Prototype</title>\n"
+         '<meta name="robots" content="noindex, nofollow">'),
+        ('<select id="sector" title="Sector: the same FieldSense AI core, set up for each kind of client">',
+         '<select id="sector" style="display:none">'),
+        ("go(location.hash.slice(1) || (innerWidth <= 760 ? 'm01' : 'w00'), false);",
+         "go(location.hash.slice(1) || (innerWidth <= 760 ? 'i02' : 'i01'), false);"),
+        ("if (!byKey[key]) key = order[0] || 'w00';", "if (!byKey[key]) key = order[0] || 'i01';"),
+        ("setSector(sec === 'core' ? (sector || 'lending') : sec);", "setSector(sec === 'core' ? (sector || 'investments') : sec);"),
+        ("Agent<span class=\"long\"> app (Android)</span>", "Adviser<span class=\"long\"> app (Android)</span>"),
+    ]
+    for a, b in reps:
+        assert a in page, a
+        page = page.replace(a, b)
+    with open(os.path.join(OUT, "alpha.html"), "w", encoding="utf-8") as f:
+        f.write(page)
+    print("alpha.html", len(data), "screens")
 
 
 def main():

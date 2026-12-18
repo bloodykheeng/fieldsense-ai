@@ -1,4 +1,4 @@
-"""Write all-screens.svg: every SalesCore screen in one file, for a single import into Adobe XD."""
+"""Write all-screens.svg: every FieldSense AI screen in one file, for a single import into Adobe XD."""
 import glob, os, re
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 nat = lambda f: [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', os.path.basename(f))]

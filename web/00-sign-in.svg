@@ -6,28 +6,24 @@
 <circle id="orange-glow" cx="260.0" cy="180.0" r="520.0" fill="url(#glowY)"/>
 <circle id="blue-glow" cx="1700.0" cy="940.0" r="560.0" fill="url(#glowI)"/>
 <g id="faint-mark" opacity="0.05">
-<g id="salescore-mark">
+<g id="fieldsense-mark">
 <rect x="1380.0" y="60.0" width="420.0" height="420.0" rx="105.0" fill="#044994"/>
-<path d="M1461.7 386.7 L1537.5 310.8 L1619.2 345.8 L1706.7 246.7" fill="none" stroke="#FFFFFF" stroke-width="25.666666666666668" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="1461.7" cy="386.7" r="29.2" fill="#FFFFFF"/>
-<circle cx="1537.5" cy="310.8" r="29.2" fill="#FFFFFF"/>
-<circle cx="1619.2" cy="345.8" r="29.2" fill="#FFFFFF"/>
-<path d="M1438.33 270.00 Q1566.67 240.83 1677.50 159.17" fill="none" stroke="#F18514" stroke-width="37.333333333333336" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M1741.7 112.5 L1642.5 130.0 L1724.2 205.8 Z" fill="#F18514"/>
+<path d="M1543.33 415.83 C1543.33 415.83 1450.00 321.33 1450.00 246.67 A93.33 93.33 0 1 1 1636.67 246.67 C1636.67 321.33 1543.33 415.83 1543.33 415.83 Z" fill="#FFFFFF"/>
+<circle cx="1543.3" cy="246.7" r="38.5" fill="#F18514"/>
+<path d="M1643.08 156.83 A134.17 134.17 0 0 1 1661.75 309.67" fill="none" stroke="#F18514" stroke-width="29.166666666666664" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1686.37 117.87 A192.50 192.50 0 0 1 1713.32 337.08" fill="none" stroke="#F18514" stroke-width="29.166666666666664" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
 </g>
-<g id="salescore-wordmark">
-<g id="salescore-mark-2">
+<g id="fieldsense-wordmark">
+<g id="fieldsense-mark-2">
 <rect x="64.0" y="53.3" width="28.6" height="28.6" rx="7.15" fill="#044994"/>
-<path d="M69.6 75.5 L74.7 70.4 L80.3 72.8 L86.2 66.0" fill="none" stroke="#FFFFFF" stroke-width="1.747777777777778" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="69.6" cy="75.5" r="2.0" fill="#FFFFFF"/>
-<circle cx="74.7" cy="70.4" r="2.0" fill="#FFFFFF"/>
-<circle cx="80.3" cy="72.8" r="2.0" fill="#FFFFFF"/>
-<path d="M67.97 67.60 Q76.71 65.61 84.26 60.05" fill="none" stroke="#F18514" stroke-width="2.5422222222222226" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M88.6 56.9 L81.9 58.1 L87.4 63.2 Z" fill="#F18514"/>
+<path d="M75.12 77.53 C75.12 77.53 68.77 71.10 68.77 66.01 A6.36 6.36 0 1 1 81.48 66.01 C81.48 71.10 75.12 77.53 75.12 77.53 Z" fill="#FFFFFF"/>
+<circle cx="75.1" cy="66.0" r="2.6" fill="#F18514"/>
+<path d="M81.91 59.89 A9.14 9.14 0 0 1 83.19 70.30" fill="none" stroke="#F18514" stroke-width="1.9861111111111112" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84.86 57.24 A13.11 13.11 0 0 1 86.70 72.17" fill="none" stroke="#F18514" stroke-width="1.9861111111111112" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<text id="Sales" x="100.9" y="78.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="800" fill="#044994">Sales</text>
-<text id="Core" x="165.5" y="78.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="800" fill="#F18514">Core</text>
+<text id="FieldSense" x="100.9" y="78.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="800" fill="#044994">FieldSense</text>
+<text id="AI" x="242.3" y="78.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="800" fill="#F18514">AI</text>
 </g>
 <text id="Field-Force-by-Nexa-AI" x="66.0" y="102.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#7D8099">Field Force · by Nexa AI</text>
 <g id="theme-switch">
@@ -117,14 +113,12 @@
 <rect id="sign-in-card" x="720.0" y="200.0" width="480.0" height="640.0" rx="28" fill="#FFFFFE" filter="url(#soft)"/>
 <g id="sign-in-form">
 <rect x="768.0" y="248.0" width="52.0" height="52.0" rx="16" fill="#044994"/>
-<g id="salescore-mark-3">
+<g id="fieldsense-mark-3">
 <rect x="780.0" y="258.0" width="28.0" height="28.0" rx="7.0" fill="#044994"/>
-<path d="M785.4 279.8 L790.5 274.7 L795.9 277.1 L801.8 270.4" fill="none" stroke="#FFFFFF" stroke-width="1.7111111111111112" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="785.4" cy="279.8" r="1.9" fill="#FFFFFF"/>
-<circle cx="790.5" cy="274.7" r="1.9" fill="#FFFFFF"/>
-<circle cx="795.9" cy="277.1" r="1.9" fill="#FFFFFF"/>
-<path d="M783.89 272.00 Q792.44 270.06 799.83 264.61" fill="none" stroke="#F18514" stroke-width="2.488888888888889" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M804.1 261.5 L797.5 262.7 L802.9 267.7 Z" fill="#F18514"/>
+<path d="M790.89 281.72 C790.89 281.72 784.67 275.42 784.67 270.44 A6.22 6.22 0 1 1 797.11 270.44 C797.11 275.42 790.89 281.72 790.89 281.72 Z" fill="#FFFFFF"/>
+<circle cx="790.9" cy="270.4" r="2.6" fill="#F18514"/>
+<path d="M797.54 264.46 A8.94 8.94 0 0 1 798.78 274.64" fill="none" stroke="#F18514" stroke-width="1.9444444444444444" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M800.42 261.86 A12.83 12.83 0 0 1 802.22 276.47" fill="none" stroke="#F18514" stroke-width="1.9444444444444444" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
 <text id="Welcome-back" x="768.0" y="350.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#1B1C3A">Welcome back</text>
 <text id="Sign-in-with-your-staff-acco" x="768.0" y="380.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="400" fill="#7D8099">Sign in with your staff account.</text>
@@ -204,5 +198,5 @@
 <rect x="1045.3" y="952.0" width="154.7" height="36.0" rx="18" fill="#FFFFFE" filter="url(#soft)"/>
 <text id="NGO" x="1108.2" y="975.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">NGO</text>
 </g>
-<text id="SalesCore-by-Nexa-AI-clien" x="716.0" y="1052.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">SalesCore by Nexa AI · client data protected under the Data Protection and Privacy Act, 2019</text>
+<text id="FieldSense-AI-by-Nexa-AI-c" x="706.8" y="1052.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">FieldSense AI by Nexa AI · client data protected under the Data Protection and Privacy Act, 2019</text>
 </svg>

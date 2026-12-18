@@ -12,14 +12,14 @@ import re
 KEEP = {
     "#FFFFFF",                                       # white text on coloured buttons
     "#022B5A",                                       # BRAND_D: text and icons on orange
-    "#F18514", "#13827F",                            # SalesCore orange; the Lead teal
+    "#F18514", "#13827F",                            # FieldSense AI orange; the Lead teal
     "#D3E2F4",                                       # light text on the blue hero card
 }
 SURFACE = {
     "#FFFFFE": "#1D1E27",   # CARD: cards sit a step above the page
     "#F5F6FA": "#121319",   # BG (app)
     "#F6F7F9": "#121319",   # web page
-    "#044994": "#2F6DB8",   # BRAND (SalesCore blue) as a fill: lift it so buttons read on dark
+    "#044994": "#2F6DB8",   # BRAND (FieldSense AI blue) as a fill: lift it so buttons read on dark
 }
 
 _TAG = re.compile(r"<(text|rect|circle|path|line|stop)\b[^>]*>")

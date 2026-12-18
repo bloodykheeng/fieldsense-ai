@@ -62,12 +62,7 @@ CSS = """
 """
 
 # The mark: the same vectors as _src/kit.py triangle().
-MARK = ('<svg width="30" height="30" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" '
-        'fill="#044994"/><polyline points="7,28 13.5,21.5 20.5,24.5 28,16" fill="none" stroke="#FFFFFF" '
-        'stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="7" cy="28" r="2.5" '
-        'fill="#FFFFFF"/><circle cx="13.5" cy="21.5" r="2.5" fill="#FFFFFF"/><circle cx="20.5" cy="24.5" r="2.5" '
-        'fill="#FFFFFF"/><path d="M5 18 Q16 15.5 25.5 8.5" fill="none" stroke="#F18514" stroke-width="3.2" '
-        'stroke-linecap="round"/><polygon points="31,4.5 22.5,6 29.5,12.5" fill="#F18514"/></svg>')
+MARK = ('<svg width="30" height="30" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#044994"/><path d="M14 30.5 C14 30.5 6 22.4 6 16 A8 8 0 1 1 22 16 C22 22.4 14 30.5 14 30.5 Z" fill="#FFFFFF"/><circle cx="14" cy="16" r="3.3" fill="#F18514"/><path d="M22.55 8.30 A11.5 11.5 0 0 1 24.15 21.40" fill="none" stroke="#F18514" stroke-width="2.5" stroke-linecap="round"/><path d="M26.26 4.96 A16.5 16.5 0 0 1 28.57 23.75" fill="none" stroke="#F18514" stroke-width="2.5" stroke-linecap="round"/></svg>')
 
 
 def slug(text):
@@ -162,22 +157,22 @@ def main():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SalesCore Presenter Briefing</title>
+<title>FieldSense AI Presenter Briefing</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#044994">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="For SalesCore presenters: how the product works, how to drive the prototype, what to say, what to promise.">
-<meta property="og:title" content="SalesCore Field Force: presenter's briefing">
+<meta name="description" content="For FieldSense AI presenters: how the product works, how to drive the prototype, what to say, what to promise.">
+<meta property="og:title" content="FieldSense AI: presenter's briefing">
 <meta property="og:description" content="The pitch, the walkthrough script, what you can promise, and the questions to ask.">
 <meta property="og:image" content="https://sales-core-field-force.vercel.app/og-image.png">
 <style>{CSS}</style>
 </head>
 <body>
 <div class="top"><div class="in">
-<div class="brand">{MARK}<span>Sales<b>Core</b></span></div>
-<h1>{html.escape(title.replace("SalesCore ", ""))}</h1>
+<div class="brand">{MARK}<span>FieldSense <b>AI</b></span></div>
+<h1>{html.escape(title.replace("FieldSense AI ", ""))}</h1>
 <span class="tag">For presenters · not for clients</span>
 </div></div>
 <div class="wrap">

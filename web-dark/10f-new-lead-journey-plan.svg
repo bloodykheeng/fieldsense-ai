@@ -5,18 +5,16 @@
 <g id="sidebar">
 <rect id="sidebar-bg" x="0.0" y="0.0" width="264.0" height="1080.0" fill="#1D1E27"/>
 <line x1="264.0" y1="0.0" x2="264.0" y2="1080.0" stroke="#282932" stroke-width="1"/>
-<g id="salescore-wordmark">
-<g id="salescore-mark">
+<g id="fieldsense-wordmark">
+<g id="fieldsense-mark">
 <rect x="26.0" y="28.2" width="25.3" height="25.3" rx="6.325" fill="#2F6DB8"/>
-<path d="M30.9 47.8 L35.5 43.3 L40.4 45.4 L45.7 39.4" fill="none" stroke="#FFFFFF" stroke-width="1.5461111111111114" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="30.9" cy="47.8" r="1.8" fill="#FFFFFF"/>
-<circle cx="35.5" cy="43.3" r="1.8" fill="#FFFFFF"/>
-<circle cx="40.4" cy="45.4" r="1.8" fill="#FFFFFF"/>
-<path d="M29.51 40.80 Q37.24 39.04 43.92 34.12" fill="none" stroke="#F18514" stroke-width="2.248888888888889" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M47.8 31.3 L41.8 32.4 L46.7 36.9 Z" fill="#F18514"/>
+<path d="M35.84 49.58 C35.84 49.58 30.22 43.89 30.22 39.39 A5.62 5.62 0 1 1 41.46 39.39 C41.46 43.89 35.84 49.58 35.84 49.58 Z" fill="#FFFFFF"/>
+<circle cx="35.8" cy="39.4" r="2.3" fill="#F18514"/>
+<path d="M41.85 33.98 A8.08 8.08 0 0 1 42.97 43.19" fill="none" stroke="#F18514" stroke-width="1.7569444444444446" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44.45 31.64 A11.60 11.60 0 0 1 46.08 44.84" fill="none" stroke="#F18514" stroke-width="1.7569444444444446" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<text id="Sales" x="58.7" y="50.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="800" fill="#99C3F0">Sales</text>
-<text id="Core" x="115.8" y="50.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="800" fill="#F18514">Core</text>
+<text id="FieldSense" x="58.7" y="50.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="800" fill="#99C3F0">FieldSense</text>
+<text id="AI" x="183.7" y="50.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="800" fill="#F18514">AI</text>
 </g>
 <text id="product-sub" x="26.0" y="72.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">Field Force · by Nexa AI</text>
 <text id="nav-group-SALES" x="28.0" y="110.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#AAACC0" letter-spacing="1.2">SALES</text>

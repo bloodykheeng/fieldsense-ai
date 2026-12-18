@@ -15,17 +15,15 @@
 </g>
 <g id="brand">
 <rect x="150.0" y="70.0" width="60.0" height="60.0" rx="18" fill="#2F6DB8"/>
-<g id="salescore-mark">
+<g id="fieldsense-mark">
 <rect x="163.0" y="82.0" width="34.0" height="34.0" rx="8.5" fill="#2F6DB8"/>
-<path d="M169.6 108.4 L175.8 102.3 L182.4 105.1 L189.4 97.1" fill="none" stroke="#FFFFFF" stroke-width="2.077777777777778" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="169.6" cy="108.4" r="2.4" fill="#FFFFFF"/>
-<circle cx="175.8" cy="102.3" r="2.4" fill="#FFFFFF"/>
-<circle cx="182.4" cy="105.1" r="2.4" fill="#FFFFFF"/>
-<path d="M167.72 99.00 Q178.11 96.64 187.08 90.03" fill="none" stroke="#F18514" stroke-width="3.022222222222222" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M192.3 86.2 L184.2 87.7 L190.9 93.8 Z" fill="#F18514"/>
+<path d="M176.22 110.81 C176.22 110.81 168.67 103.16 168.67 97.11 A7.56 7.56 0 1 1 183.78 97.11 C183.78 103.16 176.22 110.81 176.22 110.81 Z" fill="#FFFFFF"/>
+<circle cx="176.2" cy="97.1" r="3.1" fill="#F18514"/>
+<path d="M184.30 89.84 A10.86 10.86 0 0 1 185.81 102.21" fill="none" stroke="#F18514" stroke-width="2.361111111111111" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M187.80 86.68 A15.58 15.58 0 0 1 189.98 104.43" fill="none" stroke="#F18514" stroke-width="2.361111111111111" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
 <text id="Sign-in" x="144.4" y="166.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#CBCCE7">Sign in</text>
-<text id="SalesCore-Field-Force" x="119.3" y="190.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#9396AA">SalesCore Field Force</text>
+<text id="FieldSense-AI" x="142.1" y="190.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#9396AA">FieldSense AI</text>
 </g>
 <g id="field-Username-email-or-phone">
 <text id="label" x="16.0" y="236.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Username, email or phone</text>

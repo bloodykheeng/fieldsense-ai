@@ -172,7 +172,7 @@ def m01_splash():
         s.circle(300, 700, 190, fill="none", stroke="#FFFFFF", sw=34)
         s.circle(40, 150, 120, fill="none", stroke="#FFFFFF", sw=22)
     triangle(s, MW / 2 - 48, 270, 96)
-    s.text(MW / 2, 420, "SalesCore", 40, 800, "#FFFFFF", anchor="middle")
+    s.text(MW / 2, 420, "FieldSense AI", 40, 800, "#FFFFFF", anchor="middle")
     s.text(MW / 2, 452, "Field Force", 17, 400, "#BFD3E0", anchor="middle")
     with s.g("loader"):
         for i in range(3):
@@ -189,7 +189,7 @@ def m02_sign_in():
         s.rect(MW / 2 - 30, 70, 60, 60, fill=BRAND, rx=18)
         triangle(s, MW / 2 - 17, 82, 34)
         s.text(MW / 2, 166, "Sign in", 22, 700, INK, anchor="middle")
-        s.text(MW / 2, 190, "SalesCore Field Force", 13, 400, MUTED, anchor="middle")
+        s.text(MW / 2, 190, "FieldSense AI", 13, 400, MUTED, anchor="middle")
     y = 222
     y += m_field(s, y, "Username, email or phone", "sarah.namuli", icon="user") + 12
     y += m_field(s, y, "Password", "••••••••••", icon="lock", suffix="Show") + 4
@@ -494,7 +494,7 @@ def m13_validation():
     s.rect(PAD, y, MW - 2 * PAD, 236, fill=CARD, rx=14, stroke=LINE)
     for title, sub in [("NIRA: ID is genuine and matches", "Checked by Joel · NIN, name, photo"),
                        ("Phone is in her name", "Checked by Joel · MTN registration"),
-                       ("NIN and phone on no other client", "Checked by SalesCore"),
+                       ("NIN and phone on no other client", "Checked by FieldSense"),
                        ("Check-in within 50 m of her location", "9 m from where Sarah saved her")]:
         check_row(s, y + 14, title, sub)
         y += 55

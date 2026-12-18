@@ -20,7 +20,7 @@ session (or another developer) can pick up exactly where things stand. Title hin
 > "Handoff note" boilerplate.
 
 ## Gather state
-This folder (`sales core field force/sales-core-field-force`) is **one git repo** (remote `bloodykheeng/sales-core-field-force`, deployed to
+This folder (`fieldsense ai/sales-core-field-force`) is **one git repo** (remote `bloodykheeng/sales-core-field-force`, deployed to
 Vercel on every push to `main`). Collect:
 
 - Current branch: `git branch --show-current`

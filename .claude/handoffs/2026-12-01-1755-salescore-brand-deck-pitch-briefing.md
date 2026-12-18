@@ -18,7 +18,7 @@ Done. Everything committed and pushed to `main`; Vercel serves it at https://sal
   new slide 12 "Ready today, fitted to you" (built today vs fitted in the first month); slide 13 "From yes to live in
   about a month" (Learn, Fit, Test and train, Go live); pricing and next steps offer a live demo before signing;
   speaker notes coach confidence; the cover has its own COVER layout (no empty "Title" box while editing).
-  Output: `D:\coding\new wave\sales core field force\deck\SalesCore Field Force - Nexa AI.pptx` (outside the repo).
+  Output: `D:\coding\new wave\fieldsense ai\deck\SalesCore Field Force - Nexa AI.pptx` (outside the repo).
 - **Presenter's briefing**: [BRIEFING.md](../../BRIEFING.md) and `_src/briefing.py` → `briefing.html`
   (served at `/briefing.html`): the 30-second version, the pitch, words, driving the prototype, three sectors, who is
   who, a 15-minute walkthrough with screen links, what you can promise (built / fitted / on request), questions to

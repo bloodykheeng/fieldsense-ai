@@ -2,7 +2,7 @@
 
 `build.js` writes **SalesCore Field Force - Nexa AI.pptx** (15 slides, 16:9, SalesCore blue and orange, speaker notes on
 every slide) from real screens of this prototype. The finished file lives outside this public repo:
-`D:\coding\new wave\sales core field force\deck\`.
+`D:\coding\new wave\fieldsense ai\deck\`.
 
 ## Rebuild
 
