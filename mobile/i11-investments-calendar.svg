@@ -19,50 +19,50 @@
 <text id="Calendar" x="16.0" y="48.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#1B1C3A">Calendar</text>
 <text id="December-2026-synced-with" x="16.0" y="67.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">December 2026 · synced with your phone</text>
 </g>
-<text id="Mon" x="27.9" y="108.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7D8099">Mon</text>
-<text id="17" x="30.8" y="132.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#1B1C3A">17</text>
-<rect x="66.3" y="88.0" width="40.0" height="58.0" rx="14" fill="#044994"/>
-<text id="Tue" x="77.6" y="108.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Tue</text>
-<text id="18" x="77.6" y="132.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">18</text>
-<circle cx="86.3" cy="152.0" r="2.5" fill="#F18514"/>
-<text id="Wed" x="121.7" y="108.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7D8099">Wed</text>
-<text id="19" x="124.5" y="132.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#1B1C3A">19</text>
-<text id="Thu" x="170.6" y="108.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7D8099">Thu</text>
-<text id="20" x="170.4" y="132.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#1B1C3A">20</text>
-<circle cx="180.0" cy="140.0" r="2.5" fill="#044994"/>
-<text id="Fri" x="220.6" y="108.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7D8099">Fri</text>
-<text id="21" x="218.2" y="132.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#1B1C3A">21</text>
-<circle cx="226.9" cy="140.0" r="2.5" fill="#044994"/>
-<text id="Sat" x="265.9" y="108.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7D8099">Sat</text>
-<text id="22" x="264.1" y="132.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#1B1C3A">22</text>
-<text id="Sun" x="311.2" y="108.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7D8099">Sun</text>
-<text id="23" x="311.0" y="132.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#1B1C3A">23</text>
-<circle cx="320.6" cy="140.0" r="2.5" fill="#044994"/>
-<text id="Tuesday-18-December" x="16.0" y="172.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B1C3A">Tuesday 18 December</text>
-<text id="10-00-am" x="16.0" y="206.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#4B4D6B">10:00 am</text>
-<rect x="92.0" y="184.0" width="252.0" height="64.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
-<rect x="92.0" y="184.0" width="5.0" height="64.0" rx="2" fill="#13827F"/>
-<text id="Sarah-Nambi" x="108.0" y="210.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Sarah Nambi</text>
-<text id="Bring-her-account-number-K" x="108.0" y="230.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">Bring her account number · Kirinya</text>
-<text id="2-30-pm" x="16.0" y="282.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#4B4D6B">2:30 pm</text>
-<rect x="92.0" y="260.0" width="252.0" height="64.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
-<rect x="92.0" y="260.0" width="5.0" height="64.0" rx="2" fill="#15925A"/>
-<text id="Paul-Kintu" x="108.0" y="286.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Paul Kintu</text>
-<text id="Top-up-Alpha-Dollar-Fund" x="108.0" y="306.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">Top-up · Alpha Dollar Fund · his office</text>
-<text id="4-00-pm" x="16.0" y="358.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#4B4D6B">4:00 pm</text>
-<rect x="92.0" y="336.0" width="252.0" height="64.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
-<rect x="92.0" y="336.0" width="5.0" height="64.0" rx="2" fill="#3A7BD5"/>
-<text id="John-Ssemakula" x="108.0" y="362.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">John Ssemakula</text>
-<text id="Open-his-account-with-him" x="108.0" y="382.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">Open his account with him · his shop</text>
-<text id="Thursday-20-December" x="16.0" y="426.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#7D8099">Thursday 20 December</text>
-<rect x="16.0" y="438.0" width="328.0" height="52.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
-<text id="3-appointments-Kira-and-Na" x="32.0" y="468.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4B4D6B">3 appointments · Kira and Najjera</text>
-<rect x="174.0" y="652.0" width="170.0" height="48.0" rx="24" fill="#044994"/>
-<g id="icon-plus" transform="translate(188.0 664.0) scale(0.9167)">
+<text id="Mon" x="26.8" y="109.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#7D8099">Mon</text>
+<text id="17" x="30.2" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="800" fill="#1B1C3A">17</text>
+<rect x="65.3" y="88.0" width="42.0" height="62.0" rx="14" fill="#044994"/>
+<text id="Tue" x="76.8" y="109.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">Tue</text>
+<text id="18" x="77.1" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">18</text>
+<circle cx="86.3" cy="143.0" r="2.8" fill="#F18514"/>
+<text id="Wed" x="120.7" y="109.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#7D8099">Wed</text>
+<text id="19" x="123.9" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="800" fill="#1B1C3A">19</text>
+<text id="Thu" x="169.7" y="109.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#7D8099">Thu</text>
+<text id="20" x="169.8" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="800" fill="#1B1C3A">20</text>
+<circle cx="180.0" cy="157.0" r="2.8" fill="#044994"/>
+<text id="Fri" x="220.1" y="109.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#7D8099">Fri</text>
+<text id="21" x="217.7" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="800" fill="#1B1C3A">21</text>
+<circle cx="226.9" cy="157.0" r="2.8" fill="#044994"/>
+<text id="Sat" x="265.1" y="109.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#7D8099">Sat</text>
+<text id="22" x="263.5" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="800" fill="#1B1C3A">22</text>
+<text id="Sun" x="310.3" y="109.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#7D8099">Sun</text>
+<text id="23" x="310.4" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="800" fill="#1B1C3A">23</text>
+<circle cx="320.6" cy="157.0" r="2.8" fill="#044994"/>
+<text id="Tuesday-18-December" x="16.0" y="186.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1B1C3A">Tuesday 18 December</text>
+<text id="10-00-am" x="16.0" y="224.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#4B4D6B">10:00 am</text>
+<rect x="94.0" y="200.0" width="250.0" height="68.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
+<rect x="94.0" y="210.0" width="5.0" height="48.0" rx="2.5" fill="#13827F"/>
+<text id="Sarah-Nambi" x="110.0" y="229.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B1C3A">Sarah Nambi</text>
+<text id="Bring-her-account-number-K" x="110.0" y="249.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Bring her account number · Kirinya</text>
+<text id="2-30-pm" x="16.0" y="304.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#4B4D6B">2:30 pm</text>
+<rect x="94.0" y="280.0" width="250.0" height="68.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
+<rect x="94.0" y="290.0" width="5.0" height="48.0" rx="2.5" fill="#15925A"/>
+<text id="Paul-Kintu" x="110.0" y="309.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B1C3A">Paul Kintu</text>
+<text id="Opening-the-Income-Fund-too" x="110.0" y="329.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Opening the Income Fund too · his office</text>
+<text id="4-00-pm" x="16.0" y="384.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#4B4D6B">4:00 pm</text>
+<rect x="94.0" y="360.0" width="250.0" height="68.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
+<rect x="94.0" y="370.0" width="5.0" height="48.0" rx="2.5" fill="#3A7BD5"/>
+<text id="John-Ssemakula" x="110.0" y="389.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B1C3A">John Ssemakula</text>
+<text id="Open-his-account-with-him" x="110.0" y="409.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Open his account with him · his shop</text>
+<text id="Thursday-20-December" x="16.0" y="458.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#7D8099">Thursday 20 December</text>
+<rect x="16.0" y="470.0" width="328.0" height="52.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
+<text id="3-appointments-Kira-and-Na" x="32.0" y="502.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#4B4D6B">3 appointments · Kira and Najjera</text>
+<rect x="154.0" y="650.0" width="190.0" height="50.0" rx="25" fill="#044994"/>
+<g id="icon-plus" transform="translate(170.0 663.0) scale(0.9167)">
 <path d="M12 5v14" fill="none" stroke="#FFFFFF" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="New-appointment" x="218.0" y="682.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">New appointment</text>
+<text id="New-appointment" x="200.0" y="681.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">New appointment</text>
 <g id="bottom-navigation">
 <rect id="nav-bg" x="12.0" y="716.0" width="336.0" height="64.0" rx="24" fill="#FFFFFE" filter="url(#soft)"/>
 <g id="tab-Home">

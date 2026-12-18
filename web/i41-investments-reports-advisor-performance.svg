@@ -1,0 +1,265 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<title>I41 Investments: reports, advisor performance</title>
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#1B1C3A" flood-opacity="0.07"/></filter></defs>
+<rect id="page-background" x="0.0" y="0.0" width="1920.0" height="1080.0" fill="#F6F7F9"/>
+<g id="sidebar">
+<rect id="sidebar-bg" x="0.0" y="0.0" width="272.0" height="1080.0" fill="#FFFFFE"/>
+<line x1="272.0" y1="0.0" x2="272.0" y2="1080.0" stroke="#E4E5EF" stroke-width="1"/>
+<g id="fieldsense-wordmark">
+<g id="fieldsense-mark">
+<rect x="26.0" y="32.2" width="27.5" height="27.5" rx="6.875000000000001" fill="#044994"/>
+<path d="M36.69 55.55 C36.69 55.55 30.58 49.36 30.58 44.47 A6.11 6.11 0 1 1 42.81 44.47 C42.81 49.36 36.69 55.55 36.69 55.55 Z" fill="#FFFFFF"/>
+<circle cx="36.7" cy="44.5" r="2.5" fill="#F18514"/>
+<path d="M43.23 38.59 A8.78 8.78 0 0 1 44.45 48.60" fill="none" stroke="#F18514" stroke-width="1.9097222222222223" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46.06 36.04 A12.60 12.60 0 0 1 47.82 50.39" fill="none" stroke="#F18514" stroke-width="1.9097222222222223" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="FieldSense" x="61.5" y="56.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="800" fill="#044994">FieldSense</text>
+<text id="AI" x="197.4" y="56.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="800" fill="#F18514">AI</text>
+</g>
+<text id="for-Alpha-Asset-Managers" x="28.0" y="86.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#7D8099">for Alpha Asset Managers</text>
+<text id="nav-group-MONITOR" x="28.0" y="130.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#AAACC0" letter-spacing="1.4">MONITOR</text>
+<g id="icon-grid" transform="translate(34.0 157.0) scale(0.9167)">
+<path d="M4 3h6a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 3h6a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 12h6a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1z" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 16h6a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1z" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Overview" x="68.0" y="174.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B4D6B">Overview</text>
+<g id="icon-map" transform="translate(34.0 209.0) scale(0.9167)">
+<path d="M14.1 5.55a2 2 0 0 0 1.8 0l3.65-1.83A1 1 0 0 1 21 4.62v12.76a1 1 0 0 1-.55.9l-4.55 2.27a2 2 0 0 1-1.8 0l-4.2-2.1a2 2 0 0 0-1.8 0l-3.65 1.83A1 1 0 0 1 3 19.38V6.62a1 1 0 0 1 .55-.9l4.55-2.27a2 2 0 0 1 1.8 0z" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 5.76v15" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 3.24v15" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Field-map" x="68.0" y="226.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B4D6B">Field map</text>
+<rect id="active-bg" x="14.0" y="248.0" width="244.0" height="48.0" rx="12" fill="#E8EFF5"/>
+<rect id="active-bar" x="14.0" y="260.0" width="4.0" height="24.0" rx="2" fill="#044994"/>
+<g id="icon-trendup" transform="translate(34.0 261.0) scale(0.9167)">
+<path d="M22 7l-8.5 8.5-5-5L2 17" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 7h6v6" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Reports" x="68.0" y="278.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#044994">Reports</text>
+<text id="nav-group-SALES" x="28.0" y="322.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#AAACC0" letter-spacing="1.4">SALES</text>
+<g id="icon-users" transform="translate(34.0 349.0) scale(0.9167)">
+<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8z" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Client-pipeline" x="68.0" y="366.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B4D6B">Client pipeline</text>
+<g id="icon-wallet" transform="translate(34.0 401.0) scale(0.9167)">
+<path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Accounts" x="68.0" y="418.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B4D6B">Accounts</text>
+<text id="nav-group-ADMIN" x="28.0" y="462.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#AAACC0" letter-spacing="1.4">ADMIN</text>
+<g id="icon-user" transform="translate(34.0 489.0) scale(0.9167)">
+<path d="M12 3a5 5 0 1 0 0 10 5 5 0 1 0 0-10z" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 21a8 8 0 0 0-16 0" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Users" x="68.0" y="506.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B4D6B">Users</text>
+<g id="icon-shield" transform="translate(34.0 541.0) scale(0.9167)">
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 12l2 2 4-4" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Roles-permissions" x="68.0" y="558.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B4D6B">Roles &amp; permissions</text>
+<g id="icon-layers" transform="translate(34.0 593.0) scale(0.9167)">
+<path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 17.65l-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 12.65l-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Locations" x="68.0" y="610.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B4D6B">Locations</text>
+<g id="icon-history" transform="translate(34.0 645.0) scale(0.9167)">
+<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 3v5h5" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 7v5l4 2" fill="none" stroke="#7D8099" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Audit-trail" x="68.0" y="662.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B4D6B">Audit trail</text>
+<rect id="advisor-app" x="16.0" y="884.0" width="240.0" height="84.0" rx="14" fill="#FDEEDE"/>
+<rect x="30.0" y="906.0" width="40.0" height="40.0" rx="11" fill="#F18514"/>
+<g id="icon-phone" transform="translate(40.0 916.0) scale(0.8333)">
+<path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 18h.01" fill="none" stroke="#FFFFFF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Advisor-app" x="84.0" y="922.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1B1C3A">Advisor app</text>
+<text id="Android-works-offline" x="84.0" y="944.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#A65400">Android · works offline →</text>
+<line x1="16.0" y1="988.0" x2="256.0" y2="988.0" stroke="#E4E5EF" stroke-width="1"/>
+<circle cx="48.0" cy="1034.0" r="22.0" fill="#F18514"/>
+<text id="RK" x="38.2" y="1039.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#022B5A">RK</text>
+<text id="Robert-Kato" x="82.0" y="1029.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1B1C3A">Robert Kato</text>
+<text id="Admin" x="82.0" y="1052.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#7D8099">Admin</text>
+<rect id="sign-out" x="210.0" y="1012.0" width="44.0" height="44.0" rx="12" fill="#FDECEC"/>
+<g id="icon-logout" transform="translate(221.0 1023.0) scale(0.9167)">
+<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" fill="none" stroke="#D14343" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 17l5-5-5-5" fill="none" stroke="#D14343" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21 12H9" fill="none" stroke="#D14343" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g id="top-bar">
+<rect id="top-bar-bg" x="272.0" y="0.0" width="1648.0" height="72.0" fill="#FFFFFE"/>
+<line x1="272.0" y1="72.0" x2="1920.0" y2="72.0" stroke="#E4E5EF" stroke-width="1"/>
+<text id="Reports-2" x="308.0" y="43.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="400" fill="#7D8099">Reports</text>
+<g id="icon-chevright" transform="translate(366.6 29.0) scale(0.6667)">
+<path d="M9 18l6-6-6-6" fill="none" stroke="#AAACC0" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Advisor-performance" x="390.6" y="43.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#1B1C3A">Advisor performance</text>
+<circle cx="1860.0" cy="36.0" r="21.0" fill="#F18514"/>
+<text id="RK-2" x="1850.9" y="41.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#022B5A">RK</text>
+<circle cx="1804.0" cy="36.0" r="21.0" fill="#F6F7F9"/>
+<g id="icon-moon" transform="translate(1793.0 25.0) scale(0.9167)">
+<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="none" stroke="#4B4D6B" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect id="search" x="1364.0" y="14.0" width="400.0" height="44.0" rx="12" fill="#F6F7F9" stroke="#E4E5EF" stroke-width="1"/>
+<g id="icon-search" transform="translate(1380.0 26.0) scale(0.8333)">
+<path d="M11 3a8 8 0 1 0 0 16 8 8 0 1 0 0-16z" fill="none" stroke="#7D8099" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21 21l-4.3-4.3" fill="none" stroke="#7D8099" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Search-clients-accounts-us" x="1412.0" y="41.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#AAACC0">Search clients, accounts, users…</text>
+</g>
+<text id="page-title" x="308.0" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#1B1C3A">Reports</text>
+<text id="page-subtitle" x="308.0" y="162.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#7D8099">Filter, read, export · every figure comes from the advisors' field work</text>
+<g id="button-Export">
+<rect x="1781.3" y="110.0" width="102.7" height="46.0" rx="12" fill="#FFFFFE" stroke="#E4E5EF" stroke-width="1"/>
+<g id="icon-download" transform="translate(1797.3 124.0) scale(0.7500)">
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" fill="none" stroke="#1B1C3A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7 10l5 5 5-5" fill="none" stroke="#1B1C3A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 15V3" fill="none" stroke="#1B1C3A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Export" x="1823.3" y="138.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#1B1C3A">Export</text>
+</g>
+<line x1="308.0" y1="232.0" x2="1884.0" y2="232.0" stroke="#E4E5EF" stroke-width="1"/>
+<text id="Client-pipeline-2" x="308.0" y="216.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#7D8099">Client pipeline</text>
+<text id="Advisor-performance-2" x="452.3" y="216.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#044994">Advisor performance</text>
+<rect x="452.3" y="229.0" width="157.5" height="3.0" rx="1.5" fill="#044994"/>
+<rect id="filter-Place" x="308.0" y="252.0" width="149.6" height="44.0" rx="12" fill="#FFFFFE" stroke="#E4E5EF" stroke-width="1"/>
+<text id="Place" x="324.0" y="280.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7D8099">Place:</text>
+<text id="Central" x="366.4" y="280.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1B1C3A">Central</text>
+<g id="icon-chevdown" transform="translate(423.6 265.0) scale(0.7500)">
+<path d="M6 9l6 6 6-6" fill="none" stroke="#7D8099" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect id="filter-Period" x="467.6" y="252.0" width="213.4" height="44.0" rx="12" fill="#FFFFFE" stroke="#E4E5EF" stroke-width="1"/>
+<text id="Period" x="483.6" y="280.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#7D8099">Period:</text>
+<text id="December-2026" x="533.5" y="280.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1B1C3A">December 2026</text>
+<g id="icon-chevdown-2" transform="translate(647.0 265.0) scale(0.7500)">
+<path d="M6 9l6 6 6-6" fill="none" stroke="#7D8099" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect id="table-card" x="308.0" y="316.0" width="1576.0" height="514.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
+<rect id="table-head" x="309.0" y="328.0" width="1574.0" height="46.0" fill="#F7F8FB"/>
+<text id="FINANCIAL-ADVISOR" x="332.0" y="357.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7D8099" letter-spacing="0.6">FINANCIAL ADVISOR</text>
+<text id="PROSPECTS" x="688.3" y="357.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7D8099" letter-spacing="0.6">PROSPECTS</text>
+<text id="LEADS" x="825.0" y="357.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7D8099" letter-spacing="0.6">LEADS</text>
+<text id="INVESTORS" x="920.1" y="357.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7D8099" letter-spacing="0.6">INVESTORS</text>
+<text id="ADDITIONAL-ACCOUNTS" x="1046.1" y="357.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7D8099" letter-spacing="0.6">ADDITIONAL ACCOUNTS</text>
+<text id="PLACED-UGX" x="1277.8" y="357.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7D8099" letter-spacing="0.6">PLACED (UGX)</text>
+<text id="APPOINTMENTS-KEPT" x="1461.6" y="357.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7D8099" letter-spacing="0.6">APPOINTMENTS KEPT</text>
+<text id="LAST-CHECK-IN" x="1636.8" y="357.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7D8099" letter-spacing="0.6">LAST CHECK-IN</text>
+<g id="avatar-EN">
+<circle cx="352.0" cy="411.0" r="20.0" fill="#EAE3F9"/>
+<text id="EN" x="341.7" y="418.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#6F45C5">EN</text>
+</g>
+<text id="Eva-Nalubega" x="384.0" y="408.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1B1C3A">Eva Nalubega</text>
+<text id="Kira-Wakiso" x="384.0" y="429.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#7D8099">Kira · Wakiso</text>
+<text id="48" x="742.3" y="417.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">48</text>
+<text id="14" x="847.0" y="417.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">14</text>
+<text id="11" x="972.6" y="417.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">11</text>
+<text id="3" x="1190.5" y="417.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">3</text>
+<text id="41-2M" x="1322.9" y="417.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">41.2M</text>
+<text id="62-of-66" x="1539.2" y="417.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">62 of 66</text>
+<text id="10-42-am-Bweyogerere" x="1636.8" y="417.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B4D6B">10:42 am, Bweyogerere</text>
+<line x1="332.0" y1="448.0" x2="1860.0" y2="448.0" stroke="#E4E5EF" stroke-width="1"/>
+<g id="avatar-BA">
+<circle cx="352.0" cy="485.0" r="20.0" fill="#F8DEE7"/>
+<text id="BA" x="341.8" y="492.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#C12E61">BA</text>
+</g>
+<text id="Betty-Akello" x="384.0" y="482.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1B1C3A">Betty Akello</text>
+<text id="Nakawa-Kampala" x="384.0" y="503.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#7D8099">Nakawa · Kampala</text>
+<text id="44" x="742.3" y="491.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">44</text>
+<text id="12" x="847.0" y="491.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">12</text>
+<text id="9" x="981.2" y="491.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">9</text>
+<text id="2" x="1190.5" y="491.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">2</text>
+<text id="36-5M" x="1322.9" y="491.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">36.5M</text>
+<text id="58-of-60" x="1539.2" y="491.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">58 of 60</text>
+<text id="10-15-am-Ntinda" x="1636.8" y="491.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B4D6B">10:15 am, Ntinda</text>
+<line x1="332.0" y1="522.0" x2="1860.0" y2="522.0" stroke="#E4E5EF" stroke-width="1"/>
+<g id="avatar-VA">
+<circle cx="352.0" cy="559.0" r="20.0" fill="#FDEBD9"/>
+<text id="VA" x="341.9" y="566.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#D97812">VA</text>
+</g>
+<text id="Victory-Ainembabazi" x="384.0" y="556.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1B1C3A">Victory Ainembabazi</text>
+<text id="Goma-Mukono" x="384.0" y="577.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#7D8099">Goma · Mukono</text>
+<text id="39" x="742.3" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">39</text>
+<text id="11-2" x="847.0" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">11</text>
+<text id="8" x="981.2" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">8</text>
+<text id="2-2" x="1190.5" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">2</text>
+<text id="30-0M" x="1322.9" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">30.0M</text>
+<text id="55-of-61" x="1539.2" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">55 of 61</text>
+<text id="9-58-am-Seeta" x="1636.8" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B4D6B">9:58 am, Seeta</text>
+<line x1="332.0" y1="596.0" x2="1860.0" y2="596.0" stroke="#E4E5EF" stroke-width="1"/>
+<g id="avatar-DO">
+<circle cx="352.0" cy="633.0" r="20.0" fill="#D8EFF1"/>
+<text id="DO" x="340.2" y="640.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#0D8B96">DO</text>
+</g>
+<text id="Daniel-Okiror" x="384.0" y="630.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1B1C3A">Daniel Okiror</text>
+<text id="Entebbe-Wakiso" x="384.0" y="651.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#7D8099">Entebbe · Wakiso</text>
+<text id="31" x="742.3" y="639.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">31</text>
+<text id="7" x="855.6" y="639.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">7</text>
+<text id="5" x="981.2" y="639.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">5</text>
+<text id="1" x="1190.5" y="639.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">1</text>
+<text id="18-4M" x="1322.9" y="639.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">18.4M</text>
+<text id="47-of-60" x="1539.2" y="639.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">47 of 60</text>
+<text id="Yesterday-5-20-pm" x="1636.8" y="639.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B4D6B">Yesterday 5:20 pm</text>
+<line x1="332.0" y1="670.0" x2="1860.0" y2="670.0" stroke="#E4E5EF" stroke-width="1"/>
+<g id="avatar-JA">
+<circle cx="352.0" cy="707.0" r="20.0" fill="#DEEFE1"/>
+<text id="JA" x="343.6" y="714.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#2A8E3D">JA</text>
+</g>
+<text id="Juliet-Atim" x="384.0" y="704.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1B1C3A">Juliet Atim</text>
+<text id="Kira-Wakiso-2" x="384.0" y="725.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#7D8099">Kira · Wakiso</text>
+<text id="28" x="742.3" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">28</text>
+<text id="6" x="855.6" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">6</text>
+<text id="4" x="981.2" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">4</text>
+<text id="0" x="1190.5" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">0</text>
+<text id="12-9M" x="1322.9" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">12.9M</text>
+<text id="41-of-52" x="1539.2" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">41 of 52</text>
+<text id="9-30-am-Najjera" x="1636.8" y="713.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B4D6B">9:30 am, Najjera</text>
+<line x1="332.0" y1="744.0" x2="1860.0" y2="744.0" stroke="#E4E5EF" stroke-width="1"/>
+<g id="avatar-BO">
+<circle cx="352.0" cy="781.0" r="20.0" fill="#ECEDEE"/>
+<text id="BO" x="341.1" y="788.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#798087">BO</text>
+</g>
+<text id="Brian-Ouma" x="384.0" y="778.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1B1C3A">Brian Ouma</text>
+<text id="Nansana-Wakiso" x="384.0" y="799.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#7D8099">Nansana · Wakiso</text>
+<text id="9-2" x="750.9" y="787.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">9</text>
+<text id="1-2" x="855.6" y="787.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">1</text>
+<text id="0-2" x="981.2" y="787.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">0</text>
+<text id="0-3" x="1190.5" y="787.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">0</text>
+<text id="0-4" x="1358.0" y="787.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">0</text>
+<text id="12-of-40" x="1539.2" y="787.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#1B1C3A">12 of 40</text>
+<text id="6-days-ago" x="1636.8" y="787.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B4D6B">6 days ago</text>
+<rect id="Prospect-to-investor-by-advisor" x="308.0" y="850.0" width="1576.0" height="202.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
+<text id="Prospect-to-investor-by-adv" x="332.0" y="888.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#1B1C3A">Prospect to investor, by advisor</text>
+<text id="Investors-gained-prospects" x="332.0" y="912.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#7D8099">Investors gained ÷ prospects added, December</text>
+<text id="Eva-Nalubega-2" x="332.0" y="952.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#4B4D6B">Eva Nalubega</text>
+<rect x="522.0" y="940.0" width="229.3" height="14.0" rx="7" fill="#EFF0F6"/>
+<rect x="522.0" y="940.0" width="175.2" height="14.0" rx="7" fill="#7B4DDB"/>
+<text id="23" x="780.1" y="953.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1B1C3A">23%</text>
+<text id="Betty-Akello-2" x="841.3" y="952.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#4B4D6B">Betty Akello</text>
+<rect x="1031.3" y="940.0" width="229.3" height="14.0" rx="7" fill="#EFF0F6"/>
+<rect x="1031.3" y="940.0" width="156.4" height="14.0" rx="7" fill="#D6336C"/>
+<text id="20" x="1289.4" y="953.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1B1C3A">20%</text>
+<text id="Victory-Ainembabazi-2" x="1350.7" y="952.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#4B4D6B">Victory Ainembabazi</text>
+<rect x="1540.7" y="940.0" width="229.3" height="14.0" rx="7" fill="#EFF0F6"/>
+<rect x="1540.7" y="940.0" width="156.8" height="14.0" rx="7" fill="#F18514"/>
+<text id="21" x="1798.7" y="953.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1B1C3A">21%</text>
+<text id="Daniel-Okiror-2" x="332.0" y="1008.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#4B4D6B">Daniel Okiror</text>
+<rect x="522.0" y="996.0" width="229.3" height="14.0" rx="7" fill="#EFF0F6"/>
+<rect x="522.0" y="996.0" width="123.3" height="14.0" rx="7" fill="#0E9AA7"/>
+<text id="16" x="780.1" y="1009.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1B1C3A">16%</text>
+<text id="Juliet-Atim-2" x="841.3" y="1008.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#4B4D6B">Juliet Atim</text>
+<rect x="1031.3" y="996.0" width="229.3" height="14.0" rx="7" fill="#EFF0F6"/>
+<rect x="1031.3" y="996.0" width="109.2" height="14.0" rx="7" fill="#2F9E44"/>
+<text id="14-2" x="1289.4" y="1009.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1B1C3A">14%</text>
+<text id="Brian-Ouma-2" x="1350.7" y="1008.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#4B4D6B">Brian Ouma</text>
+<rect x="1540.7" y="996.0" width="229.3" height="14.0" rx="7" fill="#EFF0F6"/>
+<rect x="1540.7" y="996.0" width="4.0" height="14.0" rx="7" fill="#868E96"/>
+<text id="0-5" x="1807.6" y="1009.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1B1C3A">0%</text>
+</svg>

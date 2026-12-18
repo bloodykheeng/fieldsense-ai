@@ -13,46 +13,41 @@
 <rect id="signal-bar-4" x="307.0" y="7.4" width="3.0" height="9.6" rx="0.8" fill="#1B1C3A" fill-opacity="0.3"/>
 <text id="network" x="270.5" y="18.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#CBCCE7">4G</text>
 </g>
-<g id="avatar-EN">
-<circle cx="180.0" cy="96.0" r="34.0" fill="#2C3B3B"/>
-<text id="EN" x="162.5" y="108.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="27.200000000000003" font-weight="600" fill="#A3F2EF">EN</text>
-</g>
-<text id="Eva-Nalubega" x="122.3" y="152.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#CBCCE7">Eva Nalubega</text>
-<text id="Financial-Advisor-Kira-tea" x="102.7" y="172.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9396AA">Financial Advisor · Kira team</text>
-<text id="December-so-far" x="16.0" y="210.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#CBCCE7">December so far</text>
-<rect x="16.0" y="222.0" width="104.0" height="66.0" rx="16" fill="#1D1E27" filter="url(#soft)"/>
-<text id="31" x="28.0" y="252.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="800" fill="#6497DE">31</text>
-<text id="Prospects" x="28.0" y="272.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#9396AA">Prospects</text>
-<rect x="128.0" y="222.0" width="104.0" height="66.0" rx="16" fill="#1D1E27" filter="url(#soft)"/>
-<text id="9" x="140.0" y="252.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="800" fill="#13827F">9</text>
-<text id="Leads" x="140.0" y="272.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#9396AA">Leads</text>
-<rect x="240.0" y="222.0" width="104.0" height="66.0" rx="16" fill="#1D1E27" filter="url(#soft)"/>
-<text id="6" x="252.0" y="252.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="800" fill="#91EFC5">6</text>
-<text id="Investors" x="252.0" y="272.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#9396AA">Investors</text>
-<rect x="16.0" y="296.0" width="104.0" height="66.0" rx="16" fill="#1D1E27" filter="url(#soft)"/>
-<text id="21" x="28.0" y="326.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="800" fill="#EABF6C">21</text>
-<text id="Meetings" x="28.0" y="346.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#9396AA">Meetings</text>
-<rect x="128.0" y="296.0" width="104.0" height="66.0" rx="16" fill="#1D1E27" filter="url(#soft)"/>
-<text id="18-4M" x="140.0" y="326.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="800" fill="#A9F3D2">18.4M</text>
-<text id="Placed" x="140.0" y="346.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#9396AA">Placed</text>
-<rect x="240.0" y="296.0" width="104.0" height="66.0" rx="16" fill="#1D1E27" filter="url(#soft)"/>
-<text id="3-24" x="252.0" y="326.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="800" fill="#99C3F0">#3 / 24</text>
-<text id="Rank" x="252.0" y="346.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#9396AA">Rank</text>
-<text id="Target-10-investors" x="16.0" y="398.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#CBCCE7">Target: 10 investors</text>
-<text id="6-of-10" x="308.1" y="398.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#99C3F0">6 of 10</text>
-<rect x="16.0" y="408.0" width="328.0" height="10.0" rx="5" fill="#202129"/>
-<rect x="16.0" y="408.0" width="196.8" height="10.0" rx="5" fill="#2F6DB8"/>
-<rect x="16.0" y="442.0" width="328.0" height="48.0" rx="14" fill="#1D1E27" filter="url(#soft)"/>
-<g id="icon-wallet" transform="translate(30.0 455.0) scale(0.9167)">
-<path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2" fill="none" stroke="#99C3F0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" fill="none" stroke="#99C3F0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<text id="My-accounts-and-applications" x="64.0" y="472.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#CBCCE7">My accounts and applications</text>
-<g id="icon-chevright" transform="translate(314.0 456.0) scale(0.7500)">
-<path d="M9 18l6-6-6-6" fill="none" stroke="#9396AA" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<rect x="16.0" y="498.0" width="328.0" height="48.0" rx="14" fill="#1D1E27" filter="url(#soft)"/>
-<g id="icon-calculator" transform="translate(30.0 511.0) scale(0.9167)">
+<circle cx="180.0" cy="92.0" r="34.0" fill="#7B4DDB"/>
+<text id="EN" x="165.5" y="100.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">EN</text>
+<text id="Eva-Nalubega" x="119.1" y="150.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#CBCCE7">Eva Nalubega</text>
+<text id="Financial-Advisor-Kira-Wa" x="88.9" y="172.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#9396AA">Financial Advisor · Kira, Wakiso</text>
+<text id="December-so-far" x="16.0" y="206.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#CBCCE7">December so far</text>
+<rect x="16.0" y="218.0" width="160.0" height="64.0" rx="14" fill="#1D1E27" filter="url(#soft)"/>
+<rect x="16.0" y="232.0" width="4.0" height="36.0" rx="2" fill="#3A7BD5"/>
+<text id="31" x="32.0" y="246.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="800" fill="#CBCCE7">31</text>
+<text id="Prospects" x="32.0" y="267.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#9396AA">Prospects</text>
+<rect x="184.0" y="218.0" width="160.0" height="64.0" rx="14" fill="#1D1E27" filter="url(#soft)"/>
+<rect x="184.0" y="232.0" width="4.0" height="36.0" rx="2" fill="#13827F"/>
+<text id="9" x="200.0" y="246.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="800" fill="#CBCCE7">9</text>
+<text id="Leads" x="200.0" y="267.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#9396AA">Leads</text>
+<rect x="16.0" y="290.0" width="160.0" height="64.0" rx="14" fill="#1D1E27" filter="url(#soft)"/>
+<rect x="16.0" y="304.0" width="4.0" height="36.0" rx="2" fill="#15925A"/>
+<text id="6" x="32.0" y="318.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="800" fill="#CBCCE7">6</text>
+<text id="Investors" x="32.0" y="339.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#9396AA">Investors</text>
+<rect x="184.0" y="290.0" width="160.0" height="64.0" rx="14" fill="#1D1E27" filter="url(#soft)"/>
+<rect x="184.0" y="304.0" width="4.0" height="36.0" rx="2" fill="#7B4DDB"/>
+<text id="2" x="200.0" y="318.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="800" fill="#CBCCE7">2</text>
+<text id="Additional-accounts" x="200.0" y="339.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#9396AA">Additional accounts</text>
+<rect x="16.0" y="362.0" width="160.0" height="64.0" rx="14" fill="#1D1E27" filter="url(#soft)"/>
+<rect x="16.0" y="376.0" width="4.0" height="36.0" rx="2" fill="#0E6B41"/>
+<text id="UGX-18-4M" x="32.0" y="390.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="800" fill="#CBCCE7">UGX 18.4M</text>
+<text id="Money-placed" x="32.0" y="411.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#9396AA">Money placed</text>
+<rect x="184.0" y="362.0" width="160.0" height="64.0" rx="14" fill="#1D1E27" filter="url(#soft)"/>
+<rect x="184.0" y="376.0" width="4.0" height="36.0" rx="2" fill="#E39A0B"/>
+<text id="21-of-23" x="200.0" y="390.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="800" fill="#CBCCE7">21 of 23</text>
+<text id="Appointments-kept" x="200.0" y="411.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#9396AA">Appointments kept</text>
+<text id="Target-10-investors" x="16.0" y="454.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#CBCCE7">Target: 10 investors</text>
+<text id="6-of-10-3-of-24" x="246.0" y="454.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#99C3F0">6 of 10 · #3 of 24</text>
+<rect x="16.0" y="466.0" width="328.0" height="10.0" rx="5" fill="#202129"/>
+<rect x="16.0" y="466.0" width="196.8" height="10.0" rx="5" fill="#2F6DB8"/>
+<rect x="16.0" y="494.0" width="328.0" height="50.0" rx="14" fill="#1D1E27" filter="url(#soft)"/>
+<g id="icon-calculator" transform="translate(30.0 508.0) scale(0.9167)">
 <path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="#99C3F0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M8 6h8" fill="none" stroke="#99C3F0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M8 10.5h.01" fill="none" stroke="#99C3F0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
@@ -64,17 +59,17 @@
 <path d="M8 18.5h.01" fill="none" stroke="#99C3F0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M12 18.5h.01" fill="none" stroke="#99C3F0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Calculator" x="64.0" y="528.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#CBCCE7">Calculator</text>
-<g id="icon-chevright-2" transform="translate(314.0 512.0) scale(0.7500)">
+<text id="Calculator" x="64.0" y="525.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#CBCCE7">Calculator</text>
+<g id="icon-chevright" transform="translate(314.0 510.0) scale(0.7500)">
 <path d="M9 18l6-6-6-6" fill="none" stroke="#9396AA" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<rect x="16.0" y="554.0" width="328.0" height="48.0" rx="14" fill="#1D1E27" filter="url(#soft)"/>
-<g id="icon-logout" transform="translate(30.0 567.0) scale(0.9167)">
+<rect x="16.0" y="552.0" width="328.0" height="50.0" rx="14" fill="#1D1E27" filter="url(#soft)"/>
+<g id="icon-logout" transform="translate(30.0 566.0) scale(0.9167)">
 <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" fill="none" stroke="#D96565" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M16 17l5-5-5-5" fill="none" stroke="#D96565" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M21 12H9" fill="none" stroke="#D96565" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Sign-out" x="64.0" y="584.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#D96565">Sign out</text>
+<text id="Sign-out" x="64.0" y="583.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#D96565">Sign out</text>
 <g id="bottom-navigation">
 <rect id="nav-bg" x="12.0" y="716.0" width="336.0" height="64.0" rx="24" fill="#1D1E27" filter="url(#soft)"/>
 <g id="tab-Home">

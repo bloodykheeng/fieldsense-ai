@@ -23,58 +23,60 @@
 <text id="Make-lead" x="56.0" y="48.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#CBCCE7">Make lead</text>
 <text id="John-Ssemakula" x="56.0" y="67.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">John Ssemakula</text>
 </g>
-<rect x="16.0" y="90.0" width="328.0" height="58.0" rx="14" fill="#20262E"/>
-<g id="icon-info" transform="translate(30.0 108.0) scale(0.8333)">
-<path d="M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20z" fill="none" stroke="#86A9DE" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M12 16v-4" fill="none" stroke="#86A9DE" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M12 8h.01" fill="none" stroke="#86A9DE" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="16.0" y="92.0" width="328.0" height="60.0" rx="14" fill="#253030"/>
+<g id="icon-info" transform="translate(30.0 111.0) scale(0.9167)">
+<path d="M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20z" fill="none" stroke="#13827F" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 16v-4" fill="none" stroke="#13827F" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 8h.01" fill="none" stroke="#13827F" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Open-his-account-on-Alpha-s" x="60.0" y="115.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#CBCCE7">Open his account on Alpha's site with him,</text>
-<text id="take-the-first-deposit-then" x="60.0" y="133.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#B0B1C7">take the first deposit, then record it here.</text>
-<text id="Product" x="16.0" y="180.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#CBCCE7">Product</text>
-<rect x="16.0" y="192.0" width="328.0" height="50.0" rx="12" fill="#1D1E27" stroke="#99C3F0" stroke-width="1"/>
+<g id="para-Open-his-account-on">
+<text id="line" x="62.0" y="117.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B0B1C7">Open his account on Alpha's site with him, take</text>
+<text id="line-2" x="62.0" y="135.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B0B1C7">the first deposit, then record it.</text>
+</g>
+<text id="Product" x="16.0" y="180.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#CBCCE7">Product</text>
+<rect x="16.0" y="192.0" width="328.0" height="56.0" rx="12" fill="#1D1E27" stroke="#99C3F0" stroke-width="1.5"/>
 <g id="radio">
-<circle cx="36.0" cy="217.0" r="9.0" fill="#1D1E27" stroke="#99C3F0" stroke-width="1.8"/>
-<circle cx="36.0" cy="217.0" r="4.5" fill="#2F6DB8"/>
+<circle cx="38.0" cy="220.0" r="9.0" fill="#1D1E27" stroke="#99C3F0" stroke-width="1.8"/>
+<circle cx="38.0" cy="220.0" r="4.5" fill="#2F6DB8"/>
 </g>
-<text id="Alpha-Income-Fund" x="56.0" y="214.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#CBCCE7">Alpha Income Fund</text>
-<text id="UGX-low-risk-from-UGX-10" x="56.0" y="231.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9396AA">UGX · low risk · from UGX 100,000</text>
-<rect x="16.0" y="248.0" width="328.0" height="50.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
+<text id="Alpha-Income-Fund" x="58.0" y="217.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#CBCCE7">Alpha Income Fund</text>
+<text id="UGX-low-risk-from-UGX-10" x="58.0" y="235.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9396AA">UGX · low risk · from UGX 100,000</text>
+<rect x="16.0" y="254.0" width="328.0" height="56.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
 <g id="radio-2">
-<circle cx="36.0" cy="273.0" r="9.0" fill="#1D1E27" stroke="#41434C" stroke-width="1.8"/>
+<circle cx="38.0" cy="282.0" r="9.0" fill="#1D1E27" stroke="#41434C" stroke-width="1.8"/>
 </g>
-<text id="Alpha-Dollar-Fund" x="56.0" y="270.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#CBCCE7">Alpha Dollar Fund</text>
-<text id="USD-low-to-medium-risk-f" x="56.0" y="287.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9396AA">USD · low to medium risk · from USD 1,000</text>
-<rect x="16.0" y="304.0" width="328.0" height="50.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
+<text id="Alpha-Dollar-Fund" x="58.0" y="279.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#CBCCE7">Alpha Dollar Fund</text>
+<text id="USD-low-to-medium-risk-f" x="58.0" y="297.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9396AA">USD · low to medium risk · from USD 1,000</text>
+<rect x="16.0" y="316.0" width="328.0" height="56.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
 <g id="radio-3">
-<circle cx="36.0" cy="329.0" r="9.0" fill="#1D1E27" stroke="#41434C" stroke-width="1.8"/>
+<circle cx="38.0" cy="344.0" r="9.0" fill="#1D1E27" stroke="#41434C" stroke-width="1.8"/>
 </g>
-<text id="Separately-managed-account" x="56.0" y="326.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#CBCCE7">Separately managed account</text>
-<text id="UGX-or-USD-bespoke-from" x="56.0" y="343.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9396AA">UGX or USD · bespoke · from UGX 200M</text>
+<text id="Separately-managed-account" x="58.0" y="341.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#CBCCE7">Separately managed account</text>
+<text id="UGX-or-USD-bespoke-from" x="58.0" y="359.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9396AA">UGX or USD · bespoke · from UGX 200M</text>
 <g id="field-First-deposit-paid">
-<text id="label" x="16.0" y="382.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">First deposit paid</text>
-<text id="required" x="122.0" y="382.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#DE7B76">*</text>
-<rect id="input" x="16.0" y="390.0" width="328.0" height="46.0" rx="12" fill="#1D1E27" stroke="#393B45" stroke-width="1"/>
-<g id="icon-wallet" transform="translate(28.0 404.0) scale(0.7500)">
+<text id="label" x="16.0" y="400.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">First deposit paid</text>
+<text id="required" x="122.0" y="400.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#DE7B76">*</text>
+<rect id="input" x="16.0" y="408.0" width="328.0" height="46.0" rx="12" fill="#1D1E27" stroke="#393B45" stroke-width="1"/>
+<g id="icon-wallet" transform="translate(28.0 422.0) scale(0.7500)">
 <path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="value" x="56.0" y="418.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#CBCCE7">UGX 100,000 · mobile money</text>
+<text id="value" x="56.0" y="436.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#CBCCE7">UGX 100,000 · mobile money</text>
 </g>
 <g id="field-Alpha-application-number">
-<text id="label-2" x="16.0" y="460.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Alpha application number</text>
-<text id="required-2" x="173.3" y="460.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#DE7B76">*</text>
-<rect id="input-2" x="16.0" y="468.0" width="328.0" height="46.0" rx="12" fill="#1D1E27" stroke="#393B45" stroke-width="1"/>
-<g id="icon-file" transform="translate(28.0 482.0) scale(0.7500)">
+<text id="label-2" x="16.0" y="478.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Alpha application number</text>
+<text id="required-2" x="173.3" y="478.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#DE7B76">*</text>
+<rect id="input-2" x="16.0" y="486.0" width="328.0" height="46.0" rx="12" fill="#1D1E27" stroke="#393B45" stroke-width="1"/>
+<g id="icon-file" transform="translate(28.0 500.0) scale(0.7500)">
 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M14 2v6h6" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M16 13H8" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M16 17H8" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M10 9H8" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="value-2" x="56.0" y="496.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#CBCCE7">APP-77352</text>
+<text id="value-2" x="56.0" y="514.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#CBCCE7">APP-77352</text>
 </g>
-<text id="The-number-Alpha-s-site-show" x="16.0" y="530.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9396AA">The number Alpha's site shows after the application</text>
+<text id="The-number-Alpha-s-site-show" x="16.0" y="552.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">The number Alpha's site shows after the application</text>
 <g id="footer">
 <rect x="0.0" y="716.0" width="360.0" height="84.0" fill="#1D1E27"/>
 <line x1="0.0" y1="716.0" x2="360.0" y2="716.0" stroke="#282932" stroke-width="1"/>

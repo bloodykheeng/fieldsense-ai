@@ -23,37 +23,37 @@
 <text id="Calculator" x="56.0" y="48.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#1B1C3A">Calculator</text>
 <text id="Show-a-client-how-their-mone" x="56.0" y="67.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Show a client how their money could grow</text>
 </g>
-<rect x="16.0" y="96.0" width="328.0" height="42.0" rx="12" fill="#FFFFFE" stroke="#044994" stroke-width="1"/>
-<text id="Alpha-Income-Fund" x="30.0" y="122.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Alpha Income Fund</text>
-<text id="Change" x="288.7" y="122.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#044994">Change</text>
-<rect x="16.0" y="150.0" width="328.0" height="168.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
-<text id="Today" x="30.0" y="179.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7D8099">Today</text>
-<text id="UGX-2-000-000" x="239.9" y="179.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B1C3A">UGX 2,000,000</text>
-<line x1="30.0" y1="194.0" x2="330.0" y2="194.0" stroke="#E4E5EF" stroke-width="1"/>
-<text id="Every-month" x="30.0" y="219.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7D8099">Every month</text>
-<text id="UGX-300-000" x="250.9" y="219.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B1C3A">UGX 300,000</text>
-<line x1="30.0" y1="234.0" x2="330.0" y2="234.0" stroke="#E4E5EF" stroke-width="1"/>
-<text id="For" x="30.0" y="259.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7D8099">For</text>
-<text id="5-years" x="287.1" y="259.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B1C3A">5 years</text>
-<line x1="30.0" y1="274.0" x2="330.0" y2="274.0" stroke="#E4E5EF" stroke-width="1"/>
-<text id="At" x="30.0" y="299.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7D8099">At</text>
-<text id="12-a-year-illustration" x="183.9" y="299.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B1C3A">12% a year (illustration)</text>
-<defs><linearGradient id="fsCalc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#02142F"/><stop offset="0.55" stop-color="#03306A"/><stop offset="1" stop-color="#0A5CC0"/></linearGradient><radialGradient id="fsCalcGlow" cx="0.18" cy="0.92" r="0.7"><stop offset="0" stop-color="#F18514" stop-opacity="0.32"/><stop offset="1" stop-color="#F18514" stop-opacity="0"/></radialGradient></defs>
-<rect id="result" x="16.0" y="334.0" width="328.0" height="214.0" rx="20" fill="url(#fsCalc)"/>
-<text id="IN-5-YEARS" x="34.0" y="364.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#9DB8DA" letter-spacing="0.8">IN 5 YEARS</text>
-<text id="UGX-28-4M" x="34.0" y="400.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF">UGX 28.4M</text>
-<text id="UGX-20-0M-paid-in-UGX-8-4M" x="34.0" y="422.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#F18514">UGX 20.0M paid in · UGX 8.4M growth</text>
-<rect x="34.0" y="504.8" width="47.2" height="17.2" rx="6" fill="#FFFFFF" fill-opacity="0.3"/>
-<text id="Yr-1" x="49.4" y="539.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#BFD2EA">Yr 1</text>
-<rect x="95.2" y="491.9" width="47.2" height="30.1" rx="6" fill="#FFFFFF" fill-opacity="0.3"/>
-<text id="Yr-2" x="109.8" y="539.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#BFD2EA">Yr 2</text>
-<rect x="156.4" y="477.2" width="47.2" height="44.8" rx="6" fill="#FFFFFF" fill-opacity="0.3"/>
-<text id="Yr-3" x="171.0" y="539.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#BFD2EA">Yr 3</text>
-<rect x="217.6" y="460.6" width="47.2" height="61.4" rx="6" fill="#FFFFFF" fill-opacity="0.3"/>
-<text id="Yr-4" x="232.1" y="539.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#BFD2EA">Yr 4</text>
-<rect x="278.8" y="442.0" width="47.2" height="80.0" rx="6" fill="#F18514" fill-opacity="1"/>
-<text id="Yr-5" x="293.4" y="539.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#BFD2EA">Yr 5</text>
-<text id="Illustration-only-the-rate" x="16.0" y="574.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">Illustration only: the rate is assumed and real returns vary.</text>
+<rect x="16.0" y="94.0" width="328.0" height="46.0" rx="12" fill="#FFFFFE" stroke="#044994" stroke-width="1"/>
+<text id="Alpha-Income-Fund" x="30.0" y="123.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1B1C3A">Alpha Income Fund</text>
+<text id="Change" x="285.2" y="123.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#044994">Change</text>
+<rect x="16.0" y="152.0" width="328.0" height="176.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
+<text id="Today" x="30.0" y="183.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#7D8099">Today</text>
+<text id="UGX-2-000-000" x="232.9" y="183.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B1C3A">UGX 2,000,000</text>
+<line x1="30.0" y1="198.0" x2="330.0" y2="198.0" stroke="#E4E5EF" stroke-width="1"/>
+<text id="Every-month" x="30.0" y="225.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#7D8099">Every month</text>
+<text id="UGX-300-000" x="244.8" y="225.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B1C3A">UGX 300,000</text>
+<line x1="30.0" y1="240.0" x2="330.0" y2="240.0" stroke="#E4E5EF" stroke-width="1"/>
+<text id="For" x="30.0" y="267.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#7D8099">For</text>
+<text id="5-years" x="283.8" y="267.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B1C3A">5 years</text>
+<line x1="30.0" y1="282.0" x2="330.0" y2="282.0" stroke="#E4E5EF" stroke-width="1"/>
+<text id="At" x="30.0" y="309.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#7D8099">At</text>
+<text id="12-a-year-illustration" x="172.6" y="309.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B1C3A">12% a year (illustration)</text>
+<defs><linearGradient id="fsCalc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03306A"/><stop offset="1" stop-color="#0A5CC0"/></linearGradient></defs>
+<rect id="result" x="16.0" y="344.0" width="328.0" height="218.0" rx="20" fill="url(#fsCalc)"/>
+<text id="IN-5-YEARS" x="34.0" y="376.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B9CCE6" letter-spacing="0.8">IN 5 YEARS</text>
+<text id="UGX-28-4M" x="34.0" y="414.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF">UGX 28.4M</text>
+<text id="UGX-20-0M-paid-in-UGX-8-4M" x="34.0" y="438.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#F18514">UGX 20.0M paid in · UGX 8.4M growth</text>
+<rect x="34.0" y="516.8" width="47.2" height="17.2" rx="6" fill="#FFFFFF" fill-opacity="0.3"/>
+<text id="Yr-1" x="49.0" y="552.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#D3E2F4">Yr 1</text>
+<rect x="95.2" y="503.9" width="47.2" height="30.1" rx="6" fill="#FFFFFF" fill-opacity="0.3"/>
+<text id="Yr-2" x="109.4" y="552.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#D3E2F4">Yr 2</text>
+<rect x="156.4" y="489.2" width="47.2" height="44.8" rx="6" fill="#FFFFFF" fill-opacity="0.3"/>
+<text id="Yr-3" x="170.6" y="552.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#D3E2F4">Yr 3</text>
+<rect x="217.6" y="472.6" width="47.2" height="61.4" rx="6" fill="#FFFFFF" fill-opacity="0.3"/>
+<text id="Yr-4" x="231.7" y="552.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#D3E2F4">Yr 4</text>
+<rect x="278.8" y="454.0" width="47.2" height="80.0" rx="6" fill="#F18514" fill-opacity="1"/>
+<text id="Yr-5" x="293.0" y="552.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#D3E2F4">Yr 5</text>
+<text id="Illustration-only-the-rate" x="16.0" y="584.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Illustration only: the rate is assumed; real returns vary.</text>
 <g id="footer">
 <rect x="0.0" y="716.0" width="360.0" height="84.0" fill="#FFFFFE"/>
 <line x1="0.0" y1="716.0" x2="360.0" y2="716.0" stroke="#E4E5EF" stroke-width="1"/>
