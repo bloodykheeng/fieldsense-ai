@@ -37,7 +37,7 @@ PURPLE = "#7B4DDB"
 
 ORG = "Alpha Asset Managers"
 ROLE_FIELD = "Financial Advisor"
-ADMIN = ("Robert Kato", "Admin", "RK")
+ADMIN = ("Robert Katuntu", "Admin", "RK")
 STAGE_COL = {"Prospect": VIOLET, "Lead": TEAL, "Investor": GREEN}
 STATUS_COL = {**STAGE_COL, "Application": AMBER, "Opened": GREEN, "Active": GREEN, "Invited": AMBER,
               "Silent": RED, "Overdue": RED, "Due today": AMBER, "Planned": BRAND, "Done": TEAL,
@@ -429,7 +429,7 @@ IND = {  # name, web sign-in, app sign-in, web home, app code screen, dashboard 
     "lending": ("Lending", "w00", "m02", "w01", "m02b", "LU-0142", "sarah.namuli"),
     "distribution": ("Distribution", "d00", "d00b", "d01", "d00c", "grace.atim", "david.okello"),
     "ngo": ("NGO", "n00", "n00b", "n01", "n00c", "ruth.achieng", "grace.nakato"),
-    "investments": ("Investments", "i00", "i00b", "i01", "i00c", "robert.kato", "eva.nalubega"),
+    "investments": ("Investments", "i00", "i00b", "i01", "i00c", "robert.katuntu", "eva.nalubega"),
 }
 
 
@@ -1406,7 +1406,7 @@ _PLACE_OF = {"Eva Nalubega": "Central › Wakiso › Kyadondo › Kira", "Betty 
              "Victory Ainembabazi": "Central › Mukono › Goma", "Daniel Okiror": "Central › Wakiso › Busiro › Entebbe",
              "Juliet Atim": "Central › Wakiso › Kyadondo › Kira", "Brian Ouma": "Central › Wakiso › Kyadondo › Nansana"}
 _SEEN = ["Today 7:41 am", "Today 7:55 am", "Today 8:10 am", "Yesterday", "Today 9:02 am", "6 days ago"]
-USERS = ([("Robert Kato", "RK", "r.kato@example.com", "Admin", "All places", "0772 100 201", "Today 8:02 am",
+USERS = ([("Robert Katuntu", "RK", "r.katuntu@example.com", "Admin", "All places", "0772 100 201", "Today 8:02 am",
            "Active"),
           ("Peter Lubega", "PL", "p.lubega@example.com", "Admin", "All places", "0772 100 214", "Mon 10:15 am",
            "Active")]
@@ -1588,9 +1588,9 @@ def i29_audit():
     rows = [
         [("two", "18 Dec, 10:58 am", "Android app"), who("Eva Nalubega"), "Additional account", "Paul Kintu",
          "Alpha Income Fund, APP-77355, UGX 500,000"],
-        [("two", "18 Dec, 10:21 am", "Dashboard"), who("Robert Kato"), "Added user", "Ritah Namata",
+        [("two", "18 Dec, 10:21 am", "Dashboard"), who("Robert Katuntu"), "Added user", "Ritah Namata",
          "Financial Advisor · Central › Mukono · invited"],
-        [("two", "18 Dec, 9:40 am", "Dashboard"), who("Robert Kato"), "Edited client", "Sarah Nambi",
+        [("two", "18 Dec, 9:40 am", "Dashboard"), who("Robert Katuntu"), "Edited client", "Sarah Nambi",
          "Village: Butto → Kirinya"],
         [("two", "16 Dec, 3:12 pm", "Android app"), who("Victory Ainembabazi"), "Recorded account number",
          "Grace Atuhaire", "ADF-00977 · now an investor"],
@@ -1600,7 +1600,7 @@ def i29_audit():
          "8 m from her saved point"],
         [("two", "10 Dec, 9:14 am", "Dashboard"), who("Peter Lubega"), "Added place", "Kirinya B",
          "Village under Bweyogerere"],
-        [("two", "9 Dec, 5:40 pm", "Dashboard"), who("Robert Kato"), "Signed in", "A new device",
+        [("two", "9 Dec, 5:40 pm", "Dashboard"), who("Robert Katuntu"), "Signed in", "A new device",
          "Two-step code sent"]]
     _table(s, CX0, ty + 12, CW, [("WHEN", 210, "start"), ("WHO", 280, "start"), ("ACTION", 260, "start"),
                                  ("RECORD", 230, "start"), ("CHANGE", 480, "start")], rows, row_h=86,

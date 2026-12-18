@@ -90,7 +90,7 @@
 <line x1="16.0" y1="988.0" x2="256.0" y2="988.0" stroke="#282932" stroke-width="1"/>
 <circle cx="48.0" cy="1034.0" r="22.0" fill="#F18514"/>
 <text id="RK" x="38.2" y="1039.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#022B5A">RK</text>
-<text id="Robert-Kato" x="82.0" y="1029.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Robert Kato</text>
+<text id="Robert-Katuntu" x="82.0" y="1029.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Robert Katuntu</text>
 <text id="Admin" x="82.0" y="1052.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#9396AA">Admin</text>
 <rect id="sign-out" x="210.0" y="1012.0" width="44.0" height="44.0" rx="12" fill="#301616"/>
 <g id="icon-logout" transform="translate(221.0 1023.0) scale(0.9167)">
@@ -167,7 +167,7 @@
 <circle cx="571.8" cy="447.0" r="20.0" fill="#241D35"/>
 <text id="RK-3" x="561.9" y="454.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#9272D3">RK</text>
 </g>
-<text id="Robert-Kato-2" x="603.8" y="444.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Robert Kato</text>
+<text id="Robert-Katuntu-2" x="603.8" y="444.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Robert Katuntu</text>
 <text id="Admin-2" x="603.8" y="465.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Admin</text>
 <text id="Added-user" x="844.8" y="453.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Added user</text>
 <text id="Ritah-Namata" x="1116.9" y="453.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Ritah Namata</text>
@@ -179,7 +179,7 @@
 <circle cx="571.8" cy="533.0" r="20.0" fill="#241D35"/>
 <text id="RK-4" x="561.9" y="540.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#9272D3">RK</text>
 </g>
-<text id="Robert-Kato-3" x="603.8" y="530.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Robert Kato</text>
+<text id="Robert-Katuntu-3" x="603.8" y="530.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Robert Katuntu</text>
 <text id="Admin-3" x="603.8" y="551.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Admin</text>
 <text id="Edited-client" x="844.8" y="539.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Edited client</text>
 <text id="Sarah-Nambi" x="1116.9" y="539.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Sarah Nambi</text>
@@ -239,7 +239,7 @@
 <circle cx="571.8" cy="963.0" r="20.0" fill="#241D35"/>
 <text id="RK-5" x="561.9" y="970.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#9272D3">RK</text>
 </g>
-<text id="Robert-Kato-4" x="603.8" y="960.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Robert Kato</text>
+<text id="Robert-Katuntu-4" x="603.8" y="960.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Robert Katuntu</text>
 <text id="Admin-5" x="603.8" y="981.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Admin</text>
 <text id="Signed-in" x="844.8" y="969.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Signed in</text>
 <text id="A-new-device" x="1116.9" y="969.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">A new device</text>

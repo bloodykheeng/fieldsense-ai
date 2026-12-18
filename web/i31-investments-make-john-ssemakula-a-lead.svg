@@ -90,7 +90,7 @@
 <line x1="16.0" y1="988.0" x2="256.0" y2="988.0" stroke="#E4E5EF" stroke-width="1"/>
 <circle cx="48.0" cy="1034.0" r="22.0" fill="#F18514"/>
 <text id="RK" x="38.2" y="1039.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#022B5A">RK</text>
-<text id="Robert-Kato" x="82.0" y="1029.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1B1C3A">Robert Kato</text>
+<text id="Robert-Katuntu" x="82.0" y="1029.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1B1C3A">Robert Katuntu</text>
 <text id="Admin" x="82.0" y="1052.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#7D8099">Admin</text>
 <rect id="sign-out" x="210.0" y="1012.0" width="44.0" height="44.0" rx="12" fill="#FDECEC"/>
 <g id="icon-logout" transform="translate(221.0 1023.0) scale(0.9167)">
