@@ -46,7 +46,9 @@ later (insurance, SACCOs, agribusiness). The decisions themselves, with dates an
     signing out, to that industry's sign-in, where the chips are.
 23. **The sign-in follows the chip.** "Sign in to Distribution" goes into Distribution; on the app every industry
     passes the same code step, and only an industry with two app roles asks which one, after the code.
-24. **Make every industry follow the same pattern**: what one has (a Me badge, a sign-out target, Add user) all have.
+24. **A thing that belongs to a record lives on that record.** Accounts are a section of the client, not a menu item:
+    the product follows the field work, it does not manage what the client's own system manages.
+25. **Make every industry follow the same pattern**: what one has (a Me badge, a sign-out target, Add user) all have.
 
 ## Look
 

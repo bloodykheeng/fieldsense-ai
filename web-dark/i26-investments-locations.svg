@@ -49,36 +49,31 @@
 <path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none" stroke="#9396AA" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Client-pipeline" x="68.0" y="366.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Client pipeline</text>
-<g id="icon-wallet" transform="translate(34.0 401.0) scale(0.9167)">
-<path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2" fill="none" stroke="#9396AA" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" fill="none" stroke="#9396AA" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<text id="Accounts" x="68.0" y="418.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Accounts</text>
-<text id="nav-group-ADMIN" x="28.0" y="462.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#AAACC0" letter-spacing="1.4">ADMIN</text>
-<g id="icon-user" transform="translate(34.0 489.0) scale(0.9167)">
+<text id="nav-group-ADMIN" x="28.0" y="410.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#AAACC0" letter-spacing="1.4">ADMIN</text>
+<g id="icon-user" transform="translate(34.0 437.0) scale(0.9167)">
 <path d="M12 3a5 5 0 1 0 0 10 5 5 0 1 0 0-10z" fill="none" stroke="#9396AA" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M20 21a8 8 0 0 0-16 0" fill="none" stroke="#9396AA" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Users" x="68.0" y="506.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Users</text>
-<g id="icon-shield" transform="translate(34.0 541.0) scale(0.9167)">
+<text id="Users" x="68.0" y="454.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Users</text>
+<g id="icon-shield" transform="translate(34.0 489.0) scale(0.9167)">
 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="#9396AA" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M9 12l2 2 4-4" fill="none" stroke="#9396AA" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Roles-permissions" x="68.0" y="558.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Roles &amp; permissions</text>
-<rect id="active-bg" x="14.0" y="580.0" width="244.0" height="48.0" rx="12" fill="#212930"/>
-<rect id="active-bar" x="14.0" y="592.0" width="4.0" height="24.0" rx="2" fill="#2F6DB8"/>
-<g id="icon-layers" transform="translate(34.0 593.0) scale(0.9167)">
+<text id="Roles-permissions" x="68.0" y="506.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Roles &amp; permissions</text>
+<rect id="active-bg" x="14.0" y="528.0" width="244.0" height="48.0" rx="12" fill="#212930"/>
+<rect id="active-bar" x="14.0" y="540.0" width="4.0" height="24.0" rx="2" fill="#2F6DB8"/>
+<g id="icon-layers" transform="translate(34.0 541.0) scale(0.9167)">
 <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" fill="none" stroke="#99C3F0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M22 17.65l-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" fill="none" stroke="#99C3F0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M22 12.65l-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" fill="none" stroke="#99C3F0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Locations" x="68.0" y="610.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#99C3F0">Locations</text>
-<g id="icon-history" transform="translate(34.0 645.0) scale(0.9167)">
+<text id="Locations" x="68.0" y="558.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#99C3F0">Locations</text>
+<g id="icon-history" transform="translate(34.0 593.0) scale(0.9167)">
 <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" fill="none" stroke="#9396AA" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M3 3v5h5" fill="none" stroke="#9396AA" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M12 7v5l4 2" fill="none" stroke="#9396AA" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Audit-trail" x="68.0" y="662.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Audit trail</text>
+<text id="Audit-trail" x="68.0" y="610.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Audit trail</text>
 <rect id="advisor-app" x="16.0" y="884.0" width="240.0" height="84.0" rx="14" fill="#3A2A19"/>
 <rect x="30.0" y="906.0" width="40.0" height="40.0" rx="11" fill="#F18514"/>
 <g id="icon-phone" transform="translate(40.0 916.0) scale(0.8333)">

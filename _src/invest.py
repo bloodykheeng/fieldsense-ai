@@ -63,7 +63,8 @@ LEVELS = ["Region", "District", "County", "Sub-county", "Parish", "Village"]
 
 # The dashboard's menu: every item opens a screen of this edition. No item repeats its group's name.
 NAV = [("MONITOR", [("Overview", "grid", "i01"), ("Field map", "map", "i20"), ("Reports", "trendup", "i40")]),
-       ("SALES", [("Client pipeline", "users", "i21"), ("Accounts", "wallet", "i23")]),
+       # Accounts live on the client (18 Dec 2026: "this is not a system to manage accounts"): no page of their own.
+       ("SALES", [("Client pipeline", "users", "i21")]),
        ("ADMIN", [("Users", "user", "i27"), ("Roles & permissions", "shield", "i28"), ("Locations", "layers", "i26"),
                   ("Audit trail", "history", "i29")])]
 
@@ -659,7 +660,7 @@ def i01_overview():
     kp = [("userplus", VIOLET, "Prospects", "1,284", "added this month · 31 a day", "12%", "i21"),
           ("file", TEAL, "Leads", "412", "first deposit paid · 32% of prospects", None, "i21"),
           ("usercheck", GREEN, "Investors", "318", "account opened · 77% of leads", "18%", "i21"),
-          ("layers", PURPLE, "Additional accounts", "46", "investors who opened another", None, "i23"),
+          ("layers", PURPLE, "Additional accounts", "46", "investors who opened another", None, "i24"),
           ("wallet", GREEN_D, "Money placed", "UGX 3.2B", "first deposits this month", None, "i40")]
     gap = 20
     kw = (CW - gap * 4) / 5
@@ -718,7 +719,7 @@ def i01_overview():
     ax, aw = CX0 + dw + 20, CW - dw - 20
     _card(s, ax, y3, aw, h3, "Needs attention", "Checked every morning")
     for i, (t, sub, st, tgt) in enumerate([("Leads waiting for an account", "23 leads, application older than 14 days",
-                                            "Overdue", "i23"),
+                                            "Overdue", "i21"),
                                            ("Appointments today", "41 across the team", "Due today", "i11"),
                                            ("Brian Ouma", "No visit for 6 days", "Silent", "i41"),
                                            ("Ritah Namata", "Invited, has not signed in yet", "Invited", "i27")]):
@@ -1154,36 +1155,6 @@ def i36_edit_paul():
 
 
 # ------------------------------------------------------------------ web: accounts
-def i23_accounts():
-    s = _frame("I23 Investments: accounts", "Accounts", ["Accounts"])
-    y = _head(s, "Accounts", "Applications made on Alpha's system and the accounts Alpha opened · an investor can "
-                             "hold several")
-    _tabs(s, CX0, y, [("All  7", None), ("Waiting for Alpha  3", None), ("Opened  4", None)])
-    _pills_right(s, y, [("Product", "All", None), ("Kind", "All", None), ("Advisor", "All", None)])
-    ty = y + 64
-    s.rect(CX0, ty, CW, H - 28 - ty, fill=CARD, rx=16, stroke=LINE, name="table card")
-    rows = [
-        [("two", "AIF-20431", "opened 18 Dec"), "Grace Atuhaire", "Alpha Income Fund", ("chip", "Additional account"),
-         "Victory Ainembabazi", "UGX 2,000,000", ("chip", "Opened")],
-        [("two", "APP-77355", "applied 18 Dec"), "Paul Kintu", "Alpha Income Fund", ("chip", "Additional account"),
-         "Eva Nalubega", "UGX 500,000", ("chip", "Application")],
-        [("two", "APP-77310", "applied 12 Dec"), "Sarah Nambi", "Alpha Income Fund", ("chip", "First account"),
-         "Eva Nalubega", "UGX 100,000", ("chip", "Application")],
-        [("two", "ADF-00977", "opened 16 Dec"), "Grace Atuhaire", "Alpha Dollar Fund", ("chip", "First account"),
-         "Victory Ainembabazi", "USD 1,000", ("chip", "Opened")],
-        [("two", "APP-77298", "applied 10 Dec"), "Halima Nakato", "Alpha Income Fund", ("chip", "First account"),
-         "Victory Ainembabazi", "UGX 150,000", ("chip", "Application")],
-        [("two", "ADF-00912", "opened 9 Dec"), "Paul Kintu", "Alpha Dollar Fund", ("chip", "First account"),
-         "Eva Nalubega", "USD 2,500", ("chip", "Opened")],
-        [("two", "SMA-00317", "opened 4 Dec"), "Kintu Holdings Ltd", "Separately managed account",
-         ("chip", "First account"), "Betty Akello", "UGX 250,000,000", ("chip", "Opened")]]
-    _table(s, CX0, ty + 12, CW, [("ACCOUNT", 220, "start"), ("CLIENT", 230, "start"), ("PRODUCT", 260, "start"),
-                                 ("KIND", 230, "start"), ("ADVISOR", 230, "start"), ("FIRST DEPOSIT", 200, "end"),
-                                 ("STATUS", 170, "end")], rows, row_h=96,
-           links=[None, "i24", "i22", None, None, "i24", None])
-    return s
-
-
 # ------------------------------------------------------------------ web: reports
 def _report_filters(s, y, target):
     x = CX0
@@ -2084,7 +2055,7 @@ def i08_calculator():
 WEB_SCREENS = [d00_sign_in, n00_sign_in, i00a_sign_in, i00_sign_in, i01_overview, i20_field_map, i40_reports, i40b_report_filters, i41_advisor_report,
                i42_export, i21_pipeline, i21b_pipeline_place, i30_add_client, i19_john, i35_edit_john, i31_make_lead,
                i22_sarah, i34_edit_sarah, i32_account_number, i24_paul, i36_edit_paul, i33_another_account,
-               i23_accounts, i27_users, i27b_add_user, i28_roles, i26_locations, i26b_add_place, i29_audit]
+               i27_users, i27b_add_user, i28_roles, i26_locations, i26b_add_place, i29_audit]
 MOBILE_SCREENS = [m02c_lending_role, d00b_sign_in, d00c_code, n00b_sign_in, n00c_code, i00ab_sign_in, i00c_code, i00b_sign_in, i02_home, i05_clients, i09_add_prospect, i14_prospect, i04_make_lead, i03_record,
                   i10_account_number, i17_edit_client, i15_investor, i16_another_account, i11_calendar,
                   i12_appointment, i07_me, i08_calculator]
