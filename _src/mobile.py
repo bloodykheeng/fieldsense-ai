@@ -186,12 +186,14 @@ def m01_splash():
 def m02_sign_in():
     """The app's sign-in (18 Dec 2026): the same FieldSense scene as the web, drawn in invest.py."""
     from invest import phone_login
-    return phone_login(general=True)
+    return phone_login("lending", "M2 Sign in")
 
 
-def m02b_code():
-    s = phone("M2b Sign-in code", bg=BG, time="08:03")
-    app_bar(s, "Check your email", back="m02", sub="Step 2 of 2 · the sign-in code")
+def code_screen(title, back, verify, manager="your manager"):
+    """Step 2 of every app sign-in (18 Dec 2026: the same for each industry). Verify goes to that industry's
+    app: Lending to its role choice (m02c), the others to their home."""
+    s = phone(title, bg=BG, time="08:03")
+    app_bar(s, "Check your email", back=back, sub="Step 2 of 2 · the sign-in code")
     with s.g("mail"):
         s.circle(MW / 2, 160, 38, fill=tint(BRAND, 0.1))
         s.icon("mail", MW / 2 - 18, 142, 36, BRAND, 2)
@@ -208,18 +210,22 @@ def m02b_code():
         x = x0 + 5 * (bw + gap)
         s.rect(x, 316, bw, 54, fill=CARD, rx=12, stroke=LINE)
     button(s, PAD, 400, "Verify and sign in", "primary", w=MW - 2 * PAD, h=48, size=15)
-    s.link(PAD, 400, MW - 2 * PAD, 48, "m03")
+    s.link(PAD, 400, MW - 2 * PAD, 48, verify)
     s.text(MW / 2, 482, "Resend the code in 0:42", 13, 400, MUTED, anchor="middle")
     s.text(MW / 2, 512, "Use another account", 13, 600, BRAND, anchor="middle")
-    s.link(MW / 2 - 80, 496, 160, 24, "m02")
+    s.link(MW / 2 - 80, 496, 160, 24, back)
     with s.g("note"):
         y = 560
         s.rect(PAD, y, MW - 2 * PAD, 62, fill=tint(GREEN, 0.08), rx=14)
         s.icon("shield", PAD + 14, y + 20, 20, GREEN, 2)
-        para(s, PAD + 44, y + 26, "Lost your phone? A new password signs it out: ask your branch manager.",
+        para(s, PAD + 44, y + 26, f"Lost your phone? A new password signs it out: ask {manager}.",
              MW - 2 * PAD - 60, 12, 400, INK2, lh=17)
     gesture(s)
     return s
+
+
+def m02b_code():
+    return code_screen("M2b Sign-in code", "m02", "m02c", "your branch manager")
 
 
 def m03_home():
@@ -589,7 +595,7 @@ MY_CLIENTS = [
 
 def m19_me():
     s = phone("M19 Me (sales agent)", bg=BG, time="14:40")
-    me_header(s, "SN", "Sarah Namuli", YELLOW, "Staff ID LU-0877", [("Sales Agent", BRAND)])
+    me_header(s, "SN", "Sarah Namuli", YELLOW, "Staff ID LU-0877", [("Sales Agent", BRAND), ("Lending", YELLOW_D)])
     nm, ini, br, terr, p, l, c, t, wk, hrs, last, st = SARAH
     with s.g("quarter"):
         y = 146
@@ -1368,7 +1374,7 @@ def m21b_lead_plan():
 def m22_ro_me():
     s = phone("M22 Me (relationship officer)", bg=BG, time="12:02")
     me_header(s, "JB", "Joel Byaruhanga", tint(TEAL, 0.35), "Staff ID LU-0954",
-              [("Relationship Officer", TEAL)])
+              [("Relationship Officer", TEAL), ("Lending", YELLOW_D)])
     with s.g("also assigned"):
         y = 146
         s.rect(PAD, y, MW - 2 * PAD, 46, fill=tint(BRAND, 0.06), rx=12)

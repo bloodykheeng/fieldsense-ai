@@ -23,6 +23,11 @@
 <circle cx="106.0" cy="121.0" r="4.0" fill="#13827F"/>
 <text id="Relationship-Officer" x="116.0" y="125.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#A4F1F0">Relationship Officer</text>
 </g>
+<g id="chip-Lending">
+<rect x="230.4" y="110.0" width="74.2" height="22.0" rx="11.0" fill="#362C23"/>
+<circle cx="244.4" cy="121.0" r="4.0" fill="#A65400"/>
+<text id="Lending" x="254.4" y="125.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#F1C79C">Lending</text>
+</g>
 </g>
 <g id="theme-switch">
 <circle cx="324.0" cy="60.0" r="20.0" fill="#1D1E27" filter="url(#soft)"/>

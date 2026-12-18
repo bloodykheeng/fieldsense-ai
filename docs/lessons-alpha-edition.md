@@ -37,6 +37,17 @@ later (insurance, SACCOs, agribusiness). The decisions themselves, with dates an
 15. **Reports a presenter can demo**: filters by stage and place (top down), advisor, product and period; a filters
     drawer; Export.
 
+## Every industry stands on its own (the last round)
+
+21. **No industry borrows another's pages.** Distribution's Users opened Lending's, with Lending's menu and loan roles.
+    Each industry draws its own planning and admin pages; `build.py` prints "Industry check" and must say no link
+    leaves its industry (only the sign-in chips may cross).
+22. **Always show which industry you are in**: a badge in the dashboard sidebar and on the app's Me. Switching is
+    signing out, to that industry's sign-in, where the chips are.
+23. **The sign-in follows the chip.** "Sign in to Distribution" goes into Distribution; on the app every industry
+    passes the same code step, and only an industry with two app roles asks which one, after the code.
+24. **Make every industry follow the same pattern**: what one has (a Me badge, a sign-out target, Add user) all have.
+
 ## Look
 
 16. **Type for a scaled-down viewer**: web body 16 px on the 1920 canvas, phone 14 to 15 px.

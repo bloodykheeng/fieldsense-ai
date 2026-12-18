@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<title>N0 NGO: sign in</title>
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#1B1C3A" flood-opacity="0.07"/></filter></defs>
+<rect id="page" x="0.0" y="0.0" width="1920.0" height="1080.0" fill="#1D1E27"/>
+<defs><linearGradient id="fsHero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#172133"/><stop offset="0.55" stop-color="#1C192B"/><stop offset="1" stop-color="#3C2B1A"/></linearGradient></defs>
+<rect id="hero" x="0.0" y="0.0" width="1040.0" height="1080.0" fill="url(#fsHero)"/>
+<g id="signal-rings" opacity="0.55">
+<circle cx="560.0" cy="650.0" r="130.0" fill="none" stroke="#2F3A4B" stroke-width="1.6"/>
+<circle cx="560.0" cy="650.0" r="220.0" fill="none" stroke="#2F3A4B" stroke-width="1.6"/>
+<circle cx="560.0" cy="650.0" r="315.0" fill="none" stroke="#2F3A4B" stroke-width="1.6"/>
+<circle cx="560.0" cy="650.0" r="410.0" fill="none" stroke="#2F3A4B" stroke-width="1.6"/>
+<circle cx="560.0" cy="650.0" r="510.0" fill="none" stroke="#2F3A4B" stroke-width="1.6"/>
+</g>
+<circle cx="560.0" cy="650.0" r="96.0" fill="#2F6DB8" fill-opacity="0.07"/>
+<path id="pin" d="M560.0 711.4 C560.0 711.4 514.0 664.8 514.0 628.0 A46.0 46.0 0 1 1 606.0 628.0 C606.0 664.8 560.0 711.4 560.0 711.4 Z" fill="#2F6DB8"/>
+<circle cx="560.0" cy="628.0" r="18.9" fill="#F18514"/>
+<g id="brand">
+<g id="fieldsense-wordmark">
+<g id="fieldsense-mark">
+<rect x="80.0" y="75.5" width="33.0" height="33.0" rx="8.25" fill="#2F6DB8"/>
+<path d="M92.83 103.46 C92.83 103.46 85.50 96.03 85.50 90.17 A7.33 7.33 0 1 1 100.17 90.17 C100.17 96.03 92.83 103.46 92.83 103.46 Z" fill="#FFFFFF"/>
+<circle cx="92.8" cy="90.2" r="3.0" fill="#F18514"/>
+<path d="M100.67 83.11 A10.54 10.54 0 0 1 102.14 95.12" fill="none" stroke="#F18514" stroke-width="2.2916666666666665" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104.07 80.05 A15.12 15.12 0 0 1 106.19 97.27" fill="none" stroke="#F18514" stroke-width="2.2916666666666665" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="FieldSense" x="122.6" y="104.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="800" fill="#99C3F0">FieldSense</text>
+<text id="AI" x="285.7" y="104.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="800" fill="#F18514">AI</text>
+</g>
+<text id="Field-Force-by-Nexa-AI" x="82.0" y="136.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="400" fill="#9396AA">Field Force · by Nexa AI</text>
+</g>
+<g id="headline">
+<text id="See-the-field" x="80.0" y="252.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="800" fill="#CBCCE7">See the field.</text>
+<text id="Grow-every-client" x="80.0" y="320.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="800" fill="#F18514">Grow every client.</text>
+<text id="Visits-checked-by-GPS-a-pip" x="80.0" y="366.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="400" fill="#B0B1C7">Visits checked by GPS, a pipeline that fills itself, the whole team on one map.</text>
+</g>
+<g id="moment-check-in">
+<rect id="check-in-card" x="700.0" y="470.0" width="300.0" height="88.0" rx="18" fill="#1D1E27" filter="url(#soft)"/>
+<circle cx="740.0" cy="514.0" r="20.0" fill="#7B4DDB"/>
+<text id="EN" x="731.4" y="519.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">EN</text>
+<text id="Eva-checked-in" x="772.0" y="508.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#CBCCE7">Eva checked in</text>
+<text id="Bweyogerere-8-m-from-the-c" x="772.0" y="531.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#9396AA">Bweyogerere · 8 m from the client</text>
+<circle cx="982.0" cy="490.0" r="5.0" fill="#15925A"/>
+</g>
+<g id="moment-new-investor">
+<rect id="investor-card" x="140.0" y="700.0" width="316.0" height="88.0" rx="18" fill="#1D1E27" filter="url(#soft)"/>
+<rect x="160.0" y="722.0" width="44.0" height="44.0" rx="12" fill="#3D2B1A"/>
+<g id="icon-wallet" transform="translate(171.0 733.0) scale(0.9167)">
+<path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2" fill="none" stroke="#EFC192" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" fill="none" stroke="#EFC192" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="New-investor" x="218.0" y="738.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#CBCCE7">New investor</text>
+<text id="Alpha-Income-Fund-AIF-2043" x="218.0" y="761.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#9396AA">Alpha Income Fund · AIF-20431</text>
+</g>
+<g id="moment-today">
+<rect id="today-card" x="640.0" y="800.0" width="290.0" height="116.0" rx="18" fill="#1D1E27" filter="url(#soft)"/>
+<text id="APPOINTMENTS-TODAY" x="662.0" y="832.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#9396AA" letter-spacing="0.8">APPOINTMENTS TODAY</text>
+<text id="128" x="662.0" y="880.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="38" font-weight="800" fill="#CBCCE7">128</text>
+<rect x="780.0" y="882.0" width="11.0" height="18.0" rx="3" fill="#13827F" fill-opacity="0.55"/>
+<rect x="798.0" y="874.0" width="11.0" height="26.0" rx="3" fill="#13827F" fill-opacity="0.55"/>
+<rect x="816.0" y="878.0" width="11.0" height="22.0" rx="3" fill="#13827F" fill-opacity="0.55"/>
+<rect x="834.0" y="866.0" width="11.0" height="34.0" rx="3" fill="#13827F" fill-opacity="0.55"/>
+<rect x="852.0" y="870.0" width="11.0" height="30.0" rx="3" fill="#13827F" fill-opacity="0.55"/>
+<rect x="870.0" y="858.0" width="11.0" height="42.0" rx="3" fill="#13827F" fill-opacity="0.55"/>
+<rect x="888.0" y="850.0" width="11.0" height="50.0" rx="3" fill="#F18514" fill-opacity="1"/>
+</g>
+<g id="promises">
+<g id="icon-check" transform="translate(80.0 988.0) scale(0.8333)">
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#13827F" stroke-width="3.12" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Works-offline" x="108.0" y="1004.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#B0B1C7">Works offline</text>
+<g id="icon-check-2" transform="translate(330.0 988.0) scale(0.8333)">
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#13827F" stroke-width="3.12" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="GPS-checked-visits" x="358.0" y="1004.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#B0B1C7">GPS-checked visits</text>
+<g id="icon-check-3" transform="translate(580.0 988.0) scale(0.8333)">
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#13827F" stroke-width="3.12" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Audit-trail-on-every-change" x="608.0" y="1004.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#B0B1C7">Audit trail on every change</text>
+</g>
+<g id="theme-switch">
+<circle cx="1848.0" cy="72.0" r="22.0" fill="#121319"/>
+<g id="icon-moon" transform="translate(1837.0 61.0) scale(0.9167)">
+<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="none" stroke="#B0B1C7" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g id="industry">
+<text id="DEMO-INDUSTRY" x="1200.0" y="156.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#AAACC0" letter-spacing="0.8">DEMO · INDUSTRY</text>
+<rect x="1200.0" y="170.0" width="89.0" height="40.0" rx="20" fill="#1D242C" stroke="#A7BFDA" stroke-width="1"/>
+<text id="Lending" x="1218.0" y="195.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#99C3F0">Lending</text>
+<rect x="1299.0" y="170.0" width="114.2" height="40.0" rx="20" fill="#1D242C" stroke="#A7BFDA" stroke-width="1"/>
+<text id="Distribution" x="1317.0" y="195.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#99C3F0">Distribution</text>
+<rect x="1423.2" y="170.0" width="68.2" height="40.0" rx="20" fill="#2F6DB8"/>
+<text id="NGO" x="1441.2" y="195.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#FFFFFF">NGO</text>
+<rect x="1501.4" y="170.0" width="115.6" height="40.0" rx="20" fill="#1D242C" stroke="#A7BFDA" stroke-width="1"/>
+<text id="Investments" x="1519.4" y="195.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#99C3F0">Investments</text>
+</g>
+<g id="form">
+<text id="Sign-in-to-NGO" x="1200.0" y="270.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800" fill="#CBCCE7">Sign in to NGO</text>
+<text id="Welcome-back-Use-your-work" x="1200.0" y="308.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="400" fill="#9396AA">Welcome back. Use your work account.</text>
+<g id="field-Work-email-or-staff-ID">
+<text id="label" x="1200.0" y="364.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Work email or staff ID</text>
+<rect id="input" x="1200.0" y="372.0" width="560.0" height="54.0" rx="12" fill="#1D1E27" stroke="#393B45" stroke-width="1"/>
+<g id="icon-user" transform="translate(1212.0 390.0) scale(0.7500)">
+<path d="M12 3a5 5 0 1 0 0 10 5 5 0 1 0 0-10z" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 21a8 8 0 0 0-16 0" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="value" x="1240.0" y="404.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#CBCCE7">ruth.achieng</text>
+</g>
+<g id="field-Password">
+<text id="label-2" x="1200.0" y="464.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Password</text>
+<rect id="input-2" x="1200.0" y="472.0" width="560.0" height="54.0" rx="12" fill="#1D1E27" stroke="#393B45" stroke-width="1"/>
+<g id="icon-lock" transform="translate(1212.0 490.0) scale(0.7500)">
+<path d="M5 11h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2z" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7 11V7a5 5 0 0 1 10 0v4" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="value-2" x="1240.0" y="504.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#CBCCE7">••••••••••••</text>
+<text id="suffix" x="1714.7" y="503.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#9396AA">Show</text>
+</g>
+<g id="checkbox">
+<rect x="1200.0" y="544.0" width="20.0" height="20.0" rx="4" fill="#2F6DB8"/>
+<g id="icon-check-4" transform="translate(1202.0 546.0) scale(0.6667)">
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#FFFFFF" stroke-width="4.50" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text id="Keep-me-signed-in-on-this-co" x="1230.0" y="560.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="400" fill="#B0B1C7">Keep me signed in on this computer</text>
+<text id="Forgot-password" x="1639.6" y="560.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#99C3F0">Forgot password?</text>
+<g id="button-Sign-in">
+<rect x="1200.0" y="596.0" width="560.0" height="56.0" rx="12" fill="#2F6DB8"/>
+<g id="icon-arrowright" transform="translate(1440.6 615.0) scale(0.7500)">
+<path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 5l7 7-7 7" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Sign-in" x="1466.6" y="630.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF">Sign in</text>
+</g>
+<line x1="1200.0" y1="690.0" x2="1450.0" y2="690.0" stroke="#282932" stroke-width="1"/>
+<line x1="1510.0" y1="690.0" x2="1760.0" y2="690.0" stroke="#282932" stroke-width="1"/>
+<text id="or" x="1473.5" y="695.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">or</text>
+<g id="button-Microsoft">
+<rect x="1200.0" y="718.0" width="274.0" height="52.0" rx="12" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
+<g id="icon-grid" transform="translate(1290.3 735.0) scale(0.7500)">
+<path d="M4 3h6a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 3h6a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 12h6a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 16h6a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Microsoft" x="1316.3" y="749.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#CBCCE7">Microsoft</text>
+</g>
+<g id="button-Google">
+<rect x="1486.0" y="718.0" width="274.0" height="52.0" rx="12" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
+<g id="icon-globe" transform="translate(1584.5 735.0) scale(0.7500)">
+<path d="M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 12h20" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Google" x="1610.5" y="749.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#CBCCE7">Google</text>
+</g>
+<g id="icon-shield" transform="translate(1200.0 800.0) scale(0.8333)">
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="#A9F3D2" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 12l2 2 4-4" fill="none" stroke="#A9F3D2" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Protected-by-two-step-verifi" x="1228.0" y="816.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#9396AA">Protected by two-step verification</text>
+<text id="In-the-field-Open-the-Andro" x="1200.0" y="880.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#99C3F0">In the field? Open the Android app →</text>
+</g>
+<text id="FieldSense-AI-by-Nexa-AI-s" x="1369.4" y="1044.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#AAACC0">FieldSense AI by Nexa AI · sample data</text>
+</svg>

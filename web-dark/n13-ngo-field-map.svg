@@ -1,0 +1,294 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<title>N13 NGO: field map</title>
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#1B1C3A" flood-opacity="0.07"/></filter></defs>
+<rect id="page-background" x="0.0" y="0.0" width="1920.0" height="1080.0" fill="#121319"/>
+<g id="sidebar">
+<rect id="sidebar-bg" x="0.0" y="0.0" width="264.0" height="1080.0" fill="#1D1E27"/>
+<line x1="264.0" y1="0.0" x2="264.0" y2="1080.0" stroke="#282932" stroke-width="1"/>
+<g id="fieldsense-wordmark">
+<g id="fieldsense-mark">
+<rect x="26.0" y="28.2" width="25.3" height="25.3" rx="6.325" fill="#2F6DB8"/>
+<path d="M35.84 49.58 C35.84 49.58 30.22 43.89 30.22 39.39 A5.62 5.62 0 1 1 41.46 39.39 C41.46 43.89 35.84 49.58 35.84 49.58 Z" fill="#FFFFFF"/>
+<circle cx="35.8" cy="39.4" r="2.3" fill="#F18514"/>
+<path d="M41.85 33.98 A8.08 8.08 0 0 1 42.97 43.19" fill="none" stroke="#F18514" stroke-width="1.7569444444444446" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44.45 31.64 A11.60 11.60 0 0 1 46.08 44.84" fill="none" stroke="#F18514" stroke-width="1.7569444444444446" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="FieldSense" x="58.7" y="50.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="800" fill="#99C3F0">FieldSense</text>
+<text id="AI" x="183.7" y="50.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="800" fill="#F18514">AI</text>
+</g>
+<g id="industry">
+<rect x="26.0" y="62.0" width="59.5" height="22.0" rx="11.0" fill="#252C35"/>
+<circle cx="40.0" cy="73.0" r="4.0" fill="#2F6DB8"/>
+<text id="NGO" x="50.0" y="77.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#A2C8F2">NGO</text>
+</g>
+<text id="change-industry" x="95.5" y="77.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#99C3F0">Change</text>
+<text id="nav-group-PROGRAMME" x="28.0" y="110.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#AAACC0" letter-spacing="1.2">PROGRAMME</text>
+<g id="nav-Overview">
+<g id="icon-grid" transform="translate(30.0 134.0) scale(0.8333)">
+<path d="M4 3h6a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 3h6a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 12h6a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1z" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 16h6a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1z" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="label" x="62.0" y="149.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#B0B1C7">Overview</text>
+</g>
+<text id="nav-group-PLANNING" x="28.0" y="178.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#AAACC0" letter-spacing="1.2">PLANNING</text>
+<g id="nav-Visit-plans">
+<g id="icon-route" transform="translate(30.0 202.0) scale(0.8333)">
+<path d="M6 16a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 2a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="label-2" x="62.0" y="217.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#B0B1C7">Visit plans</text>
+</g>
+<text id="nav-group-FIELD" x="28.0" y="246.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#AAACC0" letter-spacing="1.2">FIELD</text>
+<g id="nav-Field-officers">
+<g id="icon-users" transform="translate(30.0 270.0) scale(0.8333)">
+<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8z" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="label-3" x="62.0" y="285.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#B0B1C7">Field officers</text>
+</g>
+<g id="nav-Field-map">
+<rect id="active-bg" x="14.0" y="302.0" width="236.0" height="40.0" rx="10" fill="#20262D"/>
+<g id="icon-map" transform="translate(30.0 312.0) scale(0.8333)">
+<path d="M14.1 5.55a2 2 0 0 0 1.8 0l3.65-1.83A1 1 0 0 1 21 4.62v12.76a1 1 0 0 1-.55.9l-4.55 2.27a2 2 0 0 1-1.8 0l-4.2-2.1a2 2 0 0 0-1.8 0l-3.65 1.83A1 1 0 0 1 3 19.38V6.62a1 1 0 0 1 .55-.9l4.55-2.27a2 2 0 0 1 1.8 0z" fill="none" stroke="#99C3F0" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 5.76v15" fill="none" stroke="#99C3F0" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 3.24v15" fill="none" stroke="#99C3F0" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="label-4" x="62.0" y="327.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#99C3F0">Field map</text>
+</g>
+<g id="nav-Households">
+<g id="icon-home" transform="translate(30.0 354.0) scale(0.8333)">
+<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 22V12h6v10" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="label-5" x="62.0" y="369.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#B0B1C7">Households</text>
+</g>
+<text id="nav-group-DATA" x="28.0" y="398.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#AAACC0" letter-spacing="1.2">DATA</text>
+<g id="nav-Surveys">
+<g id="icon-listcheck" transform="translate(30.0 422.0) scale(0.8333)">
+<path d="M3 17l2 2 4-4" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 7l2 2 4-4" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13 6h8" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13 12h8" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13 18h8" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="label-6" x="62.0" y="437.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#B0B1C7">Surveys</text>
+<rect id="badge" x="213.7" y="423.0" width="20.3" height="18.0" rx="9" fill="#F18514"/>
+<text id="badge-n" x="220.7" y="436.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#022B5A">8</text>
+</g>
+<text id="nav-group-ADMIN" x="28.0" y="466.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#AAACC0" letter-spacing="1.2">ADMIN</text>
+<g id="nav-Locations">
+<g id="icon-layers" transform="translate(30.0 490.0) scale(0.8333)">
+<path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 17.65l-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 12.65l-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="label-7" x="62.0" y="505.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#B0B1C7">Locations</text>
+</g>
+<g id="nav-Users">
+<g id="icon-user" transform="translate(30.0 532.0) scale(0.8333)">
+<path d="M12 3a5 5 0 1 0 0 10 5 5 0 1 0 0-10z" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 21a8 8 0 0 0-16 0" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="label-8" x="62.0" y="547.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#B0B1C7">Users</text>
+</g>
+<g id="nav-Roles-access">
+<g id="icon-shield" transform="translate(30.0 574.0) scale(0.8333)">
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 12l2 2 4-4" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="label-9" x="62.0" y="589.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#B0B1C7">Roles &amp; access</text>
+</g>
+<g id="nav-Reports-audit">
+<g id="icon-history" transform="translate(30.0 616.0) scale(0.8333)">
+<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 3v5h5" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 7v5l4 2" fill="none" stroke="#898CA5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="label-10" x="62.0" y="631.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#B0B1C7">Reports &amp; audit</text>
+</g>
+<g id="field-app-card">
+<rect id="app-card" x="16.0" y="900.0" width="232.0" height="88.0" rx="14" fill="#43311D"/>
+<rect x="30.0" y="914.0" width="30.0" height="30.0" rx="9" fill="#F18514"/>
+<g id="icon-phone" transform="translate(36.0 920.0) scale(0.7500)">
+<path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="#022B5A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 18h.01" fill="none" stroke="#022B5A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Field-app" x="70.0" y="934.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#CBCCE7">Field app</text>
+<text id="Field-officers" x="30.0" y="960.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#B0B1C7">Field officers</text>
+<text id="Android-offline-GPS-op" x="30.0" y="978.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#EFC192">Android · offline · GPS · open it →</text>
+</g>
+<g id="sidebar-user">
+<line x1="16.0" y1="1004.0" x2="248.0" y2="1004.0" stroke="#282932" stroke-width="1"/>
+<circle cx="44.0" cy="1042.0" r="18.0" fill="#F18514"/>
+<text id="RA" x="34.5" y="1048.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#022B5A">RA</text>
+<text id="Ruth-Achieng" x="72.0" y="1038.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#CBCCE7">Ruth Achieng</text>
+<text id="Programme-Manager" x="72.0" y="1057.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9396AA">Programme Manager</text>
+<rect id="sign-out-button" x="214.0" y="1022.0" width="38.0" height="38.0" rx="10" fill="#301616"/>
+<g id="icon-logout" transform="translate(223.0 1031.0) scale(0.8333)">
+<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" fill="none" stroke="#D96565" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 17l5-5-5-5" fill="none" stroke="#D96565" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21 12H9" fill="none" stroke="#D96565" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+<g id="top-bar">
+<rect id="top-bar-bg" x="264.0" y="0.0" width="1656.0" height="68.0" fill="#1D1E27"/>
+<line x1="264.0" y1="68.0" x2="1920.0" y2="68.0" stroke="#282932" stroke-width="1"/>
+<text id="crumb-NGO" x="296.0" y="40.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">NGO</text>
+<g id="icon-chevright" transform="translate(332.6 29.0) scale(0.6667)">
+<path d="M9 18l6-6-6-6" fill="none" stroke="#AAACC0" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="crumb-Field-map" x="354.6" y="40.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#CBCCE7">Field map</text>
+<g id="avatar-RA">
+<circle cx="1870.0" cy="34.0" r="18.0" fill="#2A333C"/>
+<text id="RA-2" x="1860.6" y="40.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.4" font-weight="600" fill="#A1C8F2">RA</text>
+</g>
+<line x1="1836.0" y1="20.0" x2="1836.0" y2="48.0" stroke="#282932" stroke-width="1"/>
+<g id="notifications">
+<g id="icon-bell" transform="translate(1792.0 23.0) scale(0.9167)">
+<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" fill="none" stroke="#B0B1C7" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" fill="none" stroke="#B0B1C7" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<circle cx="1811.0" cy="25.0" r="7.0" fill="#D14343"/>
+<text id="5" x="1808.1" y="29.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">5</text>
+</g>
+<g id="theme-switch">
+<circle cx="1755.0" cy="34.0" r="18.0" fill="#1B1D26"/>
+<g id="icon-moon" transform="translate(1745.0 24.0) scale(0.8333)">
+<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="none" stroke="#B0B1C7" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g id="search">
+<rect x="1454.0" y="16.0" width="266.0" height="36.0" rx="8" fill="#1B1D26" stroke="#282932" stroke-width="1"/>
+<g id="icon-search" transform="translate(1466.0 25.0) scale(0.7500)">
+<path d="M11 3a8 8 0 1 0 0 16 8 8 0 1 0 0-16z" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21 21l-4.3-4.3" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Search-households-officers" x="1494.0" y="39.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#AAACC0">Search households, officers…</text>
+</g>
+<g id="segmented-control">
+<rect x="1187.8" y="16.0" width="246.2" height="36.0" rx="8" fill="#1E1F28" stroke="#282932" stroke-width="1"/>
+<text id="Day" x="1205.8" y="38.7" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Day</text>
+<text id="Week" x="1256.6" y="38.7" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Week</text>
+<rect x="1303.4" y="20.0" width="73.7" height="28.0" rx="6" fill="#2F6DB8"/>
+<text id="Quarter" x="1317.4" y="38.7" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Quarter</text>
+<text id="Year" x="1391.1" y="38.7" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Year</text>
+</g>
+<g id="date-range">
+<rect x="987.6" y="16.0" width="188.2" height="36.0" rx="8" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
+<g id="icon-calendar" transform="translate(999.6 25.0) scale(0.7500)">
+<path d="M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="none" stroke="#99C3F0" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 2v4" fill="none" stroke="#99C3F0" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2v4" fill="none" stroke="#99C3F0" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 10h18" fill="none" stroke="#99C3F0" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Q3-2026-1-Jul-30-Sep" x="1025.6" y="39.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#CBCCE7">Q3 2026 · 1 Jul – 30 Sep</text>
+</g>
+</g>
+<text id="page-title" x="296.0" y="126.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#CBCCE7">Field map</text>
+<text id="page-subtitle" x="296.0" y="152.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Where each field officer went today, household by household · visits checked by GPS</text>
+<defs><clipPath id="mapclip1"><rect x="296.0" y="180.0" width="1192.0" height="876.0" rx="12"/></clipPath></defs>
+<g clip-path="url(#mapclip1)">
+<rect id="land" x="296.0" y="180.0" width="1192.0" height="876.0" fill="#21252A"/>
+<path id="park" d="M403.3 723.1 A83.4 52.6 0 1 0 570.2 723.1 A83.4 52.6 0 1 0 403.3 723.1 Z" fill="#2F3A2C"/>
+<path id="park-2" d="M796.6 311.4 A71.5 61.3 0 1 0 939.7 311.4 A71.5 61.3 0 1 0 796.6 311.4 Z" fill="#2F3A2C"/>
+<path id="park-3" d="M1213.8 530.4 A59.6 70.1 0 1 0 1333.0 530.4 A59.6 70.1 0 1 0 1213.8 530.4 Z" fill="#2F3A2C"/>
+<path id="park-4" d="M915.8 898.3 A71.5 43.8 0 1 0 1058.9 898.3 A71.5 43.8 0 1 0 915.8 898.3 Z" fill="#2F3A2C"/>
+<path id="lake" d="M987.4 1099.8 Q1225.8 880.8 1547.6 758.2 L1547.6 1099.8 Z" fill="#273443"/>
+<text id="Lake-Victoria" x="1308.8" y="994.7" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#7D97BA" font-style="italic">Lake Victoria</text>
+<path id="side-road-casing" d="M1035.0 162.5 Q1082.7 442.8 1154.2 723.1" fill="none" stroke="#2C2F35" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="side-road" d="M1035.0 162.5 Q1082.7 442.8 1154.2 723.1" fill="none" stroke="#1D1E27" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="side-road-casing-2" d="M343.7 618.0 Q534.4 583.0 725.1 591.7" fill="none" stroke="#2C2F35" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="side-road-2" d="M343.7 618.0 Q534.4 583.0 725.1 591.7" fill="none" stroke="#1D1E27" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="side-road-casing-3" d="M772.8 442.8 Q892.0 600.5 963.5 758.2" fill="none" stroke="#2C2F35" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="side-road-3" d="M772.8 442.8 Q892.0 600.5 963.5 758.2" fill="none" stroke="#1D1E27" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="side-road-casing-4" d="M1249.6 425.3 Q1345.0 285.1 1428.4 162.5" fill="none" stroke="#2C2F35" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="side-road-4" d="M1249.6 425.3 Q1345.0 285.1 1428.4 162.5" fill="none" stroke="#1D1E27" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="side-road-casing-5" d="M415.2 250.1 Q534.4 337.7 594.0 407.8" fill="none" stroke="#2C2F35" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="side-road-5" d="M415.2 250.1 Q534.4 337.7 594.0 407.8" fill="none" stroke="#1D1E27" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="side-road-casing-6" d="M558.2 793.2 Q498.6 950.9 462.9 1073.5" fill="none" stroke="#2C2F35" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="side-road-6" d="M558.2 793.2 Q498.6 950.9 462.9 1073.5" fill="none" stroke="#1D1E27" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="side-road-casing-7" d="M1190.0 618.0 Q1297.3 758.2 1368.8 863.3" fill="none" stroke="#2C2F35" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="side-road-7" d="M1190.0 618.0 Q1297.3 758.2 1368.8 863.3" fill="none" stroke="#1D1E27" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="main-road-casing" d="M272.2 442.8 Q594.0 407.8 772.8 438.4 Q951.6 469.1 1100.6 447.2 Q1249.6 425.3 1511.8 372.7" fill="none" stroke="#52462F" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="main-road" d="M272.2 442.8 Q594.0 407.8 772.8 438.4 Q951.6 469.1 1100.6 447.2 Q1249.6 425.3 1511.8 372.7" fill="none" stroke="#46391F" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="main-road-casing-2" d="M725.1 162.5 Q772.8 442.8 737.0 583.0 Q701.3 723.1 796.6 1073.5" fill="none" stroke="#52462F" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="main-road-2" d="M725.1 162.5 Q772.8 442.8 737.0 583.0 Q701.3 723.1 796.6 1073.5" fill="none" stroke="#46391F" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="main-road-casing-3" d="M272.2 880.8 Q594.0 793.2 772.8 775.7 Q951.6 758.2 1070.8 688.1 Q1190.0 618.0 1511.8 583.0" fill="none" stroke="#52462F" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="main-road-3" d="M272.2 880.8 Q594.0 793.2 772.8 775.7 Q951.6 758.2 1070.8 688.1 Q1190.0 618.0 1511.8 583.0" fill="none" stroke="#46391F" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="MITYANA" x="620.6" y="530.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#98A0B0" letter-spacing="1.4">MITYANA</text>
+<text id="BUSUNJU" x="1002.0" y="337.7" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#98A0B0" letter-spacing="1.4">BUSUNJU</text>
+<text id="KASSANDA" x="472.0" y="898.3" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#98A0B0" letter-spacing="1.4">KASSANDA</text>
+<text id="MUBENDE" x="1286.2" y="758.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#98A0B0" letter-spacing="1.4">MUBENDE</text>
+</g>
+<rect id="map-frame" x="296.0" y="180.0" width="1192.0" height="876.0" rx="12" fill="none" stroke="#282932" stroke-width="1"/>
+<path id="route-Grace-Nakato" d="M415.2 793.2 L534.4 670.6 L665.5 618.0 L749.0 512.9 L856.2 477.8" fill="none" stroke="#8256DD" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+<circle cx="415.2" cy="793.2" r="14.0" fill="#7B4DDB" stroke="#FFFFFF" stroke-width="3"/>
+<text id="1" x="411.5" y="798.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1</text>
+<circle cx="534.4" cy="670.6" r="14.0" fill="#7B4DDB" stroke="#FFFFFF" stroke-width="3"/>
+<text id="2" x="530.7" y="675.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+<circle cx="665.5" cy="618.0" r="14.0" fill="#7B4DDB" stroke="#FFFFFF" stroke-width="3"/>
+<text id="3" x="661.8" y="623.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+<circle cx="749.0" cy="512.9" r="14.0" fill="#7B4DDB" stroke="#FFFFFF" stroke-width="3"/>
+<text id="4" x="745.2" y="517.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+<circle cx="856.2" cy="477.8" r="14.0" fill="#7B4DDB" stroke="#FFFFFF" stroke-width="3"/>
+<text id="5-2" x="852.5" y="482.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">5</text>
+<circle cx="884.2" cy="449.8" r="27.0" fill="#7B4DDB" fill-opacity="0.18"/>
+<circle cx="884.2" cy="449.8" r="20.0" fill="#7B4DDB" stroke="#FFFFFF" stroke-width="3"/>
+<text id="GN" x="874.5" y="454.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">GN</text>
+<path id="route-Peter-Ochieng" d="M963.5 285.1 L1023.1 390.2 L1118.5 442.8 L1201.9 355.2" fill="none" stroke="#E06590" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+<circle cx="963.5" cy="285.1" r="14.0" fill="#D6336C" stroke="#FFFFFF" stroke-width="3"/>
+<text id="1-2" x="959.8" y="290.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1</text>
+<circle cx="1023.1" cy="390.2" r="14.0" fill="#D6336C" stroke="#FFFFFF" stroke-width="3"/>
+<text id="2-2" x="1019.4" y="395.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+<circle cx="1118.5" cy="442.8" r="14.0" fill="#D6336C" stroke="#FFFFFF" stroke-width="3"/>
+<text id="3-2" x="1114.7" y="447.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+<circle cx="1201.9" cy="355.2" r="14.0" fill="#D6336C" stroke="#FFFFFF" stroke-width="3"/>
+<text id="4-2" x="1198.2" y="360.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+<circle cx="1229.9" cy="327.2" r="27.0" fill="#D6336C" fill-opacity="0.18"/>
+<circle cx="1229.9" cy="327.2" r="20.0" fill="#D6336C" stroke="#FFFFFF" stroke-width="3"/>
+<text id="PO" x="1221.0" y="332.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">PO</text>
+<path id="route-Sarah-Auma" d="M1011.2 810.7 L1130.4 863.3 L1249.6 793.2 L1368.8 915.8" fill="none" stroke="#F18514" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
+<circle cx="1011.2" cy="810.7" r="14.0" fill="#F18514" stroke="#FFFFFF" stroke-width="3"/>
+<text id="1-3" x="1007.5" y="815.7" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1</text>
+<circle cx="1130.4" cy="863.3" r="14.0" fill="#F18514" stroke="#FFFFFF" stroke-width="3"/>
+<text id="2-3" x="1126.7" y="868.3" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+<circle cx="1249.6" cy="793.2" r="14.0" fill="#F18514" stroke="#FFFFFF" stroke-width="3"/>
+<text id="3-3" x="1245.9" y="798.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+<circle cx="1368.8" cy="915.8" r="14.0" fill="#F18514" stroke="#FFFFFF" stroke-width="3"/>
+<text id="4-3" x="1365.1" y="920.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+<circle cx="1396.8" cy="887.8" r="27.0" fill="#F18514" fill-opacity="0.18"/>
+<circle cx="1396.8" cy="887.8" r="20.0" fill="#F18514" stroke="#FFFFFF" stroke-width="3"/>
+<text id="SA" x="1388.6" y="892.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">SA</text>
+<rect id="people-today" x="1508.0" y="180.0" width="380.0" height="876.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
+<text id="Field-officers-today" x="1528.0" y="214.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#CBCCE7">Field officers today</text>
+<text id="Stops-today-households-vis" x="1528.0" y="236.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9396AA">Stops today · households visited</text>
+<rect x="1528.0" y="276.0" width="4.0" height="36.0" rx="2" fill="#7B4DDB"/>
+<g id="avatar-GN">
+<circle cx="1562.0" cy="294.0" r="18.0" fill="#241D35"/>
+<text id="GN-2" x="1551.4" y="300.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.4" font-weight="600" fill="#9272D3">GN</text>
+</g>
+<text id="Grace-Nakato" x="1590.0" y="299.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#CBCCE7">Grace Nakato</text>
+<text id="5-3" x="1856.0" y="301.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="800" fill="#CBCCE7">5</text>
+<line x1="1528.0" y1="330.0" x2="1868.0" y2="330.0" stroke="#282932" stroke-width="1"/>
+<rect x="1528.0" y="348.0" width="4.0" height="36.0" rx="2" fill="#D6336C"/>
+<g id="avatar-PO">
+<circle cx="1562.0" cy="366.0" r="18.0" fill="#381F28"/>
+<text id="PO-2" x="1552.3" y="372.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.4" font-weight="600" fill="#DE779B">PO</text>
+</g>
+<text id="Peter-Ochieng" x="1590.0" y="371.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#CBCCE7">Peter Ochieng</text>
+<text id="4-4" x="1855.6" y="373.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="800" fill="#CBCCE7">4</text>
+<line x1="1528.0" y1="402.0" x2="1868.0" y2="402.0" stroke="#282932" stroke-width="1"/>
+<rect x="1528.0" y="420.0" width="4.0" height="36.0" rx="2" fill="#F18514"/>
+<g id="avatar-SA">
+<circle cx="1562.0" cy="438.0" r="18.0" fill="#3D2B1A"/>
+<text id="SA-2" x="1553.2" y="444.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.4" font-weight="600" fill="#EAAD6D">SA</text>
+</g>
+<text id="Sarah-Auma" x="1590.0" y="443.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#CBCCE7">Sarah Auma</text>
+<text id="4-5" x="1855.6" y="445.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="800" fill="#CBCCE7">4</text>
+</svg>

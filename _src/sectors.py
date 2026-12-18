@@ -22,7 +22,7 @@ SECTORS = {
         name="Distribution",
         org="Demo Distributors Ltd",
         manager=("Grace Atim", "Sales Manager", "GA"),
-        field_role="Sales rep", field_roles="Sales reps · merchandisers",
+        field_role="Sales rep", field_roles="Sales reps",
         rep=("David Okello", "DO"),
         search="Search outlets, orders, reps…",
         nav=[("SALES", [("Overview", "grid")]),
@@ -86,7 +86,7 @@ SECTORS = {
         name="NGO",
         org="Demo Community Programme",
         manager=("Ruth Achieng", "Programme Manager", "RA"),
-        field_role="Field officer", field_roles="Field officers · enumerators",
+        field_role="Field officer", field_roles="Field officers",
         rep=("Grace Nakato", "GN"),
         search="Search households, officers…",
         nav=[("PROGRAMME", [("Overview", "grid")]),
@@ -150,9 +150,6 @@ SECTORS = {
     ),
 }
 
-# The Investments edition lives in invest.py (its own screens); every sector here draws the switch.
-NO_SWITCH: set[str] = set()
-
 STATUS_COLOR = {"Visited": GREEN, "Due today": AMBER, "Planned": MUTED, "Completed": TEAL, "Overdue": RED,
                 "Silent": RED, "At risk": AMBER, "Behind": RED, "Proposal shared": TEAL, "Proposal": TEAL,
                 "New": BLUE, "Lost": MUTED, "Account opened": GREEN, "Waiting approval": AMBER, "Returned": RED,
@@ -172,8 +169,6 @@ def overview(k):
     c = SECTORS[k]
     s = sector_shell(k, f"{k.upper()}1 {c['name']}: overview", "Overview", [c["name"], "Overview"])
     page_head(s, *c["page"])
-    if k not in NO_SWITCH:
-        sector_switch_web(s, X1, Y0 + 10, k)
     # KPI row
     n = len(c["kpis"])
     gap = 16
@@ -421,17 +416,20 @@ def n04_form():
 # The user: "Distribution Me isn't working, same to NGO... I can't log out... on the dashboard many pages not
 # clicking". Every tab, menu item and button now opens a screen: the sector's own lists, people and Me, or the shared
 # platform screens (locations, users, reports, targets, plans, field map), which are the same for every sector.
-CORE = {"Visit targets": "w10", "Visit plans": "w10d", "Route plans": "w10d", "Field map": "w04", "Locations": "w11",
-        "Users": "w12", "Reports & audit": "w13"}
+# 18 Dec 2026: each industry's menu opens only its own screens (the developer found Distribution's "Users" opening
+# Lending's users and roles, with Lending's menu). Planning, field map and admin are drawn per industry below.
+OWN = {"Route plans": "12", "Visit plans": "12", "Field map": "13", "Locations": "14", "Users": "15",
+       "Roles & access": "16", "Reports & audit": "17"}
 
 MORE = {
     "d": dict(
         people="Sales reps", records="Outlets", trans="Orders", rec_icon="store", trans_icon="listcheck",
         nav=[("SALES", [("Overview", "grid")]),
-             ("PLANNING", [("Visit targets", "target"), ("Route plans", "route")]),
+             ("PLANNING", [("Route plans", "route")]),
              ("FIELD", [("Sales reps", "users"), ("Field map", "map"), ("Outlets", "store")]),
              ("ORDERS", [("Orders", "listcheck")]),
-             ("ADMIN", [("Locations", "layers"), ("Users", "user"), ("Reports & audit", "history")])],
+             ("ADMIN", [("Locations", "layers"), ("Users", "user"), ("Roles & access", "shield"),
+                        ("Reports & audit", "history")])],
         people_rows=[("Brenda Akello", "BA", "Ntinda depot", "612", "301", "118.4M", "49%"),
                      ("Moses Kato", "MK", "Nakawa depot", "588", "276", "102.7M", "47%"),
                      ("David Okello", "DO", "Kireka depot", "540", "233", "91.2M", "43%"),
@@ -472,10 +470,11 @@ MORE = {
     "n": dict(
         people="Field officers", records="Households", trans="Surveys", rec_icon="home", trans_icon="listcheck",
         nav=[("PROGRAMME", [("Overview", "grid")]),
-             ("PLANNING", [("Visit targets", "target"), ("Visit plans", "route")]),
+             ("PLANNING", [("Visit plans", "route")]),
              ("FIELD", [("Field officers", "users"), ("Field map", "map"), ("Households", "home")]),
              ("DATA", [("Surveys", "listcheck")]),
-             ("ADMIN", [("Locations", "layers"), ("Users", "user"), ("Reports & audit", "history")])],
+             ("ADMIN", [("Locations", "layers"), ("Users", "user"), ("Roles & access", "shield"),
+                        ("Reports & audit", "history")])],
         people_rows=[("Grace Nakato", "GN", "Mityana", "402", "361", "288", "99%"),
                      ("Peter Ochieng", "PO", "Mubende", "388", "340", "251", "98%"),
                      ("Sarah Auma", "SA", "Kassanda", "351", "297", "214", "97%"),
@@ -521,54 +520,18 @@ for _k, _m in MORE.items():
     _c = SECTORS[_k]
     _c["nav"] = _m["nav"]
     _c["targets"] = {"Overview": f"{_k}01", _m["people"]: f"{_k}09", _m["records"]: f"{_k}10",
-                     _m["trans"]: f"{_k}11", **CORE}
+                     _m["trans"]: f"{_k}11", **{lab: f"{_k}{n}" for lab, n in OWN.items()}}
     _c["tabs"] = [("Home", "home", f"{_k}02"), (_m["records"], _m["rec_icon"], f"{_k}05"),
                   (_m["trans"], _m["trans_icon"], f"{_k}06"), ("Me", "user", f"{_k}07")]
     _c["actions"] = [(_c["actions"][0][0], _c["actions"][0][1], f"{_k}04"),
                      (_c["actions"][1][0], _c["actions"][1][1], {"d": f"{_k}03"}.get(_k, f"{_k}04"))]
     NAV_ITEMS[_c["nav_role"]] = _c["tabs"]
 
-SWITCH = [("Lending", "w01", "m03"), ("Distribution", "d01", "d02"), ("NGO", "n01", "n02"),
-          ("Investments", "i01", "i02")]
-_ACTIVE = {"w": "Lending", "m": "Lending", "d": "Distribution", "n": "NGO", "i": "Investments"}
-
-
-def sector_switch_web(s, x_right, y, k):
-    """Lending | Distribution | NGO, right-aligned at x_right: each opens that sector's overview."""
-    widths = [tw(n, 13, 600) + 28 for n, _, _ in SWITCH]
-    total = sum(widths) + 8
-    x = x_right - total
-    s.text(x - 12, y + 21, "Sector", 12.5, 600, MUTED, anchor="end")
-    s.rect(x, y, total, 34, fill=CARD, rx=17, stroke=LINE, name="sector switch")
-    cx = x + 4
-    for (n, web_key, _), w in zip(SWITCH, widths):
-        on = n == _ACTIVE.get(k)
-        if on:
-            s.rect(cx, y + 4, w, 26, fill=BRAND, rx=13, name=f"sector {n}")
-        s.text(cx + w / 2, y + 21.5, n, 13, 600, "#FFFFFF" if on else INK2, anchor="middle")
-        s.link(cx, y + 2, w, 30, web_key)
-        cx += w
-
-
-def sector_switch_phone(s, y, k, label="Switch sector (demo)"):
-    """A card with Lending, Distribution, NGO: each opens that sector's field home."""
-    s.text(PAD, y, label, 15, 700, INK)
-    y += 12
-    s.rect(PAD, y, MW - 2 * PAD, 52, fill=CARD, rx=16, stroke=LINE)
-    w = (MW - 2 * PAD - 16) / len(SWITCH)
-    for i, (n, _, phone_key) in enumerate(SWITCH):
-        x = PAD + 8 + i * w
-        on = n == _ACTIVE.get(k)
-        if on:
-            s.rect(x, y + 8, w, 36, fill=BRAND, rx=12)
-        s.text(x + w / 2, y + 31, n, 11.5, 600, "#FFFFFF" if on else INK2, anchor="middle")
-        s.link(x, y + 6, w, 40, phone_key)
-
-
 def sector_shell(k, title, active, crumbs):
     c = SECTORS[k]
     return shell(title, active, crumbs, user=c["manager"], nav=c["nav"], nav_target=c["targets"], badges=c["badges"],
-                 search=c["search"], app_who=c["field_roles"], app_link=f"{k}02", home_target=f"{k}01")
+                 search=c["search"], app_who=c["field_roles"], app_link=f"{k}00b", home_target=f"{k}01",
+                 signout=f"{k}00", industry=c["name"])
 
 
 def _web_table(s, k, y, cols, rows, status_last=False, link=None):
@@ -617,8 +580,6 @@ def people(k):
     s = sector_shell(k, f"{k.upper()}9 {c['name']}: {m['people'].lower()}", m["people"], [c["name"], m["people"]])
     page_head(s, m["people"], f"{len(m['people_rows'])} of {c['page'][1].split(' · ')[1]} shown · Q3 2026 · "
                               "best first · sample data")
-    if k not in NO_SWITCH:
-        sector_switch_web(s, X1, Y0 + 10, k)
     _web_table(s, k, Y0 + 84, c["table_cols"], m["people_rows"], link=f"{k}10")
     return s
 
@@ -631,8 +592,6 @@ def records_web(k, which):
         title, cols, rows, key, sub = m["trans"], m["trans_cols"], m["trans_rows"], f"{k}11", "newest first"
     s = sector_shell(k, f"{k.upper()}{key[1:]} {c['name']}: {title.lower()}", title, [c["name"], title])
     page_head(s, title, f"{c['org']} · {sub} · sample data")
-    if k not in NO_SWITCH:
-        sector_switch_web(s, X1, Y0 + 10, k)
     _web_table(s, k, Y0 + 84, cols, rows, status_last=True, link=f"{k}09" if which == "trans" else None)
     return s
 
@@ -668,7 +627,9 @@ def me(k):
     avatar(s, MW / 2, 92, 34, ini, GREEN)
     s.text(MW / 2, 148, name, 18, 700, INK, anchor="middle")
     s.text(MW / 2, 168, m["me"]["role"], 12.5, 400, MUTED, anchor="middle")
-    y = 196
+    cw = 34 + tw(c["name"], 11.5, 600)
+    chip(s, MW / 2 - cw / 2, 176, c["name"], YELLOW_D, h=22, size=11.5, dot=True, name="industry")
+    y = 222
     s.text(PAD, y, "December 2026", 15, 700, INK)
     y += 12
     w = (MW - 2 * PAD - 16) / 3
@@ -688,15 +649,12 @@ def me(k):
         s.text(PAD + 14, ry + 24, lab, 12, 400, MUTED)
         s.text(MW - PAD - 14, ry + 24, val, 12.5, 600, INK, anchor="end", maxw=200)
     y += 3 * 38 + 36
-    if k not in NO_SWITCH:
-        sector_switch_phone(s, y, k)
-        y += 92
     with s.g("row Sign out"):
         s.rect(PAD, y, MW - 2 * PAD, 48, fill=CARD, rx=14, stroke=LINE)
         s.icon("logout", PAD + 14, y + 13, 22, RED, 2)
         s.text(PAD + 48, y + 21, "Sign out", 13.5, 600, RED)
         s.text(PAD + 48, y + 38, "All sent · sign back in offline with your PIN", 11.5, 400, MUTED)
-    s.link(PAD, y, MW - 2 * PAD, 48, "m02")
+    s.link(PAD, y, MW - 2 * PAD, 48, f"{k}00b")
     bottom_nav(s, "Me", role=c["nav_role"])
     return s
 
@@ -749,10 +707,378 @@ def n11_surveys():
     return records_web("n", "trans")
 
 
-WEB_SCREENS = [d01_overview, d09_people, d10_outlets, d11_orders, n01_overview, n09_people, n10_households, n11_surveys]
+
+# ================================================================== each industry's own planning and admin (18 Dec 2026)
+# Before this, Distribution and NGO borrowed Lending's planning and admin pages, so one click put you in Lending's
+# menu with loan roles. Now each industry draws its own, from the words and numbers below.
+ADMIN = {
+    "d": dict(
+        plans=("Route plans", "This week · which outlets each sales rep visits, in order",
+               [("SALES REP", 240, "start"), ("ROUTE", 240, "start"), ("OUTLETS", 110, "end"), ("VISITED", 110, "end"),
+                ("ORDERS", 110, "end"), ("STATUS", 150, "end")],
+               [("David Okello", "DO", "Kireka depot", "Kireka market route", "14", "9", "6", "Due today"),
+                ("Brenda Akello", "BA", "Ntinda depot", "Ntinda stage route", "16", "16", "9", "Completed"),
+                ("Moses Kato", "MK", "Nakawa depot", "Nakawa market route", "12", "7", "4", "Due today"),
+                ("Ruth Nantege", "RN", "Ntinda depot", "Bukoto route", "15", "15", "7", "Completed"),
+                ("Peter Ssemanda", "PS", "Wakiso depot", "Wakiso town route", "13", "4", "2", "Behind"),
+                ("Joseph Wasswa", "JW", "Wakiso depot", "Nansana route", "12", "0", "0", "Silent")]),
+        map=("Where each sales rep went today, outlet by outlet",
+             [("Kireka", 0.22, 0.40), ("Ntinda", 0.52, 0.50), ("Nakawa", 0.62, 0.20), ("Mukono", 0.86, 0.60)],
+             [("David Okello", "DO", "#7B4DDB", 6), ("Brenda Akello", "BA", "#D6336C", 9),
+              ("Moses Kato", "MK", "#F18514", 4)], "outlets"),
+        levels=["Region", "District", "Depot", "Route"],
+        tree=[(0, "Central", "9 depots"), (1, "Kampala", "1,212"), (2, "Ntinda depot", "412"),
+              (3, "Ntinda stage route", "38"), (3, "Bukoto route", "41"), (2, "Kireka depot", "388"),
+              (3, "Kireka market route", "14"), (3, "Namboole route", "22"), (1, "Wakiso", "640"),
+              (2, "Wakiso depot", "301"), (1, "Mukono", "402"), (0, "Eastern", "3 depots")],
+        place=("Kireka market route", "Route · Kireka depot › Kampala › Central",
+               [("Outlets", "14"), ("Visited this week", "9"), ("Orders", "6"), ("Value", "UGX 2.4M")], "outlets"),
+        roles=[("Sales Rep", "46 users", "Android app, works offline", "Visits outlets on their routes, takes orders and "
+                "stock checks"), ("Sales Manager", "9 users", "Dashboard", "Plans routes for their depots, watches "
+                "the field map and reports"), ("Admin", "2 users", "Dashboard", "Users, roles, places, reports and "
+                "the audit trail")],
+        perms=[("Visit outlets, take orders and stock checks", [1, 0, 0]), ("Add and edit outlets", [1, 1, 1]),
+               ("See outlets and orders", ["Own routes", "Their depots", "All"]), ("Plan routes", [0, 1, 1]),
+               ("Field map and reports", [0, 1, 1]), ("Export reports", [0, 1, 1]), ("Users and roles", [0, 0, 1]),
+               ("Places (depots and routes)", [0, 0, 1]), ("Audit trail", [0, 1, 1]),
+               ("Works offline on the phone", [1, 0, 0])],
+        users=[("Grace Atim", "GA", "g.atim@example.com", "Sales Manager", "Kampala depots", "Today 8:05 am", "Active"),
+               ("Henry Lwanga", "HL", "h.lwanga@example.com", "Admin", "All places", "Mon", "Active"),
+               ("David Okello", "DO", "d.okello@example.com", "Sales Rep", "Kireka depot", "Today 7:40 am", "Active"),
+               ("Brenda Akello", "BA", "b.akello@example.com", "Sales Rep", "Ntinda depot", "Today 7:52 am", "Active"),
+               ("Moses Kato", "MK", "m.kato@example.com", "Sales Rep", "Nakawa depot", "Today 8:12 am", "Active"),
+               ("Joseph Wasswa", "JW", "j.wasswa@example.com", "Sales Rep", "Wakiso depot", "8 days ago", "Active"),
+               ("Agnes Namata", "AN", "a.namata@example.com", "Sales Rep", "Mukono depot", "Not yet", "Invited")],
+        audit=[("David Okello", "DO", "Android app", "1 Dec, 9:52 am", "Took an order", "Kato Supermarket",
+                "14 items · UGX 640,000"),
+               ("Brenda Akello", "BA", "Android app", "1 Dec, 9:10 am", "Checked in", "Kyaliwajjala Stores",
+                "6 m from the outlet"),
+               ("Grace Atim", "GA", "Dashboard", "30 Nov, 4:02 pm", "Changed a route plan", "Kireka market route",
+                "Added Nsimbi Wholesale"),
+               ("Henry Lwanga", "HL", "Dashboard", "30 Nov, 11:20 am", "Added user", "Agnes Namata",
+                "Sales Rep · Mukono depot"),
+               ("Moses Kato", "MK", "Android app", "29 Nov, 3:05 pm", "Stock check", "Bweyogerere Mart",
+                "Soda 500 ml: out of stock")]),
+    "n": dict(
+        plans=("Visit plans", "This week · which households each field officer visits, in order",
+               [("FIELD OFFICER", 240, "start"), ("PARISH", 240, "start"), ("HOUSEHOLDS", 120, "end"),
+                ("VISITED", 110, "end"), ("SURVEYS", 110, "end"), ("STATUS", 150, "end")],
+               [("Grace Nakato", "GN", "Mityana", "Mityana parish 2", "12", "8", "8", "Due today"),
+                ("Peter Ochieng", "PO", "Mubende", "Mubende parish 4", "10", "10", "9", "Completed"),
+                ("Sarah Auma", "SA", "Kassanda", "Kassanda parish 3", "11", "6", "5", "Due today"),
+                ("Denis Mugerwa", "DM", "Mityana", "Mityana parish 1", "9", "9", "9", "Completed"),
+                ("Isaac Mugisha", "IM", "Mityana", "Mityana parish 3", "10", "3", "2", "Behind"),
+                ("Annet Kyomuhendo", "AK", "Mubende", "Mubende parish 1", "8", "0", "0", "Silent")]),
+        map=("Where each field officer went today, household by household",
+             [("Mityana", 0.30, 0.40), ("Busunju", 0.62, 0.18), ("Kassanda", 0.18, 0.82), ("Mubende", 0.86, 0.66)],
+             [("Grace Nakato", "GN", "#7B4DDB", 5), ("Peter Ochieng", "PO", "#D6336C", 4),
+              ("Sarah Auma", "SA", "#F18514", 4)], "households"),
+        levels=["District", "Sub-county", "Parish", "Village"],
+        tree=[(0, "Mityana", "1,940"), (1, "Mityana town", "812"), (2, "Mityana parish 1", "301"),
+              (3, "Kabule", "88"), (3, "Ssekanyonyi", "71"), (2, "Mityana parish 2", "338"),
+              (1, "Busunju", "520"), (0, "Mubende", "1,610"), (1, "Kiganda", "604"), (0, "Kassanda", "1,104")],
+        place=("Mityana parish 2", "Parish · Mityana town › Mityana",
+               [("Households", "38"), ("Visited this week", "21"), ("Surveys", "19"), ("Enrolled", "31")],
+               "households"),
+        roles=[("Field Officer", "38 users", "Android app, works offline", "Visits households, fills surveys with "
+                "photos and consent"), ("Programme Manager", "6 users", "Dashboard", "Plans visits, watches the "
+                "field map, checks data quality, donor reports"), ("Admin", "2 users", "Dashboard", "Users, roles, "
+                "places, reports and the audit trail")],
+        perms=[("Visit households and fill surveys", [1, 0, 0]), ("Add and edit households", [1, 1, 1]),
+               ("See households and surveys", ["Own parishes", "Their districts", "All"]),
+               ("Plan visits", [0, 1, 1]), ("Field map and reports", [0, 1, 1]), ("Donor reports and exports", [0, 1, 1]),
+               ("Users and roles", [0, 0, 1]), ("Places (district to village)", [0, 0, 1]), ("Audit trail", [0, 1, 1]),
+               ("Works offline on the phone", [1, 0, 0])],
+        users=[("Ruth Achieng", "RA", "r.achieng@example.com", "Programme Manager", "Mityana, Mubende",
+                "Today 8:20 am", "Active"),
+               ("Paul Kirabo", "PK", "p.kirabo@example.com", "Admin", "All places", "Tue", "Active"),
+               ("Grace Nakato", "GN", "g.nakato@example.com", "Field Officer", "Mityana", "Today 7:35 am", "Active"),
+               ("Peter Ochieng", "PO", "p.ochieng@example.com", "Field Officer", "Mubende", "Today 7:58 am", "Active"),
+               ("Sarah Auma", "SA", "s.auma@example.com", "Field Officer", "Kassanda", "Today 8:10 am", "Active"),
+               ("Annet Kyomuhendo", "AK", "a.kyomuhendo@example.com", "Field Officer", "Mubende", "9 days ago",
+                "Active"),
+               ("Moses Tumusiime", "MT", "m.tumusiime@example.com", "Field Officer", "Kassanda", "Not yet",
+                "Invited")],
+        audit=[("Grace Nakato", "GN", "Android app", "1 Dec, 10:15 am", "Submitted a survey", "Kizza household",
+                "Follow-up 3 of 4 · 2 photos · 8 m"),
+               ("Sarah Auma", "SA", "Android app", "1 Dec, 9:40 am", "Enrolled a household", "Nabukenya household",
+                "Consent signed"),
+               ("Ruth Achieng", "RA", "Dashboard", "30 Nov, 3:30 pm", "Returned a survey", "Okello household",
+                "GPS 41 m away: please revisit"),
+               ("Paul Kirabo", "PK", "Dashboard", "30 Nov, 10:02 am", "Added user", "Moses Tumusiime",
+                "Field Officer · Kassanda"),
+               ("Peter Ochieng", "PO", "Android app", "29 Nov, 4:12 pm", "Checked in", "Achieng household",
+                "6 m from the household")]),
+}
+ROLE_COL = {"Admin": VIOLET, "Sales Manager": TEAL, "Programme Manager": TEAL, "Sales Rep": BRAND,
+            "Field Officer": BRAND}
+
+
+def _admin_head(k, key, title, sub, button_label=None, target=None):
+    c = SECTORS[k]
+    s = sector_shell(k, f"{key.upper()} {c['name']}: {title.lower()}", title, [c["name"], title])
+    page_head(s, title, sub)
+    if button_label:
+        bw = button(s, X1, Y0 + 10, button_label, "primary", icon="plus", anchor="end")
+        s.link(X1 - bw, Y0 + 10, bw, 40, target)
+    return s
+
+
+def plans(k):
+    title, sub, cols, rows = ADMIN[k]["plans"]
+    s = _admin_head(k, f"{k}12", title, sub)
+    _web_table(s, k, Y0 + 84, cols, rows, status_last=True, link=f"{k}13")
+    return s
+
+
+def field_map(k):
+    from invest import CleanMap, _person_dot, _pts, _stop
+    a = ADMIN[k]
+    s = _admin_head(k, f"{k}13", "Field map", a["map"][0] + " · visits checked by GPS")
+    y = Y0 + 84
+    pw = 380
+    mw = X1 - X0 - pw - 20
+    mh = 1080 - 24 - y
+    m = CleanMap(s, X0, y, mw, mh, areas=a["map"][1], rx=12)
+    routes = [[(0.10, 0.70), (0.20, 0.56), (0.31, 0.50), (0.38, 0.38), (0.47, 0.34), (0.55, 0.40)],
+              [(0.56, 0.12), (0.61, 0.24), (0.69, 0.30), (0.76, 0.20), (0.84, 0.28)],
+              [(0.60, 0.72), (0.70, 0.78), (0.80, 0.70), (0.90, 0.84)]]
+    for (nm, ini, col, n), pts in zip(a["map"][2], routes):
+        xy = [m.P(*p) for p in pts[:max(n, 2)]]
+        s.path("M" + _pts(xy), stroke=col, sw=4, sop=0.85, name=f"route {nm}")
+        for j, (px, py) in enumerate(xy):
+            _stop(s, px, py, j + 1, col)
+        _person_dot(s, xy[-1][0] + 28, xy[-1][1] - 28, ini, col)
+    px = X0 + mw + 20
+    s.rect(px, y, pw, mh, fill=CARD, rx=12, stroke=LINE, name="people today")
+    s.text(px + 20, y + 34, f"{MORE[k]['people']} today", 16, 700, INK)
+    s.text(px + 20, y + 56, f"Stops today · {a['map'][3]} visited", 12.5, 400, MUTED)
+    for i, (nm, ini, col, n) in enumerate(a["map"][2]):
+        ry = y + 78 + i * 72
+        if i:
+            s.line(px + 20, ry, px + pw - 20, ry, LINE)
+        s.rect(px + 20, ry + 18, 4, 36, fill=col, rx=2)
+        avatar(s, px + 54, ry + 36, 18, ini, col)
+        s.text(px + 82, ry + 41, nm, 14.5, 600, INK)
+        s.text(px + pw - 20, ry + 43, str(n), 20, 800, INK, anchor="end")
+        s.link(px, ry, pw, 72, f"{k}09")
+    return s
+
+
+def locations(k):
+    a = ADMIN[k]
+    lv = " › ".join(a["levels"])
+    s = _admin_head(k, f"{k}14", "Locations", f"{lv} · every {MORE[k]['records'][:-1].lower()} and person sits in a place",
+                    "Add place", f"{k}14b")
+    y = Y0 + 84
+    lw = 560
+    s.rect(X0, y, lw, 1080 - 24 - y, fill=CARD, rx=12, stroke=LINE, name="places")
+    s.text(X0 + 24, y + 34, "Places", 16, 700, INK)
+    for j, (d, nm, n) in enumerate(a["tree"]):
+        ry = y + 56 + j * 44
+        on = nm == a["place"][0]
+        if on:
+            s.rect(X0 + 12, ry, lw - 24, 40, fill=tint(BRAND, 0.08), rx=8)
+        s.icon("chevright", X0 + 24 + d * 22, ry + 11, 18, MUTED, 2)
+        nw = s.text(X0 + 48 + d * 22, ry + 26, nm, 14.5, 700 if on else 400, INK)
+        s.text(X0 + 58 + d * 22 + nw, ry + 26, a["levels"][d], 12, 400, FAINT)
+        s.text(X0 + lw - 24, ry + 26, n, 13.5, 600, INK2, anchor="end")
+    rx = X0 + lw + 20
+    rw = X1 - rx
+    s.rect(rx, y, rw, 1080 - 24 - y, fill=CARD, rx=12, stroke=LINE, name="place")
+    title, path, stats, what = a["place"]
+    s.text(rx + 24, y + 40, title, 24, 700, INK)
+    s.text(rx + 24, y + 66, path, 14, 400, MUTED)
+    kw = (rw - 48 - 48) / 4
+    for i, (lab, v) in enumerate(stats):
+        kx = rx + 24 + i * (kw + 16)
+        col = [VIOLET, TEAL, GREEN, GREEN_D][i]
+        s.rect(kx, y + 90, kw, 88, fill=tint(col, 0.08), rx=12)
+        s.text(kx + 18, y + 130, v, 24, 800, col)
+        s.text(kx + 18, y + 160, lab, 13.5, 600, INK2)
+    from invest import CleanMap
+    from charts import map_pin
+    m = CleanMap(s, rx + 24, y + 198, rw - 48, 1080 - 24 - y - 222, lake=False, areas=[(title.split()[0], 0.5, 0.12)])
+    for q in [(0.30, 0.40), (0.42, 0.52), (0.56, 0.36), (0.62, 0.62), (0.72, 0.46), (0.46, 0.72), (0.24, 0.62)]:
+        map_pin(s, *m.P(*q), BRAND, size=1.2)
+    return s
+
+
+def add_place(k):
+    from invest import _dialog, _dialog_footer
+    s = locations(k)
+    a = ADMIN[k]
+    s.title = f"{k.upper()}14b {SECTORS[k]['name']}: add a place"
+    w, h = 640, 470
+    dx, dy = _dialog(s, "Add place", "Places are added from the top down", w, h, f"{k}14")
+    x, fw = dx + 32, w - 64
+    hw = (fw - 16) / 2
+    from kit import field
+    field(s, x, dy + 108, hw, "Level", a["levels"][-1], h=48, required=True, dropdown=True, size=15.5, icon="layers")
+    field(s, x + hw + 16, dy + 108, hw, "Status", "Active", h=48, dropdown=True, size=15.5)
+    parent = " › ".join(n for _, n, _ in a["tree"][:3])
+    field(s, x, dy + 190, fw, f"Under (the {a['levels'][-2].lower()})", parent, h=48, required=True, dropdown=True,
+          size=15.5, icon="pin")
+    field(s, x, dy + 272, fw, "Name", "New " + a["levels"][-1].lower(), h=48, required=True, size=15.5, icon="edit")
+    _dialog_footer(s, dx, dy, w, h, f"{k}14", "Save place", f"{k}14")
+    return s
+
+
+def users(k):
+    a = ADMIN[k]
+    s = _admin_head(k, f"{k}15", "Users", "Everyone who signs in · a person's role decides what they see · "
+                                         "deactivate, never delete", "Add user", f"{k}15b")
+    rows = [(nm, ini, mail, role, place, last, st) for nm, ini, mail, role, place, last, st in a["users"]]
+    _web_table(s, k, Y0 + 84, [("USER", 280, "start"), ("ROLE", 180, "start"), ("PLACE", 220, "start"),
+                                ("LAST SIGN-IN", 170, "start"), ("STATUS", 140, "end")], rows, status_last=True,
+               link=f"{k}16")
+    return s
+
+
+def add_user(k):
+    from invest import _dialog, _dialog_footer, _note
+    from kit import field
+    s = users(k)
+    a = ADMIN[k]
+    s.title = f"{k.upper()}15b {SECTORS[k]['name']}: add a user"
+    w, h = 700, 560
+    dx, dy = _dialog(s, "Add user", "They get an email to set their password", w, h, f"{k}15")
+    x, fw = dx + 32, w - 64
+    hw = (fw - 16) / 2
+    nm, _ini, mail, role, place, _l, _s = a["users"][-1]
+    field(s, x, dy + 108, hw, "Full name", nm, h=48, required=True, size=15.5, icon="user")
+    field(s, x + hw + 16, dy + 108, hw, "Email", mail, h=48, required=True, size=15.5, icon="mail")
+    field(s, x, dy + 190, hw, "Role", role, h=48, required=True, dropdown=True, size=15.5, icon="shield")
+    field(s, x + hw + 16, dy + 190, hw, "Place they work", place, h=48, dropdown=True, size=15.5, icon="pin")
+    first = a["roles"][0]
+    _note(s, x, dy + 286, fw, f"A {first[0]} signs in on the {first[2].split(',')[0]} and sees only their own "
+                              "work. The other roles use the dashboard.", BRAND, h=60)
+    _dialog_footer(s, dx, dy, w, h, f"{k}15", "Send invitation", f"{k}15", icon="send")
+    return s
+
+
+def roles(k):
+    a = ADMIN[k]
+    s = _admin_head(k, f"{k}16", "Roles & access", f"{len(a['roles'])} roles · the server checks every action, the "
+                                                  "screens only hide what a role cannot use")
+    y = Y0 + 84
+    n = len(a["roles"])
+    cw = (X1 - X0 - 16 * (n - 1)) / n
+    for i, (nm, cnt, where, what) in enumerate(a["roles"]):
+        x = X0 + i * (cw + 16)
+        col = ROLE_COL.get(nm, BRAND)
+        s.rect(x, y, cw, 118, fill=CARD, rx=12, stroke=LINE, name=f"role {nm}")
+        s.rect(x + 20, y + 20, 40, 40, fill=tint(col, 0.14), rx=10)
+        s.icon("shield", x + 30, y + 30, 20, col, 2)
+        s.text(x + 74, y + 40, nm, 17, 700, INK)
+        s.text(x + 74 + tw(nm, 17, 700) + 10, y + 40, cnt, 13, 600, MUTED)
+        s.text(x + 74, y + 62, where, 13, 400, INK2)
+        s.text(x + 20, y + 98, what, 12.5, 400, MUTED, maxw=cw - 40)
+    y += 138
+    s.rect(X0, y, X1 - X0, 1080 - 24 - y, fill=CARD, rx=12, stroke=LINE, name="matrix")
+    s.rect(X0 + 1, y + 12, X1 - X0 - 2, 42, fill="#F7F8FB")
+    s.text(X0 + 24, y + 38, "PERMISSION", 11.5, 600, MUTED, spacing=0.6)
+    cxs = [X0 + 900 + i * 250 for i in range(n)]
+    for cx, (nm, *_r) in zip(cxs, a["roles"]):
+        s.text(cx, y + 38, nm.upper(), 11.5, 600, MUTED, anchor="middle", spacing=0.6)
+    rh = (1080 - 24 - y - 70) / len(a["perms"])
+    for j, (p, vals) in enumerate(a["perms"]):
+        ry = y + 54 + j * rh
+        if j:
+            s.line(X0 + 24, ry, X1 - 24, ry, LINE)
+        s.text(X0 + 24, ry + rh / 2 + 5, p, 14.5, 400, INK)
+        for cx, v in zip(cxs, vals):
+            if v == 1:
+                s.rect(cx - 13, ry + rh / 2 - 13, 26, 26, fill=tint(GREEN, 0.15), rx=7)
+                s.icon("check", cx - 9, ry + rh / 2 - 9, 18, GREEN_D, 2.6)
+            elif v == 0:
+                s.circle(cx, ry + rh / 2, 3.5, fill="#D5D8E3")
+            else:
+                s.text(cx, ry + rh / 2 + 5, v, 13.5, 600, INK2, anchor="middle")
+    return s
+
+
+def audit(k):
+    a = ADMIN[k]
+    s = _admin_head(k, f"{k}17", "Reports & audit", "Every change: who, when, from which device · kept, never edited")
+    rows = [(nm, ini, dev, when, act, rec, chg) for nm, ini, dev, when, act, rec, chg in a["audit"]]
+    _web_table(s, k, Y0 + 84, [("WHO · DEVICE", 240, "start"), ("WHEN", 160, "start"), ("ACTION", 190, "start"),
+                                ("RECORD", 210, "start"), ("CHANGE", 300, "start")], rows, link=f"{k}10")
+    return s
+
+
+def d12_plans():
+    return plans("d")
+
+
+def d13_field_map():
+    return field_map("d")
+
+
+def d14_locations():
+    return locations("d")
+
+
+def d14b_add_place():
+    return add_place("d")
+
+
+def d15_users():
+    return users("d")
+
+
+def d15b_add_user():
+    return add_user("d")
+
+
+def d16_roles():
+    return roles("d")
+
+
+def d17_audit():
+    return audit("d")
+
+
+def n12_plans():
+    return plans("n")
+
+
+def n13_field_map():
+    return field_map("n")
+
+
+def n14_locations():
+    return locations("n")
+
+
+def n14b_add_place():
+    return add_place("n")
+
+
+def n15_users():
+    return users("n")
+
+
+def n15b_add_user():
+    return add_user("n")
+
+
+def n16_roles():
+    return roles("n")
+
+
+def n17_audit():
+    return audit("n")
+
+
+WEB_SCREENS = [d01_overview, d09_people, d10_outlets, d11_orders, d12_plans, d13_field_map, d14_locations, d14b_add_place,
+               d15_users, d15b_add_user, d16_roles, d17_audit,
+               n01_overview, n09_people, n10_households, n11_surveys, n12_plans, n13_field_map, n14_locations,
+               n14b_add_place, n15_users, n15b_add_user, n16_roles, n17_audit]
 MOBILE_SCREENS = [d02_home, d03_record, d04_form, d05_outlets, d06_orders, d07_me,
                   n02_home, n03_record, n04_form, n05_households, n06_surveys, n07_me]
 SCREENS = WEB_SCREENS + MOBILE_SCREENS
 
 # Shared platform screens (the same for every sector): the viewer keeps the chosen sector while on them.
-CORE_KEYS = ["w04", "w10", "w10b", "w10c", "w10d", "w10e", "w10f", "w11", "w11b", "w12", "w12b", "w12c", "w13"]
+# No screen is shared between industries any more (18 Dec 2026): the w.. planning and admin screens are Lending's.
+CORE_KEYS: list[str] = []

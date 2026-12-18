@@ -39,7 +39,7 @@ SB_MUTED = "#8FA3BF"
 
 def shell(title: str, active: str, crumbs: list[str], user=MGMT, period="Quarter", nav=None, nav_target=None,
           badges=None, search="Search prospects, leads, agents…", app_who="Sales agents · relationship officers",
-          app_link="m02", home_target=None, signout="w00"):
+          app_link="m02", home_target=None, signout="w00", industry="Lending"):
     """The console frame. A sector screen passes its own menu (nav, nav_target, badges), search hint and field
     app line; lending screens use the defaults."""
     nav = nav or NAV
@@ -53,7 +53,11 @@ def shell(title: str, active: str, crumbs: list[str], user=MGMT, period="Quarter
         s.rect(0, 0, SB, H, fill=CARD, name="sidebar bg")
         s.line(SB, 0, SB, H, LINE)
         wordmark(s, 26, 50, 23)
-        s.text(26, 72, "Field Force · by Nexa AI", 12, 400, MUTED, name="product sub")
+        # Which industry this console is (18 Dec 2026: "how do I know I'm in Distribution or Lending"). Changing
+        # it is signing out: the sign-in carries the industry chips.
+        cw = chip(s, 26, 62, industry, BRAND, h=22, size=11.5, dot=True, name="industry")
+        s.text(36 + cw, 77.5, "Change", 12, 600, BRAND, name="change industry")
+        s.link(26, 58, cw + 70, 30, signout)
         y = 110
         for group, items in nav:
             s.text(28, y, group, 10.5, 600, FAINT, spacing=1.2, name=f"nav group {group}")
@@ -283,7 +287,7 @@ def w00_sign_in():
     """The sign-in for the whole prototype (18 Dec 2026): FieldSense's own split screen, drawn in invest.py so the
     Alpha edition and every industry sign in the same way."""
     from invest import web_login
-    return web_login(general=True)
+    return web_login("lending", "00 Sign in")
 
 
 def w01_overview():

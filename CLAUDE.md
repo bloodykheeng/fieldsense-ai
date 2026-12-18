@@ -13,9 +13,11 @@
   → Investor (account number); **additional accounts**; appointments; field map; reports with stage and place filters.
   **Read [docs/lessons-alpha-edition.md](docs/lessons-alpha-edition.md) before any new edition**, then the 18 Dec rows of
   [docs/decisions.md](docs/decisions.md).
-- **One sign-in per platform** (`web_login` / `phone_login` in `_src/invest.py`, drawn for `w00` and `m02`): the industry
-  chips live there and every industry signs out to it. Lending's two app roles are chosen on `m02c`. Alpha's own
-  sign-ins (`i00`, `i00b`) exist only in `alpha.html` (`write_prototype` in `build.py`).
+- **Every industry stands on its own** (18 Dec 2026): its own sign-in with its chip selected (`w00`/`m02` Lending,
+  `d00`/`d00b`, `n00`/`n00b`, `i00`/`i00b`; `IND` in `_src/invest.py`), its own planning and admin pages, a badge in the
+  sidebar and on Me. The build prints **"Industry check: no link leaves its industry"**: anything else is a bug to fix
+  before pushing. Lending's two app roles are chosen after the code (`m02c`). Alpha's own sign-ins (`i00a`, `i00ab`)
+  exist only in `alpha.html`, renamed `i00`/`i00b` there.
 - **This repo is public.** Working notes with names (the client's WhatsApp requests, meeting walkthroughs,
   screenshots, the Alpha brainstorm and the requests log) live **outside** it, next to it: `..\notes\` (start with
   `requests.md` and `2026-12-18-alpha-demo-brainstorm.md`) and `..\walk through\`. Read them before working on a

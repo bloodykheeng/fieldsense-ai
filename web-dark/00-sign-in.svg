@@ -83,83 +83,83 @@
 <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="none" stroke="#B0B1C7" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 </g>
+<g id="industry">
+<text id="DEMO-INDUSTRY" x="1200.0" y="156.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#AAACC0" letter-spacing="0.8">DEMO · INDUSTRY</text>
+<rect x="1200.0" y="170.0" width="89.0" height="40.0" rx="20" fill="#2F6DB8"/>
+<text id="Lending" x="1218.0" y="195.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#FFFFFF">Lending</text>
+<rect x="1299.0" y="170.0" width="114.2" height="40.0" rx="20" fill="#1D242C" stroke="#A7BFDA" stroke-width="1"/>
+<text id="Distribution" x="1317.0" y="195.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#99C3F0">Distribution</text>
+<rect x="1423.2" y="170.0" width="68.2" height="40.0" rx="20" fill="#1D242C" stroke="#A7BFDA" stroke-width="1"/>
+<text id="NGO" x="1441.2" y="195.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#99C3F0">NGO</text>
+<rect x="1501.4" y="170.0" width="115.6" height="40.0" rx="20" fill="#1D242C" stroke="#A7BFDA" stroke-width="1"/>
+<text id="Investments" x="1519.4" y="195.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#99C3F0">Investments</text>
+</g>
 <g id="form">
-<text id="Sign-in" x="1200.0" y="260.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800" fill="#CBCCE7">Sign in</text>
-<text id="Welcome-back-Use-your-work" x="1200.0" y="298.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="400" fill="#9396AA">Welcome back. Use your work account.</text>
+<text id="Sign-in-to-Lending" x="1200.0" y="270.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800" fill="#CBCCE7">Sign in to Lending</text>
+<text id="Welcome-back-Use-your-work" x="1200.0" y="308.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="400" fill="#9396AA">Welcome back. Use your work account.</text>
 <g id="field-Work-email-or-staff-ID">
-<text id="label" x="1200.0" y="354.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Work email or staff ID</text>
-<rect id="input" x="1200.0" y="362.0" width="560.0" height="54.0" rx="12" fill="#1D1E27" stroke="#393B45" stroke-width="1"/>
-<g id="icon-user" transform="translate(1212.0 380.0) scale(0.7500)">
+<text id="label" x="1200.0" y="364.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Work email or staff ID</text>
+<rect id="input" x="1200.0" y="372.0" width="560.0" height="54.0" rx="12" fill="#1D1E27" stroke="#393B45" stroke-width="1"/>
+<g id="icon-user" transform="translate(1212.0 390.0) scale(0.7500)">
 <path d="M12 3a5 5 0 1 0 0 10 5 5 0 1 0 0-10z" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M20 21a8 8 0 0 0-16 0" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="value" x="1240.0" y="394.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#CBCCE7">LU-0142</text>
+<text id="value" x="1240.0" y="404.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#CBCCE7">LU-0142</text>
 </g>
 <g id="field-Password">
-<text id="label-2" x="1200.0" y="454.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Password</text>
-<rect id="input-2" x="1200.0" y="462.0" width="560.0" height="54.0" rx="12" fill="#1D1E27" stroke="#393B45" stroke-width="1"/>
-<g id="icon-lock" transform="translate(1212.0 480.0) scale(0.7500)">
+<text id="label-2" x="1200.0" y="464.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Password</text>
+<rect id="input-2" x="1200.0" y="472.0" width="560.0" height="54.0" rx="12" fill="#1D1E27" stroke="#393B45" stroke-width="1"/>
+<g id="icon-lock" transform="translate(1212.0 490.0) scale(0.7500)">
 <path d="M5 11h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2z" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M7 11V7a5 5 0 0 1 10 0v4" fill="none" stroke="#9396AA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="value-2" x="1240.0" y="494.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#CBCCE7">••••••••••••</text>
-<text id="suffix" x="1714.7" y="493.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#9396AA">Show</text>
+<text id="value-2" x="1240.0" y="504.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#CBCCE7">••••••••••••</text>
+<text id="suffix" x="1714.7" y="503.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#9396AA">Show</text>
 </g>
 <g id="checkbox">
-<rect x="1200.0" y="534.0" width="20.0" height="20.0" rx="4" fill="#2F6DB8"/>
-<g id="icon-check-4" transform="translate(1202.0 536.0) scale(0.6667)">
+<rect x="1200.0" y="544.0" width="20.0" height="20.0" rx="4" fill="#2F6DB8"/>
+<g id="icon-check-4" transform="translate(1202.0 546.0) scale(0.6667)">
 <path d="M20 6L9 17l-5-5" fill="none" stroke="#FFFFFF" stroke-width="4.50" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 </g>
-<text id="Keep-me-signed-in-on-this-co" x="1230.0" y="550.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="400" fill="#B0B1C7">Keep me signed in on this computer</text>
-<text id="Forgot-password" x="1639.6" y="550.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#99C3F0">Forgot password?</text>
+<text id="Keep-me-signed-in-on-this-co" x="1230.0" y="560.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="400" fill="#B0B1C7">Keep me signed in on this computer</text>
+<text id="Forgot-password" x="1639.6" y="560.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#99C3F0">Forgot password?</text>
 <g id="button-Sign-in">
-<rect x="1200.0" y="586.0" width="560.0" height="56.0" rx="12" fill="#2F6DB8"/>
-<g id="icon-arrowright" transform="translate(1440.6 605.0) scale(0.7500)">
+<rect x="1200.0" y="596.0" width="560.0" height="56.0" rx="12" fill="#2F6DB8"/>
+<g id="icon-arrowright" transform="translate(1440.6 615.0) scale(0.7500)">
 <path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M12 5l7 7-7 7" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Sign-in-2" x="1466.6" y="620.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF">Sign in</text>
+<text id="Sign-in" x="1466.6" y="630.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF">Sign in</text>
 </g>
-<line x1="1200.0" y1="680.0" x2="1450.0" y2="680.0" stroke="#282932" stroke-width="1"/>
-<line x1="1510.0" y1="680.0" x2="1760.0" y2="680.0" stroke="#282932" stroke-width="1"/>
-<text id="or" x="1473.5" y="685.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">or</text>
+<line x1="1200.0" y1="690.0" x2="1450.0" y2="690.0" stroke="#282932" stroke-width="1"/>
+<line x1="1510.0" y1="690.0" x2="1760.0" y2="690.0" stroke="#282932" stroke-width="1"/>
+<text id="or" x="1473.5" y="695.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">or</text>
 <g id="button-Microsoft">
-<rect x="1200.0" y="708.0" width="274.0" height="52.0" rx="12" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
-<g id="icon-grid" transform="translate(1290.3 725.0) scale(0.7500)">
+<rect x="1200.0" y="718.0" width="274.0" height="52.0" rx="12" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
+<g id="icon-grid" transform="translate(1290.3 735.0) scale(0.7500)">
 <path d="M4 3h6a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M14 3h6a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M14 12h6a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M4 16h6a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Microsoft" x="1316.3" y="739.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#CBCCE7">Microsoft</text>
+<text id="Microsoft" x="1316.3" y="749.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#CBCCE7">Microsoft</text>
 </g>
 <g id="button-Google">
-<rect x="1486.0" y="708.0" width="274.0" height="52.0" rx="12" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
-<g id="icon-globe" transform="translate(1584.5 725.0) scale(0.7500)">
+<rect x="1486.0" y="718.0" width="274.0" height="52.0" rx="12" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
+<g id="icon-globe" transform="translate(1584.5 735.0) scale(0.7500)">
 <path d="M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M2 12h20" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="#CBCCE7" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Google" x="1610.5" y="739.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#CBCCE7">Google</text>
+<text id="Google" x="1610.5" y="749.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#CBCCE7">Google</text>
 </g>
-<g id="icon-shield" transform="translate(1200.0 790.0) scale(0.8333)">
+<g id="icon-shield" transform="translate(1200.0 800.0) scale(0.8333)">
 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="#A9F3D2" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M9 12l2 2 4-4" fill="none" stroke="#A9F3D2" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Protected-by-two-step-verifi" x="1228.0" y="806.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#9396AA">Protected by two-step verification</text>
+<text id="Protected-by-two-step-verifi" x="1228.0" y="816.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#9396AA">Protected by two-step verification</text>
+<text id="In-the-field-Open-the-Andro" x="1200.0" y="880.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#99C3F0">In the field? Open the Android app →</text>
 </g>
-<g id="demo-industry">
-<text id="DEMO-PICK-AN-INDUSTRY-TO-S" x="1200.0" y="876.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#AAACC0" letter-spacing="0.8">DEMO · PICK AN INDUSTRY TO SIGN IN TO</text>
-<rect x="1200.0" y="892.0" width="89.0" height="40.0" rx="20" fill="#1D242C" stroke="#A7BFDA" stroke-width="1"/>
-<text id="Lending" x="1218.0" y="917.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#99C3F0">Lending</text>
-<rect x="1299.0" y="892.0" width="114.2" height="40.0" rx="20" fill="#1D242C" stroke="#A7BFDA" stroke-width="1"/>
-<text id="Distribution" x="1317.0" y="917.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#99C3F0">Distribution</text>
-<rect x="1423.2" y="892.0" width="68.2" height="40.0" rx="20" fill="#1D242C" stroke="#A7BFDA" stroke-width="1"/>
-<text id="NGO" x="1441.2" y="917.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#99C3F0">NGO</text>
-<rect x="1501.4" y="892.0" width="115.6" height="40.0" rx="20" fill="#1D242C" stroke="#A7BFDA" stroke-width="1"/>
-<text id="Investments" x="1519.4" y="917.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#99C3F0">Investments</text>
-</g>
-<text id="In-the-field-Open-the-Andro" x="1200.0" y="986.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#99C3F0">In the field? Open the Android app →</text>
 <text id="FieldSense-AI-by-Nexa-AI-s" x="1369.4" y="1044.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#AAACC0">FieldSense AI by Nexa AI · sample data</text>
 </svg>

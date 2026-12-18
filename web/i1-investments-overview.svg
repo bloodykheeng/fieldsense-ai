@@ -16,7 +16,12 @@
 <text id="FieldSense" x="61.5" y="56.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="800" fill="#044994">FieldSense</text>
 <text id="AI" x="197.4" y="56.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="800" fill="#F18514">AI</text>
 </g>
-<text id="for-Alpha-Asset-Managers" x="28.0" y="86.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#7D8099">for Alpha Asset Managers</text>
+<g id="industry">
+<rect x="26.0" y="70.0" width="99.9" height="24.0" rx="12.0" fill="#E1E9F2"/>
+<circle cx="40.0" cy="82.0" r="4.0" fill="#044994"/>
+<text id="Investments" x="50.0" y="86.3" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#044082">Investments</text>
+</g>
+<text id="Alpha-Asset-Managers" x="133.9" y="87.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7D8099">Alpha Asset Managers</text>
 <text id="nav-group-MONITOR" x="28.0" y="130.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#AAACC0" letter-spacing="1.4">MONITOR</text>
 <rect id="active-bg" x="14.0" y="144.0" width="244.0" height="48.0" rx="12" fill="#E8EFF5"/>
 <rect id="active-bar" x="14.0" y="156.0" width="4.0" height="24.0" rx="2" fill="#044994"/>

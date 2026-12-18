@@ -108,7 +108,7 @@ const SCREENS = __DATA__;
 const AUTO = { m01: ['m02', 1800] };  // splash moves on by itself
 let order = [];
 // The sector switch: the arrows, the screen list and the Web / App buttons stay inside one sector.
-const START = { lending: ['w00', 'm01'], distribution: ['d01', 'd02'], ngo: ['n01', 'n02'], investments: ['i01', 'i02'] };
+const START = { lending: ['w00', 'm01'], distribution: ['d00', 'd00b'], ngo: ['n00', 'n00b'], investments: ['i00', 'i00b'] };
 let sector = null;
 function setSector(sec) {
   if (sec === sector) return;
@@ -227,15 +227,33 @@ def write_prototype(built):
     data = [{"key": key, "title": title, "src": f"{folder}/{name}.svg", "w": w, "h": h, "mobile": folder == "mobile",
              "sector": "core" if key in sectors.CORE_KEYS else sector_of.get(key[0], "lending"), "links": links}
             for folder, name, w, h, path, key, title, links in built]
-    # One sign-in per platform in the full prototype (18 Dec 2026): w00 and m02 carry the industry chips, and every
-    # industry signs out to them. Alpha's own sign-ins (i00, i00b, no chips) appear only in alpha.html.
-    alpha_only = {"i00": "w00", "i00b": "m02"}
-    proto = [dict(d, links=[[*l[:4], alpha_only.get(l[4], l[4])] for l in d["links"]])
-             for d in data if d["key"] not in alpha_only]
+    # Each industry has its own sign-in with its chip selected (w00, d00, n00, i00 and the app's m02, d00b, n00b,
+    # i00b); every industry signs out to its own. Alpha's own sign-ins (i00a, i00ab: no chips) are only in alpha.html,
+    # where they take the keys i00 and i00b (18 Dec 2026).
+    alpha_keys = {"i00a": "i00", "i00ab": "i00b"}
+    proto = [d for d in data if d["key"] not in alpha_keys]
     with open(os.path.join(OUT, "prototype.html"), "w", encoding="utf-8") as f:
         f.write(PROTO.replace("__DATA__", json.dumps(proto)))
     print("prototype.html", sum(len(d["links"]) for d in proto), "hotspots")
-    write_alpha([d for d in data if d["sector"] == "investments"])
+    check_industries(proto)
+    ren = lambda k: alpha_keys.get(k, k)
+    alpha = [dict(d, key=ren(d["key"]), links=[[*l[:4], ren(l[4])] for l in d["links"]])
+             for d in data if d["sector"] == "investments" and d["key"] not in alpha_keys.values()]
+    write_alpha(alpha)
+
+
+SIGN_INS = {"w00", "d00", "n00", "i00", "m02", "d00b", "n00b", "i00b", "m01"}
+
+
+def check_industries(data):
+    """No link may leave its industry except between the sign-ins (the chips): the developer found Distribution's
+    Users opening Lending's (18 Dec 2026). Prints every crossing; a build with one is not ready to push."""
+    import re
+    sec = {d["key"]: d["sector"] for d in data}
+    bad = sorted({(d["key"], t) for d in data for l in d["links"]
+                  for t in [re.sub(r"^!(back|tab):", "", l[-1])] if t in sec and sec[t] != d["sector"]
+                  and not (d["key"] in SIGN_INS and t in SIGN_INS)})
+    print("Industry check:", "no link leaves its industry." if not bad else f"{len(bad)} crossings: {bad}")
 
 
 def write_alpha(data):
@@ -254,7 +272,6 @@ def write_alpha(data):
         ("if (!byKey[key]) key = order[0] || 'w00';", "if (!byKey[key]) key = order[0] || 'i00';"),
         ("setSector(sec === 'core' ? (sector || 'lending') : sec);", "setSector(sec === 'core' ? (sector || 'investments') : sec);"),
         ("Agent<span class=\"long\"> app (Android)</span>", "Advisor<span class=\"long\"> app (Android)</span>"),
-        ("investments: ['i01', 'i02'] };", "investments: ['i00', 'i00b'] };"),
     ]
     for a, b in reps:
         assert a in page, a

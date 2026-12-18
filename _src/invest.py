@@ -315,7 +315,9 @@ def _frame(title, active, crumbs):
         s.rect(0, 0, SBW, H, fill=CARD, name="sidebar bg")
         s.line(SBW, 0, SBW, H, LINE)
         wordmark(s, 26, 56, 25)
-        s.text(28, 86, "for " + ORG, 13.5, 400, MUTED)
+        cw = chip(s, 26, 70, "Investments", BRAND, h=24, size=12, dot=True, name="industry")
+        s.text(34 + cw, 87, "Alpha Asset Managers", 12.5, 400, MUTED)
+        s.link(26, 66, cw, 30, "i00")
         y = 130
         for group, items in NAV:
             s.text(28, y, group, 12, 700, FAINT, spacing=1.4, name=f"nav group {group}")
@@ -419,12 +421,25 @@ def _light_hero(s, gid, x, y, w, h):
     s.rect(x, y, w, h, fill=f"url(#{gid})", name="hero")
 
 
-def web_login(general=True):
+# One sign-in per industry, its chip selected (18 Dec 2026, "how do I know I'm in Distribution or Lending"): the chips
+# move between them, Sign in goes into that industry, and every industry signs out to its own. Lending is the one
+# industry with two app roles, chosen after the code (m02c). Alpha's own sign-ins (no chips) are i00a and i00ab,
+# shown only in alpha.html, where build.py gives them the keys i00 and i00b.
+IND = {  # name, web sign-in, app sign-in, web home, app code screen, dashboard user, app user
+    "lending": ("Lending", "w00", "m02", "w01", "m02b", "LU-0142", "sarah.namuli"),
+    "distribution": ("Distribution", "d00", "d00b", "d01", "d00c", "grace.atim", "david.okello"),
+    "ngo": ("NGO", "n00", "n00b", "n01", "n00c", "ruth.achieng", "grace.nakato"),
+    "investments": ("Investments", "i00", "i00b", "i01", "i00c", "robert.kato", "eva.nalubega"),
+}
+
+
+def web_login(sel="lending", title=None):
     """Split screen: the field on the left (the pin sending signal, moments from the field as cards), a calm form on
-    the right. `general` adds the demo's industry chips; the Alpha edition goes straight to its overview."""
-    s = SVG(W, H, "00 Sign in" if general else "I0 Investments: sign in")
+    the right. sel=None is Alpha's own sign-in: no industry chips."""
+    s = SVG(W, H, title or "00 Sign in")
     s.soft = True
     lw = 1040
+    name, _w, app_key, home, _c, user, _a = IND[sel or "investments"]
     s.rect(0, 0, W, H, fill=CARD, name="page")
     _light_hero(s, "fsHero", 0, 0, lw, H)
     pcx, pcy = 560, 650
@@ -435,15 +450,15 @@ def web_login(general=True):
     _pin_shape(s, pcx, pcy - 22, 46)
     with s.g("brand"):
         wordmark(s, 80, 104, 30)
-        s.text(82, 136, ("for " + ORG) if not general else "Field Force · by Nexa AI", 15, 400, MUTED)
+        s.text(82, 136, ("for " + ORG) if sel is None else "Field Force · by Nexa AI", 15, 400, MUTED)
     with s.g("headline"):
         s.text(80, 252, "See the field.", 56, 800, INK)
         s.text(80, 320, "Grow every client.", 56, 800, YELLOW)
         s.text(80, 366, "Visits checked by GPS, a pipeline that fills itself, the whole team on one map.", 19, 400,
                INK2)
 
-    def card(x, y, w, h, name):
-        s.rect(x, y, w, h, fill=CARD, rx=18, stroke=LINE, name=name)
+    def card(x, y, w, h, name_):
+        s.rect(x, y, w, h, fill=CARD, rx=18, stroke=LINE, name=name_)
 
     with s.g("moment: check-in"):
         card(700, 470, 300, 88, "check-in card")
@@ -465,98 +480,146 @@ def web_login(general=True):
         for i, h in enumerate([18, 26, 22, 34, 30, 42, 50]):
             s.rect(780 + i * 18, 900 - h, 11, h, fill=YELLOW if i == 6 else TEAL, rx=3, op=1 if i == 6 else 0.55)
     with s.g("promises"):
-        for i, t in enumerate(["Works offline", "GPS-checked visits", "Audit trail on every change"]):
+        for i, t_ in enumerate(["Works offline", "GPS-checked visits", "Audit trail on every change"]):
             x = 80 + i * 250
             s.icon("check", x, H - 92, 20, TEAL, 2.6)
-            s.text(x + 28, H - 76, t, 15.5, 600, INK2)
+            s.text(x + 28, H - 76, t_, 15.5, 600, INK2)
     with s.g("theme switch"):
         s.circle(W - 72, 72, 22, fill=PAGE)
         s.icon("moon", W - 83, 61, 22, INK2, 2)
     s.link(W - 96, 48, 48, 48, "!theme")
     fx, fw = lw + 160, 560
-    with s.g("form"):
-        s.text(fx, 260, "Sign in", 40, 800, INK)
-        s.text(fx, 298, "Welcome back. Use your work account.", 17, 400, MUTED)
-        field(s, fx, 340, fw, "Work email or staff ID", "LU-0142" if general else "robert.kato", h=54, icon="user",
-              size=15.5)
-        field(s, fx, 440, fw, "Password", "••••••••••••", h=54, icon="lock", suffix="Show", size=15.5)
-        checkbox(s, fx, 534, True, size=20)
-        s.text(fx + 30, 550, "Keep me signed in on this computer", 15, 400, INK2)
-        s.text(fx + fw, 550, "Forgot password?", 15, 600, BRAND, anchor="end")
-        button(s, fx, 586, "Sign in", "primary", icon="arrowright", w=fw, h=56, size=17)
-        s.link(fx, 586, fw, 56, "w01" if general else "i01")
-        s.line(fx, 680, fx + fw / 2 - 30, 680, LINE)
-        s.line(fx + fw / 2 + 30, 680, fx + fw, 680, LINE)
-        s.text(fx + fw / 2, 685, "or", 14, 400, MUTED, anchor="middle")
-        hw = (fw - 12) / 2
-        button(s, fx, 708, "Microsoft", "outline", icon="grid", w=hw, h=52, size=15.5)
-        button(s, fx + hw + 12, 708, "Google", "outline", icon="globe", w=hw, h=52, size=15.5)
-        s.link(fx, 708, fw, 52, "w01" if general else "i01")
-        s.icon("shield", fx, 790, 20, GREEN_D, 2)
-        s.text(fx + 28, 806, "Protected by two-step verification", 14.5, 400, MUTED)
-    if general:
-        with s.g("demo industry"):
-            s.text(fx, 876, "DEMO · PICK AN INDUSTRY TO SIGN IN TO", 12, 700, FAINT, spacing=0.8)
+    top = 150 if sel else 250
+    if sel:
+        with s.g("industry"):
+            s.text(fx, top + 6, "DEMO · INDUSTRY", 12, 700, FAINT, spacing=0.8)
             x = fx
-            for i, (nm, tgt) in enumerate([("Lending", "w01"), ("Distribution", "d01"), ("NGO", "n01"),
-                                           ("Investments", "i01")]):
+            for key, (nm, wkey, *_r) in IND.items():
+                on = key == sel
                 w = tw(nm, 14.5, 600) + 36
-                s.rect(x, 892, w, 40, fill=tint(BRAND, 0.07), rx=20, stroke=tint(BRAND, 0.35), shadow=False)
-                s.text(x + w / 2, 917, nm, 14.5, 600, BRAND, anchor="middle")
-                s.link(x, 892, w, 40, tgt)
+                s.rect(x, top + 20, w, 40, fill=BRAND if on else tint(BRAND, 0.07), rx=20,
+                       stroke=None if on else tint(BRAND, 0.35), shadow=False)
+                s.text(x + w / 2, top + 45, nm, 14.5, 600, "#FFFFFF" if on else BRAND, anchor="middle")
+                s.link(x, top + 20, w, 40, None if on else wkey)
                 x += w + 10
-        s.text(fx, 986, "In the field? Open the Android app →", 15.5, 600, BRAND)
-        s.link(fx, 964, 320, 32, "m02")
-    else:
-        s.text(fx, 890, "Financial Advisors: open the Android app →", 15.5, 600, BRAND)
-        s.link(fx, 868, 360, 32, "i00b")
+        top += 110
+    with s.g("form"):
+        s.text(fx, top + 10, "Sign in" if sel is None else f"Sign in to {name}", 40, 800, INK)
+        s.text(fx, top + 48, "Welcome back. Use your work account.", 17, 400, MUTED)
+        y = top + 90
+        field(s, fx, y, fw, "Work email or staff ID", user, h=54, icon="user", size=15.5)
+        field(s, fx, y + 100, fw, "Password", "••••••••••••", h=54, icon="lock", suffix="Show", size=15.5)
+        checkbox(s, fx, y + 194, True, size=20)
+        s.text(fx + 30, y + 210, "Keep me signed in on this computer", 15, 400, INK2)
+        s.text(fx + fw, y + 210, "Forgot password?", 15, 600, BRAND, anchor="end")
+        button(s, fx, y + 246, "Sign in", "primary", icon="arrowright", w=fw, h=56, size=17)
+        s.link(fx, y + 246, fw, 56, home)
+        s.line(fx, y + 340, fx + fw / 2 - 30, y + 340, LINE)
+        s.line(fx + fw / 2 + 30, y + 340, fx + fw, y + 340, LINE)
+        s.text(fx + fw / 2, y + 345, "or", 14, 400, MUTED, anchor="middle")
+        hw = (fw - 12) / 2
+        button(s, fx, y + 368, "Microsoft", "outline", icon="grid", w=hw, h=52, size=15.5)
+        button(s, fx + hw + 12, y + 368, "Google", "outline", icon="globe", w=hw, h=52, size=15.5)
+        s.link(fx, y + 368, fw, 52, home)
+        s.icon("shield", fx, y + 450, 20, GREEN_D, 2)
+        s.text(fx + 28, y + 466, "Protected by two-step verification", 14.5, 400, MUTED)
+        who = "Financial Advisors" if sel in (None, "investments") else "In the field"
+        s.text(fx, y + 530, f"{who}? Open the Android app →", 15.5, 600, BRAND)
+        s.link(fx, y + 508, 380, 32, "i00ab" if sel is None else app_key)
     s.text(lw + (W - lw) / 2, H - 36, "FieldSense AI by Nexa AI · sample data", 13, 400, FAINT, anchor="middle")
     return s
 
 
-def phone_login(general=True):
-    s = phone("M2 Sign in" if general else "I0b Investments: sign in", bg=BG, time="08:02")
-    _light_hero(s, "fsPh", 0, 0, MW, 360)
+def phone_login(sel="lending", title=None):
+    s = phone(title or "M2 Sign in", bg=BG, time="08:02")
+    name, _w, app_key, _h, code_key, _u, user = IND[sel or "investments"]
+    _light_hero(s, "fsPh", 0, 0, MW, 330)
     with s.g("signal rings", opacity=0.6):
-        for r in (64, 112, 166):
-            s.circle(MW / 2, 168, r, fill="none", stroke="#C4D4EC", sw=1.4)
-    s.circle(MW / 2, 168, 46, fill=BRAND, op=0.07)
-    _pin_shape(s, MW / 2, 154, 24)
+        for r in (60, 104, 150):
+            s.circle(MW / 2, 160, r, fill="none", stroke="#C4D4EC", sw=1.4)
+    s.circle(MW / 2, 160, 44, fill=BRAND, op=0.07)
+    _pin_shape(s, MW / 2, 146, 23)
     status_bar(s, dark=False, time="08:02")
-    wordmark(s, MW / 2, 268, 23, anchor="middle", mark=False)
-    s.text(MW / 2, 294, "See the field. Grow every client.", 14, 400, INK2, anchor="middle")
-    s.rect(0, 322, MW, MH - 322, fill=CARD, rx=28, name="sheet")
-    s.text(PAD, 366, "Sign in", 24, 800, INK)
-    s.text(PAD, 390, "Works offline after the first sign-in", 13.5, 400, MUTED)
-    y = 408
-    y += m_field(s, y, "Username, email or phone", "sarah.namuli" if general else "eva.nalubega", icon="user") + 10
+    wordmark(s, MW / 2, 254, 23, anchor="middle", mark=False)
+    s.text(MW / 2, 280, "See the field. Grow every client.", 14, 400, INK2, anchor="middle")
+    s.rect(0, 300, MW, MH - 300, fill=CARD, rx=28, name="sheet")
+    y = 330
+    if sel:
+        s.text(PAD, y, "DEMO · INDUSTRY", 11.5, 700, FAINT, spacing=0.8)
+        w = (MW - 2 * PAD - 18) / 4
+        for i, (key, (nm, _w2, akey, *_r)) in enumerate(IND.items()):
+            on = key == sel
+            x = PAD + i * (w + 6)
+            s.rect(x, y + 10, w, 34, fill=BRAND if on else tint(BRAND, 0.07), rx=17,
+                   stroke=None if on else tint(BRAND, 0.35), shadow=False)
+            s.text(x + w / 2, y + 32, nm, 11.5, 600, "#FFFFFF" if on else BRAND, anchor="middle")
+            s.link(x, y + 10, w, 34, None if on else akey)
+        y += 74
+    else:
+        y += 20
+    s.text(PAD, y, "Sign in" if sel is None else f"Sign in to {name}", 22, 800, INK)
+    s.text(PAD, y + 24, "Works offline after the first sign-in", 13.5, 400, MUTED)
+    y += 40
+    y += m_field(s, y, "Username, email or phone", user, icon="user") + 10
     y += m_field(s, y, "Password", "••••••••••", icon="lock", suffix="Show") + 18
     button(s, PAD, y, "Sign in", "primary", w=MW - 2 * PAD, h=50, size=16)
-    s.link(PAD, y, MW - 2 * PAD, 50, "m02b" if general else "i02")
-    y += 76
+    s.link(PAD, y, MW - 2 * PAD, 50, code_key)
+    y += 80
     s.icon("fingerprint", MW / 2 - 104, y - 15, 18, BRAND, 2)
     s.text(MW / 2 + 12, y, "Use your fingerprint next time", 13.5, 600, BRAND, anchor="middle")
-    if general:
-        with s.g("demo"):
-            s.text(MW / 2, 690, "DEMO · PICK AN INDUSTRY", 11.5, 700, FAINT, anchor="middle", spacing=0.8)
-            w = (MW - 2 * PAD - 18) / 4
-            for i, (nm, tgt) in enumerate([("Lending", "m02c"), ("Distribution", "d02"), ("NGO", "n02"),
-                                           ("Investments", "i02")]):
-                x = PAD + i * (w + 6)
-                s.rect(x, 704, w, 34, fill=tint(BRAND, 0.07), rx=17, stroke=tint(BRAND, 0.35), shadow=False)
-                s.text(x + w / 2, 726, nm, 11.5, 600, BRAND, anchor="middle")
-                s.link(x, 704, w, 34, tgt)
-    else:
-        s.text(MW / 2, 710, "For " + ORG + "' " + ROLE_FIELD + "s", 13, 400, MUTED, anchor="middle")
+    if sel is None:
+        s.text(MW / 2, y + 44, "For " + ORG + "' " + ROLE_FIELD + "s", 13, 400, MUTED, anchor="middle")
+    elif sel == "lending":
+        s.text(MW / 2, y + 44, "After the code: Sales Agent or Relationship Officer", 12, 400, MUTED,
+               anchor="middle")
     gesture(s)
     return s
 
 
+def d00_sign_in():
+    return web_login("distribution", "D0 Distribution: sign in")
+
+
+def n00_sign_in():
+    return web_login("ngo", "N0 NGO: sign in")
+
+
+def d00b_sign_in():
+    return phone_login("distribution", "D0b Distribution: app sign in")
+
+
+def n00b_sign_in():
+    return phone_login("ngo", "N0b NGO: app sign in")
+
+
+def i00a_sign_in():
+    return web_login(None, "I0 Investments: sign in")
+
+
+def i00ab_sign_in():
+    return phone_login(None, "I0b Investments: app sign in")
+
+
+def d00c_code():
+    from mobile import code_screen
+    return code_screen("D0c Distribution: sign-in code", "d00b", "d02", "your sales manager")
+
+
+def n00c_code():
+    from mobile import code_screen
+    return code_screen("N0c NGO: sign-in code", "n00b", "n02", "your programme manager")
+
+
+def i00c_code():
+    from mobile import code_screen
+    return code_screen("I0c Investments: sign-in code", "i00b", "i02", "your manager")
+
+
 def m02c_lending_role():
-    """Lending is the one industry with two app roles. In the real app the account decides the role; the demo asks
-    here, after Lending is picked, so the sign-in itself only asks which industry (18 Dec 2026)."""
-    s = phone("M2c Lending: sign in as", bg=BG, time="08:02")
-    app_bar(s, "Lending", back="m02", sub="Demo · who are you in the field?")
+    """Lending is the one industry with two app roles. In real use the account decides the role; the demo asks here,
+    after the sign-in code, so the sign-in itself only asks which industry (18 Dec 2026)."""
+    s = phone("M2c Lending: sign in as", bg=BG, time="08:03")
+    app_bar(s, "Lending", back="m02b", sub="Demo · who are you in the field?")
     s.text(PAD, 120, "Sign in as", 22, 800, INK)
     s.para(PAD, 146, "Lending has two roles on the app. In real use your account decides; here you choose.",
            MW - 2 * PAD, 13.5, 400, MUTED, lh=20)
@@ -574,19 +637,18 @@ def m02c_lending_role():
         s.para(PAD + 18, y + 94, what, MW - 2 * PAD - 36, 13.5, 400, INK2, lh=19, max_lines=2)
         s.link(PAD, y, MW - 2 * PAD, 132, tgt)
         y += 148
-    s.text(MW / 2, y + 20, "Investments, Distribution and NGO have one app role each:", 12.5, 400, MUTED,
-           anchor="middle")
-    s.text(MW / 2, y + 40, "they go straight in.", 12.5, 400, MUTED, anchor="middle")
+    s.text(MW / 2, y + 20, "Distribution, NGO and Investments have one app role", 12.5, 400, MUTED, anchor="middle")
+    s.text(MW / 2, y + 40, "each: they go straight in.", 12.5, 400, MUTED, anchor="middle")
     gesture(s)
     return s
 
 
 def i00_sign_in():
-    return web_login(general=False)
+    return web_login("investments", "I0 Investments: sign in")
 
 
 def i00b_sign_in():
-    return phone_login(general=False)
+    return phone_login("investments", "I0b Investments: app sign in")
 
 
 # ------------------------------------------------------------------ web: overview
@@ -1947,7 +2009,9 @@ def i07_me():
     s.text(MW / 2, 100, "EN", 22, 700, "#FFFFFF", anchor="middle")
     s.text(MW / 2, 150, "Eva Nalubega", 19, 700, INK, anchor="middle")
     s.text(MW / 2, 172, f"{ROLE_FIELD} · Kira, Wakiso", 13.5, 400, MUTED, anchor="middle")
-    y = 206
+    cw = 34 + tw("Investments", 11.5, 600)
+    chip(s, MW / 2 - cw / 2, 182, "Investments", YELLOW_D, h=22, size=11.5, dot=True, name="industry")
+    y = 226
     s.text(PAD, y, "December so far", 16, 700, INK)
     y += 12
     w = (MW - 2 * PAD - 8) / 2
@@ -2017,10 +2081,10 @@ def i08_calculator():
     return s
 
 
-WEB_SCREENS = [i00_sign_in, i01_overview, i20_field_map, i40_reports, i40b_report_filters, i41_advisor_report,
+WEB_SCREENS = [d00_sign_in, n00_sign_in, i00a_sign_in, i00_sign_in, i01_overview, i20_field_map, i40_reports, i40b_report_filters, i41_advisor_report,
                i42_export, i21_pipeline, i21b_pipeline_place, i30_add_client, i19_john, i35_edit_john, i31_make_lead,
                i22_sarah, i34_edit_sarah, i32_account_number, i24_paul, i36_edit_paul, i33_another_account,
                i23_accounts, i27_users, i27b_add_user, i28_roles, i26_locations, i26b_add_place, i29_audit]
-MOBILE_SCREENS = [m02c_lending_role, i00b_sign_in, i02_home, i05_clients, i09_add_prospect, i14_prospect, i04_make_lead, i03_record,
+MOBILE_SCREENS = [m02c_lending_role, d00b_sign_in, d00c_code, n00b_sign_in, n00c_code, i00ab_sign_in, i00c_code, i00b_sign_in, i02_home, i05_clients, i09_add_prospect, i14_prospect, i04_make_lead, i03_record,
                   i10_account_number, i17_edit_client, i15_investor, i16_another_account, i11_calendar,
                   i12_appointment, i07_me, i08_calculator]
