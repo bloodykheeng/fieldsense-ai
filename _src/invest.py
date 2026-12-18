@@ -386,11 +386,19 @@ def _dialog(s, title, sub, w, h, close):
     s.text(dx + 32, dy + 50, title, 23, 700, INK)
     s.text(dx + 32, dy + 78, sub, 15, 400, MUTED, maxw=w - 100)
     s.icon("x", dx + w - 54, dy + 28, 24, MUTED, 2)
-    s.link(dx + w - 62, dy + 20, 40, 40, close)
+    s.link(dx + w - 62, dy + 20, 40, 40, _back(close))
     return dx, dy
 
 
+def _back(key):
+    """Closing, cancelling or saving returns to where you came from (the viewer's history), never forward to a copy
+    of that screen: pushing it made Back land on the form again (18 Dec 2026)."""
+    return key if key.startswith("!") else f"!back:{key}"
+
+
 def _dialog_footer(s, dx, dy, w, h, cancel, primary, target, icon="check"):
+    target = _back(target) if target == cancel else target
+    cancel = _back(cancel)
     s.line(dx, dy + h - 84, dx + w, dy + h - 84, LINE)
     bw = button(s, dx + w - 32, dy + h - 66, primary, "primary", icon=icon, h=48, size=15.5, anchor="end")
     s.link(dx + w - 32 - bw, dy + h - 66, bw, 48, target)
@@ -798,21 +806,21 @@ def i20_field_map():
 
 
 # ------------------------------------------------------------------ web: the client pipeline
-PIPE_ROWS = [
+PIPE_ROWS = [  # in the order of the flow: prospects, then leads, then investors (18 Dec 2026)
+    (("person", "John Ssemakula", "0701 234 567", "JS", VIOLET), ("chip", "Prospect"), "Betty Akello",
+     ("two", "Ntinda II · Ntinda", "Nakawa · Kampala"), "Today, 4:00 pm", "None yet"),
+    (("person", "Ivan Mutebi", "0706 118 342", "IM", VIOLET), ("chip", "Prospect"), "Juliet Atim",
+     ("two", "Najjera I · Kira", "Kyadondo · Wakiso"), "Fri 21 Dec, 9:00 am", "None yet"),
     (("person", "Sarah Nambi", "0772 551 204", "SN", TEAL), ("chip", "Lead"), "Eva Nalubega",
      ("two", "Kirinya · Bweyogerere", "Kira · Kyadondo · Wakiso"), "Thu 20 Dec, 10:00 am",
      ("two", "APP-77310", "Alpha Income Fund · waiting")),
-    (("person", "John Ssemakula", "0701 234 567", "JS", VIOLET), ("chip", "Prospect"), "Betty Akello",
-     ("two", "Ntinda II · Ntinda", "Nakawa · Kampala"), "Today, 4:00 pm", "None yet"),
+    (("person", "Halima Nakato", "0774 902 615", "HN", TEAL), ("chip", "Lead"), "Victory Ainembabazi",
+     ("two", "Namanve · Goma", "Mukono"), "Mon 24 Dec, 2:00 pm", ("two", "APP-77298", "Alpha Income Fund · waiting")),
     (("person", "Paul Kintu", "0752 310 088", "PK", GREEN), ("chip", "Investor"), "Eva Nalubega",
      ("two", "Kyaliwajjala · Kira", "Kyadondo · Wakiso"), "Fri 21 Dec, 11:00 am",
      ("two", "ADF-00912", "and APP-77355, additional")),
     (("person", "Grace Atuhaire", "0782 455 019", "GA", GREEN), ("chip", "Investor"), "Victory Ainembabazi",
      ("two", "Seeta · Goma", "Mukono"), "None", ("two", "ADF-00977, AIF-20431", "2 accounts")),
-    (("person", "Ivan Mutebi", "0706 118 342", "IM", VIOLET), ("chip", "Prospect"), "Juliet Atim",
-     ("two", "Najjera I · Kira", "Kyadondo · Wakiso"), "Fri 21 Dec, 9:00 am", "None yet"),
-    (("person", "Halima Nakato", "0774 902 615", "HN", TEAL), ("chip", "Lead"), "Victory Ainembabazi",
-     ("two", "Namanve · Goma", "Mukono"), "Mon 24 Dec, 2:00 pm", ("two", "APP-77298", "Alpha Income Fund · waiting")),
     (("person", "Kintu Holdings Ltd", "0414 250 300", "KH", GREEN), ("chip", "Investor"), "Betty Akello",
      ("two", "Ntinda · Nakawa", "Kampala"), "None", ("two", "SMA-00317", "Separately managed")),
 ]
@@ -820,8 +828,8 @@ PIPE_ROWS = [
 
 def _pipeline(title):
     s = _frame(title, "Client pipeline", ["Client pipeline"])
-    y = _head(s, "Client pipeline", "Everyone your Financial Advisors have met, from prospect to investor · newest "
-                                    "first", [("Add client", "primary", "userplus", "i30")])
+    y = _head(s, "Client pipeline", "Everyone your Financial Advisors have met, in the order of the flow: prospects, "
+                                    "leads, investors", [("Add client", "primary", "userplus", "i30")])
     _tabs(s, CX0, y, [("All  1,284", None), ("Prospects  872", None), ("Leads  94", None), ("Investors  318", None)])
     _pills_right(s, y, [("Advisor", "All", None), ("Place", "All places", "i21b"), ("Added", "This month", None)])
     ty = y + 64
@@ -829,7 +837,7 @@ def _pipeline(title):
     _table(s, CX0, ty + 12, CW, [("CLIENT", 300, "start"), ("STAGE", 150, "start"), ("ADVISOR", 220, "start"),
                                  ("PLACE", 320, "start"), ("NEXT APPOINTMENT", 230, "start"),
                                  ("ACCOUNTS", 280, "start")], PIPE_ROWS, row_h=100,
-           links=["i22", "i19", "i24"])
+           links=["i19", None, "i22", None, "i24", None, None])
     return s, y
 
 
@@ -852,9 +860,9 @@ def _place_picker(s, x, y, back):
     _note(s, x + 24, y + 340, w - 48, "Clients with no place saved show under 'No place' in reports.")
     s.line(x, y + h - 84, x + w, y + h - 84, LINE)
     bw = button(s, x + w - 24, y + h - 66, "Apply", "primary", icon="check", h=48, size=15.5, anchor="end")
-    s.link(x + w - 24 - bw, y + h - 66, bw, 48, back)
+    s.link(x + w - 24 - bw, y + h - 66, bw, 48, _back(back))
     cw2 = button(s, x + w - 36 - bw, y + h - 66, "Clear", "outline", h=48, size=15.5, anchor="end")
-    s.link(x + w - 36 - bw - cw2, y + h - 66, cw2, 48, back)
+    s.link(x + w - 36 - bw - cw2, y + h - 66, cw2, 48, _back(back))
 
 
 def i21b_pipeline_place():
@@ -1032,7 +1040,7 @@ def i31_make_lead():
     field(s, x + hw + 16, y + 12, hw, "Paid on", "18 Dec 2026", h=48, required=True, size=15.5, icon="calendar")
     field(s, x, y + 94, hw, "Alpha application number", "APP-77352", h=48, required=True, size=15.5, icon="file")
     field(s, x + hw + 16, y + 94, hw, "Advisor", "Betty Akello", h=48, dropdown=True, size=15.5, icon="user")
-    _dialog_footer(s, dx, dy, w, h, "i19", "Save as lead", "i21")
+    _dialog_footer(s, dx, dy, w, h, "i19", "Save as lead", "i19")
     return s
 
 
@@ -1054,7 +1062,7 @@ def i32_account_number():
     field(s, x + hw + 16, dy + 282, hw, "Note (optional)", "Statement by email", h=48, size=15.5, icon="edit")
     _note(s, x, dy + 372, fw, "Saving makes Sarah an investor. Her history keeps who did it and when.", GREEN,
           "usercheck", h=52)
-    _dialog_footer(s, dx, dy, w, h, "i22", "Save", "i21")
+    _dialog_footer(s, dx, dy, w, h, "i22", "Save", "i22")
     return s
 
 
@@ -1084,8 +1092,8 @@ def _client_form(key, title, c=None, cancel="i21", save="i19"):
     s = _frame(f"{key} Investments: {title}", "Client pipeline", crumbs)
     sub = ("Changes are kept in the audit trail with who made them" if c else
            "A new client starts as a Prospect. Name, phone and the GPS point are needed; the place is optional.")
-    y = _head(s, title, sub, [("Cancel", "outline", None, cancel),
-                              ("Save changes" if c else "Save client", "primary", "check", save)])
+    y = _head(s, title, sub, [("Cancel", "outline", None, _back(cancel)),
+                              ("Save changes" if c else "Save client", "primary", "check", _back(save))])
     lw = 760
     rx, rw = CX0 + lw + 20, CW - lw - 20
     v = c or dict(name="John Ssemakula", phone="0701 234 567", advisor="Betty Akello",
@@ -1139,7 +1147,7 @@ def _client_form(key, title, c=None, cancel="i21", save="i19"):
 
 
 def i30_add_client():
-    return _client_form("I30", "Add client", save="i19")
+    return _client_form("I30", "Add client", save="i21")
 
 
 def i34_edit_sarah():
@@ -1279,7 +1287,7 @@ def i40b_report_filters():
     s.rect(dx, 0, dw, H, fill=CARD, name="filters drawer")
     s.text(dx + 32, 60, "Filters", 24, 700, INK)
     s.icon("x", W - 56, 40, 24, MUTED, 2)
-    s.link(W - 64, 32, 40, 40, "i40")
+    s.link(W - 64, 32, 40, 40, "!back:i40")
     x, fw = dx + 32, dw - 64
     s.text(x, 120, "Stage", 16, 700, INK)
     for i, st in enumerate(["Prospect", "Lead", "Investor"]):
@@ -1309,9 +1317,9 @@ def i40b_report_filters():
         px += w + 8
     s.line(dx, H - 96, W, H - 96, LINE)
     bw = button(s, W - 32, H - 74, "Apply", "primary", icon="check", h=50, size=16, anchor="end")
-    s.link(W - 32 - bw, H - 74, bw, 50, "i40")
+    s.link(W - 32 - bw, H - 74, bw, 50, "!back:i40")
     cw = button(s, W - 44 - bw, H - 74, "Clear all", "outline", h=50, size=16, anchor="end")
-    s.link(W - 44 - bw - cw, H - 74, cw, 50, "i40")
+    s.link(W - 44 - bw - cw, H - 74, cw, 50, "!back:i40")
     return s
 
 
@@ -1660,12 +1668,12 @@ def i05_clients():
         s.text(x + w / 2, 112, n, 15, 800, "#FFFFFF" if on else INK, anchor="middle")
         s.text(x + w / 2, 130, lab, 11.5, 600, "#FFFFFF" if on else MUTED, anchor="middle")
     y = 152
-    rows = [("Sarah Nambi", "SN", "APP-77310 · Thu 10:00 am", "Lead", "i03"),
-            ("John Ssemakula", "JS", "Today 4:00 pm · his shop", "Prospect", "i14"),
-            ("Paul Kintu", "PK", "2 accounts · 1 waiting", "Investor", "i15"),
+    rows = [("John Ssemakula", "JS", "Today 4:00 pm · his shop", "Prospect", "i14"),
             ("Ivan Mutebi", "IM", "Met at a wedding", "Prospect", None),
             ("Diana Akello", "DA", "Fri 5:00 pm · her office", "Prospect", None),
-            ("Halima Nakato", "HN", "APP-77298 · Mon 2:00 pm", "Lead", None)]
+            ("Sarah Nambi", "SN", "APP-77310 · Thu 10:00 am", "Lead", "i03"),
+            ("Halima Nakato", "HN", "APP-77298 · Mon 2:00 pm", "Lead", None),
+            ("Paul Kintu", "PK", "2 accounts · 1 waiting", "Investor", "i15")]
     for nm, ini, sub, st, tgt in rows:
         s.rect(PAD, y, MW - 2 * PAD, 70, fill=CARD, rx=16, stroke=LINE)
         avatar(s, PAD + 32, y + 35, 20, ini, STAGE_COL[st])
@@ -1782,7 +1790,7 @@ def i15_investor():
 
 def i09_add_prospect():
     s = phone("I9 Investments: add prospect")
-    app_bar(s, "Add prospect", back="i05", sub="Saved on the phone, sent when online")
+    app_bar(s, "Add prospect", back="i05", history=True, sub="Saved on the phone, sent when online")
     y = 92
     y += m_field(s, y, "Full name", "John Ssemakula", icon="user") + 8
     y += m_field(s, y, "Phone", "0701 234 567", icon="phone") + 12
@@ -1811,7 +1819,7 @@ def i09_add_prospect():
     s.text(PAD + 46, y + 32, "Today, 4:00 pm · his shop", 13.5, 600, INK, maxw=200)
     toggle(s, MW - PAD - 52, y + 16, True)
     s.text(PAD, y + 74, "Adds it to your calendar with a reminder", 12.5, 400, MUTED)
-    footer(s, "Save prospect", "i14", icon="check", secondary="Cancel", sec_target="i05")
+    footer(s, "Save prospect", "!back:i05", icon="check", secondary="Cancel", sec_target="!back:i05")
     return s
 
 
@@ -1831,7 +1839,7 @@ def _phone_products(s, y, on, has=(), skip=()):
 
 def i04_make_lead():
     s = phone("I4 Investments: make lead")
-    app_bar(s, "Make lead", back="i14", sub="John Ssemakula")
+    app_bar(s, "Make lead", back="i14", history=True, sub="John Ssemakula")
     y = 92
     s.rect(PAD, y, MW - 2 * PAD, 60, fill=tint(TEAL, 0.1), rx=14, shadow=False)
     s.icon("info", PAD + 14, y + 19, 22, TEAL, 2)
@@ -1843,13 +1851,13 @@ def i04_make_lead():
     y += m_field(s, y, "First deposit paid", "UGX 100,000 · mobile money", icon="wallet") + 10
     y += m_field(s, y, "Alpha application number", "APP-77352", icon="file")
     s.text(PAD, y + 20, "The number Alpha's site shows after the application", 12, 400, MUTED)
-    footer(s, "Save as lead", "i05", icon="check", secondary="Cancel", sec_target="i14")
+    footer(s, "Save as lead", "!back:i14", icon="check", secondary="Cancel", sec_target="!back:i14")
     return s
 
 
 def i10_account_number():
     s = phone("I10 Investments: record account number")
-    app_bar(s, "Account opened", back="i03", sub="Sarah Nambi becomes an investor")
+    app_bar(s, "Account opened", back="i03", history=True, sub="Sarah Nambi becomes an investor")
     y = 92
     s.rect(PAD, y, MW - 2 * PAD, 76, fill=CARD, rx=16, stroke=LINE)
     s.icon("file", PAD + 14, y + 16, 22, AMBER, 2)
@@ -1864,13 +1872,13 @@ def i10_account_number():
     s.rect(PAD, y, MW - 2 * PAD, 50, fill=tint(GREEN, 0.1), rx=12, shadow=False)
     s.icon("usercheck", PAD + 14, y + 14, 22, GREEN_D, 2)
     s.text(PAD + 46, y + 31, "Sarah becomes an investor", 14, 700, GREEN_D)
-    footer(s, "Save", "i05", icon="check", secondary="Cancel", sec_target="i03")
+    footer(s, "Save", "!back:i03", icon="check", secondary="Cancel", sec_target="!back:i03")
     return s
 
 
 def i16_another_account():
     s = phone("I16 Investments: open another account")
-    app_bar(s, "Open another account", back="i15", sub="Paul Kintu · an additional account")
+    app_bar(s, "Open another account", back="i15", history=True, sub="Paul Kintu · an additional account")
     y = 92
     s.rect(PAD, y, MW - 2 * PAD, 62, fill=tint(PURPLE, 0.1), rx=14, shadow=False)
     s.icon("layers", PAD + 14, y + 20, 22, PURPLE, 2)
@@ -1882,13 +1890,13 @@ def i16_another_account():
     y += m_field(s, y, "First deposit paid", "UGX 500,000 · bank", icon="wallet") + 10
     y += m_field(s, y, "Alpha application number", "APP-77355", icon="file")
     s.text(PAD, y + 20, "Counted as an additional account in reports", 12, 400, MUTED)
-    footer(s, "Save account", "i15", icon="check", secondary="Cancel", sec_target="i15")
+    footer(s, "Save account", "!back:i15", icon="check", secondary="Cancel", sec_target="!back:i15")
     return s
 
 
 def i17_edit_client():
     s = phone("I17 Investments: edit client")
-    app_bar(s, "Edit client", back="i03", sub="Sarah Nambi · Lead")
+    app_bar(s, "Edit client", back="i03", history=True, sub="Sarah Nambi · Lead")
     y = 92
     y += m_field(s, y, "Full name", "Sarah Nambi", icon="user") + 8
     y += m_field(s, y, "Phone", "0772 551 204", icon="phone") + 8
@@ -1905,7 +1913,7 @@ def i17_edit_client():
         s.icon("chevdown", bx + bw - 28, by_ + 15, 18, MUTED, 2)
     y += 3 * 54 + 10
     s.text(PAD, y + 12, "The stage moves by Make lead and Record account number.", 12, 400, MUTED)
-    footer(s, "Save changes", "i03", icon="check", secondary="Cancel", sec_target="i03")
+    footer(s, "Save changes", "!back:i03", icon="check", secondary="Cancel", sec_target="!back:i03")
     return s
 
 
@@ -1950,7 +1958,7 @@ def i11_calendar():
 
 def i12_appointment():
     s = phone("I12 Investments: new appointment")
-    app_bar(s, "New appointment", back="i11", sub="They said: come back on Thursday")
+    app_bar(s, "New appointment", back="i11", history=True, sub="They said: come back on Thursday")
     y = 92
     y += m_field(s, y, "Client", "Sarah Nambi · lead", icon="user", dropdown=True) + 22
     s.text(PAD, y, "Day", 14.5, 700, INK)
@@ -1970,7 +1978,7 @@ def i12_appointment():
         s.text(PAD, y + 22, lab, 14, 400, INK)
         toggle(s, MW - PAD - 44, y + 6, on)
         y += 42
-    footer(s, "Save appointment", "i11", icon="check", secondary="Cancel", sec_target="i11")
+    footer(s, "Save appointment", "!back:i11", icon="check", secondary="Cancel", sec_target="!back:i11")
     return s
 
 
@@ -2017,7 +2025,7 @@ def i07_me():
 
 def i08_calculator():
     s = phone("I8 Investments: calculator")
-    app_bar(s, "Calculator", back="i02", sub="Show a client how their money could grow")
+    app_bar(s, "Calculator", back="i02", history=True, sub="Figures update as you type")
     y = 94
     s.rect(PAD, y, MW - 2 * PAD, 46, fill=CARD, rx=12, stroke=BRAND)
     s.text(PAD + 14, y + 29, "Alpha Income Fund", 14.5, 700, INK)
@@ -2048,7 +2056,33 @@ def i08_calculator():
         s.text(bx + bw / 2, y + 208, f"Yr {i + 1}", 11, 600, "#D3E2F4", anchor="middle")
     y += 240
     s.text(PAD, y, "Illustration only: the rate is assumed; real returns vary.", 12, 400, MUTED, maxw=MW - 2 * PAD)
-    footer(s, "Share with the client", "i03", icon="send", secondary="Save", sec_target="i03")
+    footer(s, "Share as PDF", "i08b", icon="send")
+    return s
+
+
+def i08b_share():
+    """The phone's own share sheet over the calculator: the illustration goes out as a PDF."""
+    s = i08_calculator()
+    s.title = "I8b Investments: share the illustration"
+    s.links = []
+    s.rect(0, 0, MW, MH, fill="#0B1220", op=0.45, name="dim")
+    y = MH - 330
+    s.rect(0, y, MW, 330, fill=CARD, rx=24, name="share sheet")
+    s.rect(MW / 2 - 20, y + 10, 40, 4, fill=LINE2, rx=2)
+    s.text(PAD, y + 48, "Share the illustration", 17, 700, INK)
+    s.text(PAD, y + 70, "Alpha Income Fund · 5 years · PDF, 1 page", 13, 400, MUTED)
+    apps = [("WhatsApp", "message", GREEN), ("Email", "mail", BRAND), ("Save to phone", "download", PURPLE),
+            ("Print", "file", AMBER)]
+    w = (MW - 2 * PAD) / 4
+    for i, (nm, ic, col) in enumerate(apps):
+        cx = PAD + i * w + w / 2
+        s.circle(cx, y + 124, 28, fill=tint(col, 0.15))
+        s.icon(ic, cx - 12, y + 112, 24, col, 2)
+        s.text(cx, y + 172, nm, 12.5, 600, INK2, anchor="middle")
+        s.link(cx - w / 2, y + 90, w, 96, "!back:i08")
+    button(s, PAD, y + 214, "Cancel", "outline", w=MW - 2 * PAD, h=48, size=15)
+    s.link(PAD, y + 214, MW - 2 * PAD, 48, "!back:i08")
+    gesture(s)
     return s
 
 
@@ -2058,4 +2092,4 @@ WEB_SCREENS = [d00_sign_in, n00_sign_in, i00a_sign_in, i00_sign_in, i01_overview
                i27_users, i27b_add_user, i28_roles, i26_locations, i26b_add_place, i29_audit]
 MOBILE_SCREENS = [m02c_lending_role, d00b_sign_in, d00c_code, n00b_sign_in, n00c_code, i00ab_sign_in, i00c_code, i00b_sign_in, i02_home, i05_clients, i09_add_prospect, i14_prospect, i04_make_lead, i03_record,
                   i10_account_number, i17_edit_client, i15_investor, i16_another_account, i11_calendar,
-                  i12_appointment, i07_me, i08_calculator]
+                  i12_appointment, i07_me, i08_calculator, i08b_share]

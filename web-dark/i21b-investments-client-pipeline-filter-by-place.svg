@@ -112,7 +112,7 @@
 <text id="Search-clients-accounts-us" x="1412.0" y="41.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#AAACC0">Search clients, accounts, users…</text>
 </g>
 <text id="page-title" x="308.0" y="134.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#CBCCE7">Client pipeline</text>
-<text id="page-subtitle" x="308.0" y="162.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#9396AA">Everyone your Financial Advisors have met, from prospect to investor · newest first</text>
+<text id="page-subtitle" x="308.0" y="162.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#9396AA">Everyone your Financial Advisors have met, in the order of the flow: prospects, leads, investors</text>
 <g id="button-Add-client">
 <rect x="1756.7" y="110.0" width="127.3" height="46.0" rx="12" fill="#2F6DB8"/>
 <g id="icon-userplus" transform="translate(1772.7 124.0) scale(0.7500)">
@@ -157,111 +157,111 @@
 <text id="PLACE" x="1014.5" y="301.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9396AA" letter-spacing="0.6">PLACE</text>
 <text id="NEXT-APPOINTMENT" x="1340.5" y="301.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9396AA" letter-spacing="0.6">NEXT APPOINTMENT</text>
 <text id="ACCOUNTS" x="1574.8" y="301.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9396AA" letter-spacing="0.6">ACCOUNTS</text>
-<g id="avatar-SN">
-<circle cx="352.0" cy="368.0" r="20.0" fill="#2C3B3B"/>
-<text id="SN" x="341.5" y="375.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#A3F2EF">SN</text>
-</g>
-<text id="Sarah-Nambi" x="384.0" y="365.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Sarah Nambi</text>
-<text id="0772-551-204" x="384.0" y="386.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">0772 551 204</text>
-<g id="chip-Lead">
-<rect x="637.6" y="354.0" width="62.9" height="28.0" rx="14.0" fill="#273333"/>
-<circle cx="651.6" cy="368.0" r="4.0" fill="#13827F"/>
-<text id="Lead" x="661.6" y="372.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#A4F1F0">Lead</text>
-</g>
-<text id="Eva-Nalubega" x="790.4" y="374.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Eva Nalubega</text>
-<text id="Kirinya-Bweyogerere" x="1014.5" y="365.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Kirinya · Bweyogerere</text>
-<text id="Kira-Kyadondo-Wakiso" x="1014.5" y="386.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Kira · Kyadondo · Wakiso</text>
-<text id="Thu-20-Dec-10-00-am" x="1340.5" y="374.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Thu 20 Dec, 10:00 am</text>
-<text id="APP-77310" x="1574.8" y="365.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">APP-77310</text>
-<text id="Alpha-Income-Fund-waiting" x="1574.8" y="386.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Alpha Income Fund · waiting</text>
-<line x1="332.0" y1="418.0" x2="1860.0" y2="418.0" stroke="#282932" stroke-width="1"/>
 <g id="avatar-JS">
-<circle cx="352.0" cy="468.0" r="20.0" fill="#1F2A37"/>
-<text id="JS" x="344.5" y="475.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#78A1DA">JS</text>
+<circle cx="352.0" cy="368.0" r="20.0" fill="#1F2A37"/>
+<text id="JS" x="344.5" y="375.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#78A1DA">JS</text>
 </g>
-<text id="John-Ssemakula" x="384.0" y="465.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">John Ssemakula</text>
-<text id="0701-234-567" x="384.0" y="486.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">0701 234 567</text>
+<text id="John-Ssemakula" x="384.0" y="365.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">John Ssemakula</text>
+<text id="0701-234-567" x="384.0" y="386.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">0701 234 567</text>
 <g id="chip-Prospect">
+<rect x="637.6" y="354.0" width="87.2" height="28.0" rx="14.0" fill="#1B2532"/>
+<circle cx="651.6" cy="368.0" r="4.0" fill="#3A7BD5"/>
+<text id="Prospect" x="661.6" y="372.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#7BA3DB">Prospect</text>
+</g>
+<text id="Betty-Akello" x="790.4" y="374.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Betty Akello</text>
+<text id="Ntinda-II-Ntinda" x="1014.5" y="365.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Ntinda II · Ntinda</text>
+<text id="Nakawa-Kampala" x="1014.5" y="386.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Nakawa · Kampala</text>
+<text id="Today-4-00-pm" x="1340.5" y="374.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Today, 4:00 pm</text>
+<text id="None-yet" x="1574.8" y="374.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">None yet</text>
+<line x1="332.0" y1="418.0" x2="1860.0" y2="418.0" stroke="#282932" stroke-width="1"/>
+<g id="avatar-IM">
+<circle cx="352.0" cy="468.0" r="20.0" fill="#1F2A37"/>
+<text id="IM" x="342.3" y="475.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#78A1DA">IM</text>
+</g>
+<text id="Ivan-Mutebi" x="384.0" y="465.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Ivan Mutebi</text>
+<text id="0706-118-342" x="384.0" y="486.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">0706 118 342</text>
+<g id="chip-Prospect-2">
 <rect x="637.6" y="454.0" width="87.2" height="28.0" rx="14.0" fill="#1B2532"/>
 <circle cx="651.6" cy="468.0" r="4.0" fill="#3A7BD5"/>
-<text id="Prospect" x="661.6" y="472.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#7BA3DB">Prospect</text>
+<text id="Prospect-2" x="661.6" y="472.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#7BA3DB">Prospect</text>
 </g>
-<text id="Betty-Akello" x="790.4" y="474.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Betty Akello</text>
-<text id="Ntinda-II-Ntinda" x="1014.5" y="465.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Ntinda II · Ntinda</text>
-<text id="Nakawa-Kampala" x="1014.5" y="486.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Nakawa · Kampala</text>
-<text id="Today-4-00-pm" x="1340.5" y="474.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Today, 4:00 pm</text>
-<text id="None-yet" x="1574.8" y="474.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">None yet</text>
+<text id="Juliet-Atim" x="790.4" y="474.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Juliet Atim</text>
+<text id="Najjera-I-Kira" x="1014.5" y="465.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Najjera I · Kira</text>
+<text id="Kyadondo-Wakiso" x="1014.5" y="486.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Kyadondo · Wakiso</text>
+<text id="Fri-21-Dec-9-00-am" x="1340.5" y="474.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Fri 21 Dec, 9:00 am</text>
+<text id="None-yet-2" x="1574.8" y="474.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">None yet</text>
 <line x1="332.0" y1="518.0" x2="1860.0" y2="518.0" stroke="#282932" stroke-width="1"/>
-<g id="avatar-PK">
-<circle cx="352.0" cy="568.0" r="20.0" fill="#2A3A33"/>
-<text id="PK" x="342.4" y="575.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#9AF0CA">PK</text>
+<g id="avatar-SN">
+<circle cx="352.0" cy="568.0" r="20.0" fill="#2C3B3B"/>
+<text id="SN" x="341.5" y="575.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#A3F2EF">SN</text>
 </g>
-<text id="Paul-Kintu" x="384.0" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Paul Kintu</text>
-<text id="0752-310-088" x="384.0" y="586.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">0752 310 088</text>
-<g id="chip-Investor">
-<rect x="637.6" y="554.0" width="83.4" height="28.0" rx="14.0" fill="#25332C"/>
-<circle cx="651.6" cy="568.0" r="4.0" fill="#15925A"/>
-<text id="Investor" x="661.6" y="572.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#9CF1CB">Investor</text>
+<text id="Sarah-Nambi" x="384.0" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Sarah Nambi</text>
+<text id="0772-551-204" x="384.0" y="586.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">0772 551 204</text>
+<g id="chip-Lead">
+<rect x="637.6" y="554.0" width="62.9" height="28.0" rx="14.0" fill="#273333"/>
+<circle cx="651.6" cy="568.0" r="4.0" fill="#13827F"/>
+<text id="Lead" x="661.6" y="572.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#A4F1F0">Lead</text>
 </g>
-<text id="Eva-Nalubega-2" x="790.4" y="574.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Eva Nalubega</text>
-<text id="Kyaliwajjala-Kira" x="1014.5" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Kyaliwajjala · Kira</text>
-<text id="Kyadondo-Wakiso" x="1014.5" y="586.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Kyadondo · Wakiso</text>
-<text id="Fri-21-Dec-11-00-am" x="1340.5" y="574.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Fri 21 Dec, 11:00 am</text>
-<text id="ADF-00912" x="1574.8" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">ADF-00912</text>
-<text id="and-APP-77355-additional" x="1574.8" y="586.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">and APP-77355, additional</text>
+<text id="Eva-Nalubega" x="790.4" y="574.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Eva Nalubega</text>
+<text id="Kirinya-Bweyogerere" x="1014.5" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Kirinya · Bweyogerere</text>
+<text id="Kira-Kyadondo-Wakiso" x="1014.5" y="586.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Kira · Kyadondo · Wakiso</text>
+<text id="Thu-20-Dec-10-00-am" x="1340.5" y="574.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Thu 20 Dec, 10:00 am</text>
+<text id="APP-77310" x="1574.8" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">APP-77310</text>
+<text id="Alpha-Income-Fund-waiting" x="1574.8" y="586.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Alpha Income Fund · waiting</text>
 <line x1="332.0" y1="618.0" x2="1860.0" y2="618.0" stroke="#282932" stroke-width="1"/>
-<g id="avatar-GA">
-<circle cx="352.0" cy="668.0" r="20.0" fill="#2A3A33"/>
-<text id="GA" x="341.1" y="675.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#9AF0CA">GA</text>
+<g id="avatar-HN">
+<circle cx="352.0" cy="668.0" r="20.0" fill="#2C3B3B"/>
+<text id="HN" x="340.0" y="675.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#A3F2EF">HN</text>
 </g>
-<text id="Grace-Atuhaire" x="384.0" y="665.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Grace Atuhaire</text>
-<text id="0782-455-019" x="384.0" y="686.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">0782 455 019</text>
-<g id="chip-Investor-2">
-<rect x="637.6" y="654.0" width="83.4" height="28.0" rx="14.0" fill="#25332C"/>
-<circle cx="651.6" cy="668.0" r="4.0" fill="#15925A"/>
-<text id="Investor-2" x="661.6" y="672.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#9CF1CB">Investor</text>
+<text id="Halima-Nakato" x="384.0" y="665.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Halima Nakato</text>
+<text id="0774-902-615" x="384.0" y="686.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">0774 902 615</text>
+<g id="chip-Lead-2">
+<rect x="637.6" y="654.0" width="62.9" height="28.0" rx="14.0" fill="#273333"/>
+<circle cx="651.6" cy="668.0" r="4.0" fill="#13827F"/>
+<text id="Lead-2" x="661.6" y="672.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#A4F1F0">Lead</text>
 </g>
 <text id="Victory-Ainembabazi" x="790.4" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Victory Ainembabazi</text>
-<text id="Seeta-Goma" x="1014.5" y="665.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Seeta · Goma</text>
+<text id="Namanve-Goma" x="1014.5" y="665.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Namanve · Goma</text>
 <text id="Mukono" x="1014.5" y="686.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Mukono</text>
-<text id="None" x="1340.5" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">None</text>
-<text id="ADF-00977-AIF-20431" x="1574.8" y="665.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">ADF-00977, AIF-20431</text>
-<text id="2-accounts" x="1574.8" y="686.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">2 accounts</text>
+<text id="Mon-24-Dec-2-00-pm" x="1340.5" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Mon 24 Dec, 2:00 pm</text>
+<text id="APP-77298" x="1574.8" y="665.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">APP-77298</text>
+<text id="Alpha-Income-Fund-waiting-2" x="1574.8" y="686.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Alpha Income Fund · waiting</text>
 <line x1="332.0" y1="718.0" x2="1860.0" y2="718.0" stroke="#282932" stroke-width="1"/>
-<g id="avatar-IM">
-<circle cx="352.0" cy="768.0" r="20.0" fill="#1F2A37"/>
-<text id="IM" x="342.3" y="775.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#78A1DA">IM</text>
+<g id="avatar-PK">
+<circle cx="352.0" cy="768.0" r="20.0" fill="#2A3A33"/>
+<text id="PK" x="342.4" y="775.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#9AF0CA">PK</text>
 </g>
-<text id="Ivan-Mutebi" x="384.0" y="765.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Ivan Mutebi</text>
-<text id="0706-118-342" x="384.0" y="786.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">0706 118 342</text>
-<g id="chip-Prospect-2">
-<rect x="637.6" y="754.0" width="87.2" height="28.0" rx="14.0" fill="#1B2532"/>
-<circle cx="651.6" cy="768.0" r="4.0" fill="#3A7BD5"/>
-<text id="Prospect-2" x="661.6" y="772.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#7BA3DB">Prospect</text>
+<text id="Paul-Kintu" x="384.0" y="765.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Paul Kintu</text>
+<text id="0752-310-088" x="384.0" y="786.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">0752 310 088</text>
+<g id="chip-Investor">
+<rect x="637.6" y="754.0" width="83.4" height="28.0" rx="14.0" fill="#25332C"/>
+<circle cx="651.6" cy="768.0" r="4.0" fill="#15925A"/>
+<text id="Investor" x="661.6" y="772.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#9CF1CB">Investor</text>
 </g>
-<text id="Juliet-Atim" x="790.4" y="774.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Juliet Atim</text>
-<text id="Najjera-I-Kira" x="1014.5" y="765.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Najjera I · Kira</text>
+<text id="Eva-Nalubega-2" x="790.4" y="774.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Eva Nalubega</text>
+<text id="Kyaliwajjala-Kira" x="1014.5" y="765.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Kyaliwajjala · Kira</text>
 <text id="Kyadondo-Wakiso-2" x="1014.5" y="786.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Kyadondo · Wakiso</text>
-<text id="Fri-21-Dec-9-00-am" x="1340.5" y="774.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Fri 21 Dec, 9:00 am</text>
-<text id="None-yet-2" x="1574.8" y="774.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">None yet</text>
+<text id="Fri-21-Dec-11-00-am" x="1340.5" y="774.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Fri 21 Dec, 11:00 am</text>
+<text id="ADF-00912" x="1574.8" y="765.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">ADF-00912</text>
+<text id="and-APP-77355-additional" x="1574.8" y="786.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">and APP-77355, additional</text>
 <line x1="332.0" y1="818.0" x2="1860.0" y2="818.0" stroke="#282932" stroke-width="1"/>
-<g id="avatar-HN">
-<circle cx="352.0" cy="868.0" r="20.0" fill="#2C3B3B"/>
-<text id="HN" x="340.0" y="875.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#A3F2EF">HN</text>
+<g id="avatar-GA">
+<circle cx="352.0" cy="868.0" r="20.0" fill="#2A3A33"/>
+<text id="GA" x="341.1" y="875.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.0" font-weight="600" fill="#9AF0CA">GA</text>
 </g>
-<text id="Halima-Nakato" x="384.0" y="865.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Halima Nakato</text>
-<text id="0774-902-615" x="384.0" y="886.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">0774 902 615</text>
-<g id="chip-Lead-2">
-<rect x="637.6" y="854.0" width="62.9" height="28.0" rx="14.0" fill="#273333"/>
-<circle cx="651.6" cy="868.0" r="4.0" fill="#13827F"/>
-<text id="Lead-2" x="661.6" y="872.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#A4F1F0">Lead</text>
+<text id="Grace-Atuhaire" x="384.0" y="865.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Grace Atuhaire</text>
+<text id="0782-455-019" x="384.0" y="886.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">0782 455 019</text>
+<g id="chip-Investor-2">
+<rect x="637.6" y="854.0" width="83.4" height="28.0" rx="14.0" fill="#25332C"/>
+<circle cx="651.6" cy="868.0" r="4.0" fill="#15925A"/>
+<text id="Investor-2" x="661.6" y="872.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#9CF1CB">Investor</text>
 </g>
 <text id="Victory-Ainembabazi-2" x="790.4" y="874.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Victory Ainembabazi</text>
-<text id="Namanve-Goma" x="1014.5" y="865.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Namanve · Goma</text>
+<text id="Seeta-Goma" x="1014.5" y="865.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">Seeta · Goma</text>
 <text id="Mukono-2" x="1014.5" y="886.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Mukono</text>
-<text id="Mon-24-Dec-2-00-pm" x="1340.5" y="874.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">Mon 24 Dec, 2:00 pm</text>
-<text id="APP-77298" x="1574.8" y="865.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">APP-77298</text>
-<text id="Alpha-Income-Fund-waiting-2" x="1574.8" y="886.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Alpha Income Fund · waiting</text>
+<text id="None" x="1340.5" y="874.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#B0B1C7">None</text>
+<text id="ADF-00977-AIF-20431" x="1574.8" y="865.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#CBCCE7">ADF-00977, AIF-20431</text>
+<text id="2-accounts" x="1574.8" y="886.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">2 accounts</text>
 <line x1="332.0" y1="918.0" x2="1860.0" y2="918.0" stroke="#282932" stroke-width="1"/>
 <g id="avatar-KH">
 <circle cx="352.0" cy="968.0" r="20.0" fill="#2A3A33"/>

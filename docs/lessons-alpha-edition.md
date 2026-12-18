@@ -48,7 +48,12 @@ later (insurance, SACCOs, agribusiness). The decisions themselves, with dates an
     passes the same code step, and only an industry with two app roles asks which one, after the code.
 24. **A thing that belongs to a record lives on that record.** Accounts are a section of the client, not a menu item:
     the product follows the field work, it does not manage what the client's own system manages.
-25. **Make every industry follow the same pattern**: what one has (a Me badge, a sign-out target, Add user) all have.
+25. **Back returns where you came from.** Back arrows follow the history; Save, Cancel and close go back (`!back:`); a
+    wizard's Done goes up to its record (`!up:`). Never link Save to a fresh copy of the screen you came from: Back then
+    lands on the form again. The build's "Back check" must say every form returns with Back.
+26. **A tool has no Save.** The calculator updates as you type; what leaves it is a PDF through the phone's share sheet.
+27. **Lists follow the flow**: prospects, then leads, then investors.
+28. **Make every industry follow the same pattern**: what one has (a Me badge, a sign-out target, Add user) all have.
 
 ## Look
 

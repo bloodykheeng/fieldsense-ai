@@ -375,7 +375,7 @@ def form(k):
         y += 64
         checkbox(s, PAD + 2, y, checked=True)
         s.text(PAD + 30, y + 14, f["consent"], 12.5, 400, INK2, maxw=MW - 2 * PAD - 34)
-    footer(s, f["primary"], f"{k}02", icon="send", secondary="Draft", sec_target=f"{k}03")
+    footer(s, f["primary"], f"{k}02", icon="send", secondary="Draft", sec_target=f"!back:{k}03")
     return s
 
 

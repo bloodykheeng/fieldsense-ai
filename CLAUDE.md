@@ -54,6 +54,8 @@ python check_text.py         # text past the screen edge, out of its box, or int
 - **Every link must resolve and every screen must be reachable**: run the link checker in
   [docs/lessons-alpha-edition.md](docs/lessons-alpha-edition.md) (and the coding notes) before pushing. Every button opens a
   screen; a dialog clears its page's hotspots.
+- **The build's three checks must pass**: "Text check: no problems", "Industry check: no link leaves its industry",
+  "Back check: every form returns with Back" (Save, Cancel and close use `!back:`; a wizard's Done uses `!up:`).
 - **Render light and dark** of what changed (`web-dark/`, `mobile-dark/`) and look at both.
 
 ## Rules

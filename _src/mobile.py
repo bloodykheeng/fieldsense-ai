@@ -42,7 +42,8 @@ def status_bar(s: SVG, dark=False, time="11:05"):
         s.text(x - 60, 18, "4G", 10.5, 700, fg, anchor="end", name="network")
 
 
-def app_bar(s: SVG, title, back=None, sub=None, right=None, dark=False, history=False):
+def app_bar(s: SVG, title, back=None, sub=None, right=None, dark=False, history=True):
+    """Back follows the viewer's history, falling back to `back` (18 Dec 2026: Back must return where you came from)."""
     bg = BRAND if dark else CARD
     fg = "#FFFFFF" if dark else INK
     with s.g("app bar"):
@@ -359,7 +360,7 @@ def m10_kyc_details():
     y += m_field(s, y, "Occupation", "Self-employed · tailor (6 yrs)", dropdown=True) + 10
     y += m_field(s, y, "Education", "Secondary (S4)", dropdown=True, required=False) + 10
     y += m_field(s, y, "Home / business location", "Kiwatule, Nakawa · from GPS", icon="pin") + 8
-    footer(s, "Next: ID & photos", "m11", icon="arrowright", secondary="Save", sec_target="m09b")
+    footer(s, "Next: ID & photos", "m11", icon="arrowright", secondary="Save", sec_target="!back:m09b")
     return s
 
 
@@ -394,7 +395,7 @@ def m11_kyc_id():
     y += 124
     s.icon("pin", PAD, y - 2, 14, MUTED, 2)
     s.text(PAD + 20, y + 9, "Photos are GPS-stamped and never saved to the gallery", 11.5, 400, MUTED)
-    footer(s, "Next: checks", "m13", icon="arrowright", secondary="Back", sec_target="m10")
+    footer(s, "Next: checks", "m13", icon="arrowright", secondary="Back", sec_target="!back:m10")
     return s
 
 
@@ -431,7 +432,7 @@ def m12_kyc_income():
         checkbox(s, PAD + 14, y + 12, True)
         s.text(PAD + 42, y + 25, "Client agreed to a CRB check", 13.5, 600, INK)
         s.text(PAD + 42, y + 43, "Signed on screen 11:23", 12, 400, MUTED)
-    footer(s, "Next: submit", "m15", icon="arrowright", secondary="Back", sec_target="m14")
+    footer(s, "Next: submit", "m15", icon="arrowright", secondary="Back", sec_target="!back:m14")
     return s
 
 
@@ -460,7 +461,7 @@ def m13_validation():
         s.icon("wifioff", PAD + 14, y + 17, 22, AMBER_D, 2)
         para(s, PAD + 46, y + 25, "No network? Checks wait in the queue and run as soon as you're back online.",
              MW - 2 * PAD - 60, 12, 400, INK2, lh=17)
-    footer(s, "Continue to loan", "m09c", icon="arrowright", secondary="Done", sec_target="m09f")
+    footer(s, "Continue to loan", "m09c", icon="arrowright", secondary="Done", sec_target="!up:m09f")
     return s
 
 
@@ -510,7 +511,7 @@ def m14_negotiation():
     s.rect(PAD, y + 22, MW - 2 * PAD, 62, fill=CARD, rx=10, stroke="#CDD0DE")
     para(s, PAD + 12, y + 46, "Wants a 2nd industrial machine before January; uniform orders each term.",
          MW - 2 * PAD - 24, 13, 400, INK, lh=19)
-    footer(s, "Next: earnings", "m12", icon="arrowright", secondary="Back", sec_target="m09c")
+    footer(s, "Next: earnings", "m12", icon="arrowright", secondary="Back", sec_target="!back:m09c")
     return s
 
 

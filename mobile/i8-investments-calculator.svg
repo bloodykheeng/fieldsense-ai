@@ -21,7 +21,7 @@
 <path d="M12 19l-7-7 7-7" fill="none" stroke="#1B1C3A" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Calculator" x="56.0" y="48.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#1B1C3A">Calculator</text>
-<text id="Show-a-client-how-their-mone" x="56.0" y="67.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Show a client how their money could grow</text>
+<text id="Figures-update-as-you-type" x="56.0" y="67.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Figures update as you type</text>
 </g>
 <rect x="16.0" y="94.0" width="328.0" height="46.0" rx="12" fill="#FFFFFE" stroke="#044994" stroke-width="1"/>
 <text id="Alpha-Income-Fund" x="30.0" y="123.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1B1C3A">Alpha Income Fund</text>
@@ -57,17 +57,13 @@
 <g id="footer">
 <rect x="0.0" y="716.0" width="360.0" height="84.0" fill="#FFFFFE"/>
 <line x1="0.0" y1="716.0" x2="360.0" y2="716.0" stroke="#E4E5EF" stroke-width="1"/>
-<g id="button-Save">
-<rect x="16.0" y="730.0" width="100.0" height="48.0" rx="12" fill="#FFFFFE" stroke="#E4E5EF" stroke-width="1"/>
-<text id="Save" x="51.3" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">Save</text>
-</g>
-<g id="button-Share-with-the-client">
-<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#044994"/>
-<g id="icon-send" transform="translate(158.1 745.0) scale(0.7500)">
+<g id="button-Share-as-PDF">
+<rect x="16.0" y="730.0" width="328.0" height="48.0" rx="12" fill="#044994"/>
+<g id="icon-send" transform="translate(126.1 745.0) scale(0.7500)">
 <path d="M22 2l-7 20-4-9-9-4z" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M22 2L11 13" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Share-with-the-client" x="184.1" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Share with the client</text>
+<text id="Share-as-PDF" x="152.1" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Share as PDF</text>
 </g>
 </g>
 <rect id="gesture-bar" x="126.0" y="792.0" width="108.0" height="4.0" rx="2" fill="#1B1C3A" fill-opacity="0.45"/>

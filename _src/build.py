@@ -151,6 +151,10 @@ function fit() {
 }
 const hist = [];   // screens visited, so app back arrows return to where you came from
 function back(fallback) { const prev = hist.pop(); go(prev && byKey[prev] ? prev : fallback, true, false); }
+// "Up" ends a flow (a wizard's Done): back to the record it started from, dropping the steps from the history, so
+// Back from the record does not walk through the wizard again. A family is the key's first three characters.
+function up(key) { const fam = key.slice(0, 3); let i = hist.length - 1;
+  while (i >= 0 && hist[i].slice(0, 3) !== fam) i--; if (i >= 0) hist.length = i; go(key, true, false); }
 function go(key, push = true, record = true) {
   if (!byKey[key]) key = order[0] || 'w00';
   const sec = byKey[key].sector;
@@ -168,14 +172,14 @@ function go(key, push = true, record = true) {
   }
   frame.querySelectorAll('.hot').forEach(h => h.remove());
   s.links.forEach(([x, y, w, h, t]) => {
-    const isBack = t.startsWith('!back:'), isTab = t.startsWith('!tab:');
-    const dest = isTab ? t.slice(5) : t;
+    const isBack = t.startsWith('!back:'), isTab = t.startsWith('!tab:'), isUp = t.startsWith('!up:');
+    const dest = isTab ? t.slice(5) : (isUp ? t.slice(4) : t);
     if (t !== '!theme' && !isBack && !byKey[dest]) return;
     const a = document.createElement('div'); a.className = 'hot';
     a.title = t === '!theme' ? 'Light / dark mode' : (isBack ? 'Back' : byKey[dest].title);
     Object.assign(a.style, { left: x / s.w * 100 + '%', top: y / s.h * 100 + '%', width: w / s.w * 100 + '%', height: h / s.h * 100 + '%' });
     a.onclick = e => { e.stopPropagation(); if (t === '!theme') toggleTheme(); else if (isBack) back(t.slice(6));
-      else if (isTab) go(dest, true, false); else go(t); };
+      else if (isTab) go(dest, true, false); else if (isUp) up(dest); else go(t); };
     frame.appendChild(a);
   });
   pick.value = key; fit();
@@ -251,9 +255,20 @@ def check_industries(data):
     import re
     sec = {d["key"]: d["sector"] for d in data}
     bad = sorted({(d["key"], t) for d in data for l in d["links"]
-                  for t in [re.sub(r"^!(back|tab):", "", l[-1])] if t in sec and sec[t] != d["sector"]
+                  for t in [re.sub(r"^!(back|tab|up):", "", l[-1])] if t in sec and sec[t] != d["sector"]
                   and not (d["key"] in SIGN_INS and t in SIGN_INS)})
     print("Industry check:", "no link leaves its industry." if not bad else f"{len(bad)} crossings: {bad}")
+    check_back(data)
+
+
+def check_back(data):
+    """On the app, two screens must not open each other as new screens: Save and Cancel go back ("!back:"), or Back
+    lands on the form again (18 Dec 2026: Open another account > Save > Back showed the form). Tab roots and the
+    sign-ins may."""
+    roots = {k for items in mobile.NAV_ITEMS.values() for _, _, k in items} | SIGN_INS
+    push = {(d["key"], l[-1]) for d in data if d["mobile"] for l in d["links"] if not l[-1].startswith("!")}
+    bad = sorted({tuple(sorted(p)) for p in push if p[0] != p[1] and (p[1], p[0]) in push and not ({*p} & roots)})
+    print("Back check:", "every form returns with Back." if not bad else f"{len(bad)} pairs open each other: {bad}")
 
 
 def write_alpha(data):
