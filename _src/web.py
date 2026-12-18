@@ -39,7 +39,7 @@ SB_MUTED = "#8FA3BF"
 
 def shell(title: str, active: str, crumbs: list[str], user=MGMT, period="Quarter", nav=None, nav_target=None,
           badges=None, search="Search prospects, leads, agents…", app_who="Sales agents · relationship officers",
-          app_link="m02", home_target=None):
+          app_link="m02", home_target=None, signout="w00"):
     """The console frame. A sector screen passes its own menu (nav, nav_target, badges), search hint and field
     app line; lending screens use the defaults."""
     nav = nav or NAV
@@ -88,7 +88,7 @@ def shell(title: str, active: str, crumbs: list[str], user=MGMT, period="Quarter
         s.link(16, H - 180, SB - 32, 88, app_link)
         # demo shortcut: click the name to switch between head office and the branch manager's view
         s.link(0, H - 76, SB - 56, 76, home_target or ("w01b" if user == MGMT else "w01"))
-        s.link(SB - 52, H - 60, 40, 44, "w00")
+        s.link(SB - 52, H - 60, 40, 44, signout)
         with s.g("sidebar user"):
             s.line(16, H - 76, SB - 16, H - 76, LINE)
             s.circle(44, H - 38, 18, fill=YELLOW)
@@ -368,8 +368,9 @@ def w00_sign_in():
     with s.g("demo sector switch"):
         y = cy + ch + 96
         s.text(cx + cw / 2, y + 4, "DEMO · SECTOR", 10.5, 700, FAINT, anchor="middle", spacing=0.8)
-        w = (cw - 16) / 3
-        for i, (nm, tgt) in enumerate([("Lending", "w01"), ("Distribution", "d01"), ("NGO", "n01")]):
+        w = (cw - 24) / 4
+        for i, (nm, tgt) in enumerate([("Lending", "w01"), ("Distribution", "d01"), ("NGO", "n01"),
+                                       ("Investments", "i01")]):
             x = cx + i * (w + 8)
             s.rect(x, y + 16, w, 36, fill=BRAND if i == 0 else CARD, rx=18, stroke=None if i == 0 else LINE)
             s.text(x + w / 2, y + 39, nm, 13, 600, "#FFFFFF" if i == 0 else INK2, anchor="middle")

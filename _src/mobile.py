@@ -229,11 +229,12 @@ def m02_sign_in():
     with s.g("demo sector switch"):
         # The same app for another sector (the viewer's Sector selector does the same: 1 Dec 2026).
         y = 728
-        w = (MW - 2 * PAD - 16) / 3
-        for i, (nm, tgt) in enumerate([("Lending", "m03"), ("Distribution", "d02"), ("NGO", "n02")]):
-            x = PAD + i * (w + 8)
+        w = (MW - 2 * PAD - 18) / 4
+        for i, (nm, tgt) in enumerate([("Lending", "m03"), ("Distribution", "d02"), ("NGO", "n02"),
+                                       ("Investments", "i02")]):
+            x = PAD + i * (w + 6)
             s.rect(x, y, w, 32, fill=BRAND if i == 0 else CARD, rx=16, stroke=None if i == 0 else LINE)
-            s.text(x + w / 2, y + 21, nm, 12, 600, "#FFFFFF" if i == 0 else INK2, anchor="middle")
+            s.text(x + w / 2, y + 21, nm, 11, 600, "#FFFFFF" if i == 0 else INK2, anchor="middle")
             s.link(x, y, w, 32, tgt)
     gesture(s)
     return s

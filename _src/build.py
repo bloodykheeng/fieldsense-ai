@@ -107,7 +107,7 @@ const SCREENS = __DATA__;
 const AUTO = { m01: ['m02', 1800] };  // splash moves on by itself
 let order = [];
 // The sector switch: the arrows, the screen list and the Web / App buttons stay inside one sector.
-const START = { lending: ['w00', 'm01'], distribution: ['d01', 'd02'], ngo: ['n01', 'n02'], investments: ['i01', 'i02'] };
+const START = { lending: ['w00', 'm01'], distribution: ['d01', 'd02'], ngo: ['n01', 'n02'], investments: ['i00', 'i00b'] };
 let sector = null;
 function setSector(sec) {
   if (sec === sector) return;
@@ -244,8 +244,8 @@ def write_alpha(data):
         ('<select id="sector" title="Sector: the same FieldSense AI core, set up for each kind of client">',
          '<select id="sector" style="display:none">'),
         ("go(location.hash.slice(1) || (innerWidth <= 760 ? 'm01' : 'w00'), false);",
-         "go(location.hash.slice(1) || (innerWidth <= 760 ? 'i02' : 'i01'), false);"),
-        ("if (!byKey[key]) key = order[0] || 'w00';", "if (!byKey[key]) key = order[0] || 'i01';"),
+         "go(location.hash.slice(1) || (innerWidth <= 760 ? 'i00b' : 'i00'), false);"),
+        ("if (!byKey[key]) key = order[0] || 'w00';", "if (!byKey[key]) key = order[0] || 'i00';"),
         ("setSector(sec === 'core' ? (sector || 'lending') : sec);", "setSector(sec === 'core' ? (sector || 'investments') : sec);"),
         ("Agent<span class=\"long\"> app (Android)</span>", "Adviser<span class=\"long\"> app (Android)</span>"),
     ]

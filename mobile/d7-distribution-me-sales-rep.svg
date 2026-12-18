@@ -41,10 +41,11 @@
 <text id="Grace-Atim" x="267.1" y="420.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1B1C3A">Grace Atim</text>
 <text id="Switch-sector-demo" x="16.0" y="466.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B1C3A">Switch sector (demo)</text>
 <rect x="16.0" y="478.0" width="328.0" height="52.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
-<text id="Lending" x="53.2" y="509.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4B4D6B">Lending</text>
-<rect x="128.0" y="486.0" width="104.0" height="36.0" rx="12" fill="#044994"/>
-<text id="Distribution" x="146.3" y="509.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">Distribution</text>
-<text id="NGO" x="270.1" y="509.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4B4D6B">NGO</text>
+<text id="Lending" x="42.0" y="509.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#4B4D6B">Lending</text>
+<rect x="102.0" y="486.0" width="78.0" height="36.0" rx="12" fill="#044994"/>
+<text id="Distribution" x="110.0" y="509.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">Distribution</text>
+<text id="NGO" x="206.2" y="509.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#4B4D6B">NGO</text>
+<text id="Investments" x="265.4" y="509.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#4B4D6B">Investments</text>
 <g id="row-Sign-out">
 <rect x="16.0" y="558.0" width="328.0" height="48.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
 <g id="icon-logout" transform="translate(30.0 571.0) scale(0.9167)">

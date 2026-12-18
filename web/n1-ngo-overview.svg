@@ -188,12 +188,13 @@
 </g>
 <text id="page-title" x="296.0" y="126.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#1B1C3A">Programme overview</text>
 <text id="page-subtitle" x="296.0" y="152.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#7D8099">4 districts · 38 field officers · Q3 2026 (1 Jul to 30 Sep) · sample data</text>
-<text id="Sector" x="1601.7" y="127.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7D8099">Sector</text>
-<rect id="sector-switch" x="1649.6" y="106.0" width="238.4" height="34.0" rx="17" fill="#FFFFFE" filter="url(#soft)"/>
-<text id="Lending" x="1667.6" y="127.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Lending</text>
-<text id="Distribution" x="1743.0" y="127.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Distribution</text>
-<rect id="sector-NGO" x="1827.1" y="110.0" width="56.9" height="26.0" rx="13" fill="#044994"/>
-<text id="NGO" x="1841.1" y="127.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">NGO</text>
+<text id="Sector" x="1502.3" y="127.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7D8099">Sector</text>
+<rect id="sector-switch" x="1550.2" y="106.0" width="337.8" height="34.0" rx="17" fill="#FFFFFE" filter="url(#soft)"/>
+<text id="Lending" x="1568.2" y="127.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Lending</text>
+<text id="Distribution" x="1643.7" y="127.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Distribution</text>
+<rect id="sector-NGO" x="1727.7" y="110.0" width="56.9" height="26.0" rx="13" fill="#044994"/>
+<text id="NGO" x="1741.7" y="127.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">NGO</text>
+<text id="Investments" x="1798.6" y="127.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Investments</text>
 <g id="kpi-Households-registered">
 <rect id="bg" x="296.0" y="180.0" width="252.0" height="150.0" rx="12" fill="#FFFFFE" filter="url(#soft)"/>
 <rect id="icon-bg" x="316.0" y="200.0" width="38.0" height="38.0" rx="9" fill="#E5EEFA"/>

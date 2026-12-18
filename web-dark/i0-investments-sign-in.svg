@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<title>I0 Investments: sign in</title>
+<rect x="0.0" y="0.0" width="1920.0" height="1080.0" fill="#1B1F26"/>
+<g id="fieldsense-wordmark">
+<g id="fieldsense-mark">
+<rect x="64.0" y="53.3" width="28.6" height="28.6" rx="7.15" fill="#2F6DB8"/>
+<path d="M75.12 77.53 C75.12 77.53 68.77 71.10 68.77 66.01 A6.36 6.36 0 1 1 81.48 66.01 C81.48 71.10 75.12 77.53 75.12 77.53 Z" fill="#FFFFFF"/>
+<circle cx="75.1" cy="66.0" r="2.6" fill="#F18514"/>
+<path d="M81.91 59.89 A9.14 9.14 0 0 1 83.19 70.30" fill="none" stroke="#F18514" stroke-width="1.9861111111111112" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84.86 57.24 A13.11 13.11 0 0 1 86.70 72.17" fill="none" stroke="#F18514" stroke-width="1.9861111111111112" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="FieldSense" x="100.9" y="78.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="800" fill="#99C3F0">FieldSense</text>
+<text id="AI" x="242.3" y="78.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="800" fill="#F18514">AI</text>
+</g>
+<text id="for-Alpha-Asset-Managers" x="66.0" y="104.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#9396AA">for Alpha Asset Managers</text>
+<rect x="720.0" y="310.0" width="480.0" height="420.0" rx="28" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
+<text id="Welcome-back" x="768.0" y="380.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="700" fill="#CBCCE7">Welcome back</text>
+<text id="Sign-in-to-follow-your-advis" x="768.0" y="408.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#9396AA">Sign in to follow your advisers' field work.</text>
+<text id="Email-or-username" x="768.0" y="440.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Email or username</text>
+<rect x="768.0" y="450.0" width="384.0" height="46.0" rx="12" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
+<text id="agnes-nabwire" x="786.0" y="479.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#CBCCE7">agnes.nabwire</text>
+<text id="Password" x="768.0" y="526.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Password</text>
+<rect x="768.0" y="536.0" width="384.0" height="46.0" rx="12" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
+<text id="layer" x="786.0" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#CBCCE7">••••••••••••</text>
+<g id="button-Sign-in">
+<rect x="768.0" y="630.0" width="384.0" height="48.0" rx="8" fill="#2F6DB8"/>
+<text id="Sign-in" x="936.7" y="659.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">Sign in</text>
+</g>
+<text id="Advisers-in-the-field-Open" x="813.0" y="770.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#99C3F0">Advisers in the field? Open the Android app →</text>
+<text id="FieldSense-AI-by-Nexa-AI-s" x="857.9" y="1052.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">FieldSense AI by Nexa AI · sample data</text>
+</svg>

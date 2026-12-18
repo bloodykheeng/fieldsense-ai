@@ -18,17 +18,17 @@
 <text id="EN" x="162.5" y="104.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="27.200000000000003" font-weight="600" fill="#138351">EN</text>
 </g>
 <text id="Esther-Namata" x="118.0" y="148.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1B1C3A">Esther Namata</text>
-<text id="Investment-adviser-Kampala" x="68.3" y="168.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7D8099">Investment adviser · Kampala Road team</text>
+<text id="Investment-Adviser-Kampala" x="67.5" y="168.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7D8099">Investment Adviser · Kampala Road team</text>
 <text id="December-2026" x="16.0" y="196.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B1C3A">December 2026</text>
 <rect x="16.0" y="208.0" width="104.0" height="66.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
 <text id="21" x="30.0" y="238.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#1B1C3A">21</text>
 <text id="Meetings" x="30.0" y="258.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7D8099">Meetings</text>
 <rect x="128.0" y="208.0" width="104.0" height="66.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
-<text id="6" x="142.0" y="238.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#1B1C3A">6</text>
-<text id="Accounts" x="142.0" y="258.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7D8099">Accounts</text>
+<text id="17" x="142.0" y="238.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#1B1C3A">17</text>
+<text id="Clients" x="142.0" y="258.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7D8099">Clients</text>
 <rect x="240.0" y="208.0" width="104.0" height="66.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
-<text id="1-9M" x="254.0" y="238.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#1B1C3A">1.9M</text>
-<text id="Commission" x="254.0" y="258.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7D8099">Commission</text>
+<text id="6" x="254.0" y="238.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#1B1C3A">6</text>
+<text id="Accounts" x="254.0" y="258.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7D8099">Accounts</text>
 <text id="Where-you-work" x="16.0" y="304.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B1C3A">Where you work</text>
 <rect x="16.0" y="316.0" width="328.0" height="122.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
 <text id="Team" x="30.0" y="344.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Team</text>
@@ -58,14 +58,14 @@
 </g>
 <text id="Home" x="39.3" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8DA6">Home</text>
 </g>
-<g id="tab-Investors">
+<g id="tab-Clients">
 <g id="icon-user" transform="translate(127.0 729.0) scale(0.9167)">
 <path d="M12 3a5 5 0 1 0 0 10 5 5 0 1 0 0-10z" fill="none" stroke="#9A9CB0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M20 21a8 8 0 0 0-16 0" fill="none" stroke="#9A9CB0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Investors" x="116.2" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8DA6">Investors</text>
+<text id="Clients-2" x="121.7" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8DA6">Clients</text>
 </g>
-<g id="tab-Applications">
+<g id="tab-Accounts">
 <g id="icon-file" transform="translate(211.0 729.0) scale(0.9167)">
 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="none" stroke="#9A9CB0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M14 2v6h6" fill="none" stroke="#9A9CB0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
@@ -73,7 +73,7 @@
 <path d="M16 17H8" fill="none" stroke="#9A9CB0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M10 9H8" fill="none" stroke="#9A9CB0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Applications" x="192.1" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8DA6">Applications</text>
+<text id="Accounts-2" x="199.7" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8DA6">Accounts</text>
 </g>
 <g id="tab-Me">
 <rect id="indicator" x="282.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E6EDF4"/>

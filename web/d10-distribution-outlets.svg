@@ -190,12 +190,13 @@
 </g>
 <text id="page-title" x="296.0" y="126.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#1B1C3A">Outlets</text>
 <text id="page-subtitle" x="296.0" y="152.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#7D8099">Demo Distributors Ltd · every visit verified by GPS · sample data</text>
-<text id="Sector" x="1601.7" y="127.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7D8099">Sector</text>
-<rect id="sector-switch" x="1649.6" y="106.0" width="238.4" height="34.0" rx="17" fill="#FFFFFE" filter="url(#soft)"/>
-<text id="Lending" x="1667.6" y="127.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Lending</text>
-<rect id="sector-Distribution" x="1729.0" y="110.0" width="98.1" height="26.0" rx="13" fill="#044994"/>
-<text id="Distribution" x="1743.0" y="127.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Distribution</text>
-<text id="NGO" x="1841.1" y="127.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">NGO</text>
+<text id="Sector" x="1502.3" y="127.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7D8099">Sector</text>
+<rect id="sector-switch" x="1550.2" y="106.0" width="337.8" height="34.0" rx="17" fill="#FFFFFE" filter="url(#soft)"/>
+<text id="Lending" x="1568.2" y="127.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Lending</text>
+<rect id="sector-Distribution" x="1629.7" y="110.0" width="98.1" height="26.0" rx="13" fill="#044994"/>
+<text id="Distribution" x="1643.7" y="127.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Distribution</text>
+<text id="NGO" x="1741.7" y="127.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">NGO</text>
+<text id="Investments" x="1798.6" y="127.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Investments</text>
 <rect id="table-card" x="296.0" y="180.0" width="1592.0" height="876.0" rx="12" fill="#FFFFFE" filter="url(#soft)"/>
 <rect id="table-head" x="297.0" y="196.0" width="1590.0" height="34.0" fill="#F7F8FB"/>
 <text id="OUTLET" x="320.0" y="218.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7D8099" letter-spacing="0.6">OUTLET</text>

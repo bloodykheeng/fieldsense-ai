@@ -191,12 +191,14 @@
 </g>
 <g id="demo-sector-switch">
 <text id="DEMO-SECTOR" x="915.9" y="940.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#AAACC0" letter-spacing="0.8">DEMO · SECTOR</text>
-<rect x="720.0" y="952.0" width="154.7" height="36.0" rx="18" fill="#2F6DB8"/>
-<text id="Lending" x="773.6" y="975.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Lending</text>
-<rect x="882.7" y="952.0" width="154.7" height="36.0" rx="18" fill="#1D1E27" filter="url(#soft)"/>
-<text id="Distribution" x="925.0" y="975.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Distribution</text>
-<rect x="1045.3" y="952.0" width="154.7" height="36.0" rx="18" fill="#1D1E27" filter="url(#soft)"/>
-<text id="NGO" x="1108.2" y="975.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">NGO</text>
+<rect x="720.0" y="952.0" width="114.0" height="36.0" rx="18" fill="#2F6DB8"/>
+<text id="Lending" x="753.3" y="975.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Lending</text>
+<rect x="842.0" y="952.0" width="114.0" height="36.0" rx="18" fill="#1D1E27" filter="url(#soft)"/>
+<text id="Distribution" x="864.0" y="975.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Distribution</text>
+<rect x="964.0" y="952.0" width="114.0" height="36.0" rx="18" fill="#1D1E27" filter="url(#soft)"/>
+<text id="NGO" x="1006.6" y="975.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">NGO</text>
+<rect x="1086.0" y="952.0" width="114.0" height="36.0" rx="18" fill="#1D1E27" filter="url(#soft)"/>
+<text id="Investments" x="1107.3" y="975.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Investments</text>
 </g>
 <text id="FieldSense-AI-by-Nexa-AI-c" x="706.8" y="1052.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">FieldSense AI by Nexa AI · client data protected under the Data Protection and Privacy Act, 2019</text>
 </svg>

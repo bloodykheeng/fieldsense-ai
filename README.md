@@ -13,9 +13,10 @@ managers, built on the architecture of the Letshego Field Sales system (internal
   Locations, users, reports, targets, plans and the field map are shared by every sector (`CORE_KEYS`). Sector switches
   also sit inside the mockup: both sign-in screens, each sector's web pages and the phone's Me. Light and dark mode, clickable hotspots. The viewer's
   **Sector** selector (Lending, Distribution, NGO) keeps the arrows, the list and the Web / App buttons in one sector.
-- **Alpha edition** (18 Dec 2026): `alpha.html` shows only the Investments industry (screens i01 to i11: the
-  distribution overview, advisers, investors, applications; the adviser's home, an investor, the investment
-  application, contacts, applications and Me), opened on its overview, with no sector selector. Built by `build.py`
+- **Alpha edition** (18 Dec 2026): `alpha.html` shows only the Investments industry (13 screens, i00 to i11: its
+  own web and phone sign-ins, the business development overview, advisers, clients, accounts; the adviser's home, a
+  client with their accounts, recording an application (Alpha's application ID, then the account number), the
+  clients and accounts tabs, Me and the investment calculator), opened on its sign-in, with no sector selector. Built by `build.py`
   from the same screens (`write_alpha`); `noindex`. The general prototype lists Investments in its selector too.
 - **Data is sample data.** Names, figures and places are illustrative. The worked example is a lender (the Letshego
   flow: prospect, lead, KYC, loan application, approval, disbursement); other sectors follow (see `docs/`).
