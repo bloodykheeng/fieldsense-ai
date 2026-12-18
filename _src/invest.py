@@ -538,21 +538,45 @@ def phone_login(general=True):
     s.text(MW / 2 + 12, y, "Use your fingerprint next time", 13.5, 600, BRAND, anchor="middle")
     if general:
         with s.g("demo"):
-            s.text(MW / 2, 684, "DEMO · PICK AN INDUSTRY", 11.5, 700, FAINT, anchor="middle", spacing=0.8)
+            s.text(MW / 2, 690, "DEMO · PICK AN INDUSTRY", 11.5, 700, FAINT, anchor="middle", spacing=0.8)
             w = (MW - 2 * PAD - 18) / 4
-            for i, (nm, tgt) in enumerate([("Lending", "m03"), ("Distribution", "d02"), ("NGO", "n02"),
+            for i, (nm, tgt) in enumerate([("Lending", "m02c"), ("Distribution", "d02"), ("NGO", "n02"),
                                            ("Investments", "i02")]):
                 x = PAD + i * (w + 6)
-                s.rect(x, 696, w, 34, fill=tint(BRAND, 0.07), rx=17, stroke=tint(BRAND, 0.35), shadow=False)
-                s.text(x + w / 2, 718, nm, 11.5, 600, BRAND, anchor="middle")
-                s.link(x, 696, w, 34, tgt)
-            lx = s.text(PAD, 760, "Lending as:", 12.5, 400, MUTED) + PAD + 8
-            for nm, tgt in [("Sales Agent", "m03"), ("Relationship Officer", "m20")]:
-                w2 = s.text(lx, 760, nm, 12.5, 600, BRAND)
-                s.link(lx - 4, 742, w2 + 8, 26, tgt)
-                lx += w2 + 16
+                s.rect(x, 704, w, 34, fill=tint(BRAND, 0.07), rx=17, stroke=tint(BRAND, 0.35), shadow=False)
+                s.text(x + w / 2, 726, nm, 11.5, 600, BRAND, anchor="middle")
+                s.link(x, 704, w, 34, tgt)
     else:
         s.text(MW / 2, 710, "For " + ORG + "' " + ROLE_FIELD + "s", 13, 400, MUTED, anchor="middle")
+    gesture(s)
+    return s
+
+
+def m02c_lending_role():
+    """Lending is the one industry with two app roles. In the real app the account decides the role; the demo asks
+    here, after Lending is picked, so the sign-in itself only asks which industry (18 Dec 2026)."""
+    s = phone("M2c Lending: sign in as", bg=BG, time="08:02")
+    app_bar(s, "Lending", back="m02", sub="Demo · who are you in the field?")
+    s.text(PAD, 120, "Sign in as", 22, 800, INK)
+    s.para(PAD, 146, "Lending has two roles on the app. In real use your account decides; here you choose.",
+           MW - 2 * PAD, 13.5, 400, MUTED, lh=20)
+    y = 200
+    for ini, nm, role, what, col, tgt in [
+            ("SN", "Sarah Namuli", "Sales Agent", "Finds prospects on her routes and turns them into leads", BRAND,
+             "m03"),
+            ("JB", "Joel Byaruhanga", "Relationship Officer", "Visits leads, completes KYC, takes loan applications",
+             TEAL, "m20")]:
+        s.rect(PAD, y, MW - 2 * PAD, 132, fill=CARD, rx=18, stroke=LINE)
+        avatar(s, PAD + 36, y + 42, 22, ini, col)
+        s.text(PAD + 70, y + 38, role, 16.5, 700, INK)
+        s.text(PAD + 70, y + 58, nm, 13, 400, MUTED)
+        s.icon("chevright", MW - PAD - 34, y + 30, 20, MUTED, 2)
+        s.para(PAD + 18, y + 94, what, MW - 2 * PAD - 36, 13.5, 400, INK2, lh=19, max_lines=2)
+        s.link(PAD, y, MW - 2 * PAD, 132, tgt)
+        y += 148
+    s.text(MW / 2, y + 20, "Investments, Distribution and NGO have one app role each:", 12.5, 400, MUTED,
+           anchor="middle")
+    s.text(MW / 2, y + 40, "they go straight in.", 12.5, 400, MUTED, anchor="middle")
     gesture(s)
     return s
 
@@ -1997,6 +2021,6 @@ WEB_SCREENS = [i00_sign_in, i01_overview, i20_field_map, i40_reports, i40b_repor
                i42_export, i21_pipeline, i21b_pipeline_place, i30_add_client, i19_john, i35_edit_john, i31_make_lead,
                i22_sarah, i34_edit_sarah, i32_account_number, i24_paul, i36_edit_paul, i33_another_account,
                i23_accounts, i27_users, i27b_add_user, i28_roles, i26_locations, i26b_add_place, i29_audit]
-MOBILE_SCREENS = [i00b_sign_in, i02_home, i05_clients, i09_add_prospect, i14_prospect, i04_make_lead, i03_record,
+MOBILE_SCREENS = [m02c_lending_role, i00b_sign_in, i02_home, i05_clients, i09_add_prospect, i14_prospect, i04_make_lead, i03_record,
                   i10_account_number, i17_edit_client, i15_investor, i16_another_account, i11_calendar,
                   i12_appointment, i07_me, i08_calculator]
