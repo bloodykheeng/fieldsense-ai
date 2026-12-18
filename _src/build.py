@@ -108,7 +108,7 @@ const SCREENS = __DATA__;
 const AUTO = { m01: ['m02', 1800] };  // splash moves on by itself
 let order = [];
 // The sector switch: the arrows, the screen list and the Web / App buttons stay inside one sector.
-const START = { lending: ['w00', 'm01'], distribution: ['d01', 'd02'], ngo: ['n01', 'n02'], investments: ['i00', 'i00b'] };
+const START = { lending: ['w00', 'm01'], distribution: ['d01', 'd02'], ngo: ['n01', 'n02'], investments: ['i01', 'i02'] };
 let sector = null;
 function setSector(sec) {
   if (sec === sector) return;
@@ -227,9 +227,14 @@ def write_prototype(built):
     data = [{"key": key, "title": title, "src": f"{folder}/{name}.svg", "w": w, "h": h, "mobile": folder == "mobile",
              "sector": "core" if key in sectors.CORE_KEYS else sector_of.get(key[0], "lending"), "links": links}
             for folder, name, w, h, path, key, title, links in built]
+    # One sign-in per platform in the full prototype (18 Dec 2026): w00 and m02 carry the industry chips, and every
+    # industry signs out to them. Alpha's own sign-ins (i00, i00b, no chips) appear only in alpha.html.
+    alpha_only = {"i00": "w00", "i00b": "m02"}
+    proto = [dict(d, links=[[*l[:4], alpha_only.get(l[4], l[4])] for l in d["links"]])
+             for d in data if d["key"] not in alpha_only]
     with open(os.path.join(OUT, "prototype.html"), "w", encoding="utf-8") as f:
-        f.write(PROTO.replace("__DATA__", json.dumps(data)))
-    print("prototype.html", sum(len(d["links"]) for d in data), "hotspots")
+        f.write(PROTO.replace("__DATA__", json.dumps(proto)))
+    print("prototype.html", sum(len(d["links"]) for d in proto), "hotspots")
     write_alpha([d for d in data if d["sector"] == "investments"])
 
 
@@ -248,7 +253,8 @@ def write_alpha(data):
          "go(location.hash.slice(1) || (innerWidth <= 760 ? 'i00b' : 'i00'), false);"),
         ("if (!byKey[key]) key = order[0] || 'w00';", "if (!byKey[key]) key = order[0] || 'i00';"),
         ("setSector(sec === 'core' ? (sector || 'lending') : sec);", "setSector(sec === 'core' ? (sector || 'investments') : sec);"),
-        ("Agent<span class=\"long\"> app (Android)</span>", "Adviser<span class=\"long\"> app (Android)</span>"),
+        ("Agent<span class=\"long\"> app (Android)</span>", "Advisor<span class=\"long\"> app (Android)</span>"),
+        ("investments: ['i01', 'i02'] };", "investments: ['i00', 'i00b'] };"),
     ]
     for a, b in reps:
         assert a in page, a

@@ -496,14 +496,13 @@ def web_login(general=True):
         s.text(fx + 28, 806, "Protected by two-step verification", 14.5, 400, MUTED)
     if general:
         with s.g("demo industry"):
-            s.text(fx, 876, "DEMO · INDUSTRY", 12, 700, FAINT, spacing=0.8)
+            s.text(fx, 876, "DEMO · PICK AN INDUSTRY TO SIGN IN TO", 12, 700, FAINT, spacing=0.8)
             x = fx
             for i, (nm, tgt) in enumerate([("Lending", "w01"), ("Distribution", "d01"), ("NGO", "n01"),
                                            ("Investments", "i01")]):
                 w = tw(nm, 14.5, 600) + 36
-                s.rect(x, 892, w, 40, fill=BRAND if i == 0 else CARD, rx=20, stroke=None if i == 0 else LINE,
-                       shadow=False)
-                s.text(x + w / 2, 917, nm, 14.5, 600, "#FFFFFF" if i == 0 else INK2, anchor="middle")
+                s.rect(x, 892, w, 40, fill=tint(BRAND, 0.07), rx=20, stroke=tint(BRAND, 0.35), shadow=False)
+                s.text(x + w / 2, 917, nm, 14.5, 600, BRAND, anchor="middle")
                 s.link(x, 892, w, 40, tgt)
                 x += w + 10
         s.text(fx, 986, "In the field? Open the Android app →", 15.5, 600, BRAND)
@@ -539,25 +538,19 @@ def phone_login(general=True):
     s.text(MW / 2 + 12, y, "Use your fingerprint next time", 13.5, 600, BRAND, anchor="middle")
     if general:
         with s.g("demo"):
-            y = 676
-            s.text(MW / 2, y, "DEMO · SIGN IN AS", 11.5, 700, FAINT, anchor="middle", spacing=0.8)
-            bw = (MW - 2 * PAD - 10) / 2
-            for i, (ini, nm, role, tgt) in enumerate([("SN", "Sarah Namuli", "Sales Agent", "m03"),
-                                                      ("JB", "Joel Byaruhanga", "Relationship Officer", "m20")]):
-                x = PAD + i * (bw + 10)
-                s.rect(x, y + 10, bw, 48, fill=CARD, rx=14, stroke=LINE)
-                avatar(s, x + 22, y + 34, 15, ini, BRAND if i == 0 else TEAL)
-                s.text(x + 44, y + 31, nm, 12.5, 700, INK, maxw=bw - 50)
-                s.text(x + 44, y + 48, role, 11, 400, MUTED, maxw=bw - 50)
-                s.link(x, y + 10, bw, 48, tgt)
+            s.text(MW / 2, 684, "DEMO · PICK AN INDUSTRY", 11.5, 700, FAINT, anchor="middle", spacing=0.8)
             w = (MW - 2 * PAD - 18) / 4
             for i, (nm, tgt) in enumerate([("Lending", "m03"), ("Distribution", "d02"), ("NGO", "n02"),
                                            ("Investments", "i02")]):
                 x = PAD + i * (w + 6)
-                s.rect(x, 746, w, 32, fill=BRAND if i == 0 else CARD, rx=16, stroke=None if i == 0 else LINE,
-                       shadow=False)
-                s.text(x + w / 2, 767, nm, 11.5, 600, "#FFFFFF" if i == 0 else INK2, anchor="middle")
-                s.link(x, 746, w, 32, tgt)
+                s.rect(x, 696, w, 34, fill=tint(BRAND, 0.07), rx=17, stroke=tint(BRAND, 0.35), shadow=False)
+                s.text(x + w / 2, 718, nm, 11.5, 600, BRAND, anchor="middle")
+                s.link(x, 696, w, 34, tgt)
+            lx = s.text(PAD, 760, "Lending as:", 12.5, 400, MUTED) + PAD + 8
+            for nm, tgt in [("Sales Agent", "m03"), ("Relationship Officer", "m20")]:
+                w2 = s.text(lx, 760, nm, 12.5, 600, BRAND)
+                s.link(lx - 4, 742, w2 + 8, 26, tgt)
+                lx += w2 + 16
     else:
         s.text(MW / 2, 710, "For " + ORG + "' " + ROLE_FIELD + "s", 13, 400, MUTED, anchor="middle")
     gesture(s)

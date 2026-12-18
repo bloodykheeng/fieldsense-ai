@@ -150,15 +150,15 @@
 <text id="Protected-by-two-step-verifi" x="1228.0" y="806.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#9396AA">Protected by two-step verification</text>
 </g>
 <g id="demo-industry">
-<text id="DEMO-INDUSTRY" x="1200.0" y="876.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#AAACC0" letter-spacing="0.8">DEMO · INDUSTRY</text>
-<rect x="1200.0" y="892.0" width="89.0" height="40.0" rx="20" fill="#2F6DB8"/>
-<text id="Lending" x="1218.0" y="917.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#FFFFFF">Lending</text>
-<rect x="1299.0" y="892.0" width="114.2" height="40.0" rx="20" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
-<text id="Distribution" x="1317.0" y="917.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#B0B1C7">Distribution</text>
-<rect x="1423.2" y="892.0" width="68.2" height="40.0" rx="20" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
-<text id="NGO" x="1441.2" y="917.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#B0B1C7">NGO</text>
-<rect x="1501.4" y="892.0" width="115.6" height="40.0" rx="20" fill="#1D1E27" stroke="#282932" stroke-width="1"/>
-<text id="Investments" x="1519.4" y="917.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#B0B1C7">Investments</text>
+<text id="DEMO-PICK-AN-INDUSTRY-TO-S" x="1200.0" y="876.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#AAACC0" letter-spacing="0.8">DEMO · PICK AN INDUSTRY TO SIGN IN TO</text>
+<rect x="1200.0" y="892.0" width="89.0" height="40.0" rx="20" fill="#1D242C" stroke="#A7BFDA" stroke-width="1"/>
+<text id="Lending" x="1218.0" y="917.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#99C3F0">Lending</text>
+<rect x="1299.0" y="892.0" width="114.2" height="40.0" rx="20" fill="#1D242C" stroke="#A7BFDA" stroke-width="1"/>
+<text id="Distribution" x="1317.0" y="917.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#99C3F0">Distribution</text>
+<rect x="1423.2" y="892.0" width="68.2" height="40.0" rx="20" fill="#1D242C" stroke="#A7BFDA" stroke-width="1"/>
+<text id="NGO" x="1441.2" y="917.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#99C3F0">NGO</text>
+<rect x="1501.4" y="892.0" width="115.6" height="40.0" rx="20" fill="#1D242C" stroke="#A7BFDA" stroke-width="1"/>
+<text id="Investments" x="1519.4" y="917.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#99C3F0">Investments</text>
 </g>
 <text id="In-the-field-Open-the-Andro" x="1200.0" y="986.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#99C3F0">In the field? Open the Android app →</text>
 <text id="FieldSense-AI-by-Nexa-AI-s" x="1369.4" y="1044.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#AAACC0">FieldSense AI by Nexa AI · sample data</text>
