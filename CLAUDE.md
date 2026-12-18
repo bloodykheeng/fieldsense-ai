@@ -8,8 +8,14 @@
 - **SalesCore is now FieldSense AI** (the client partner's request). Renamed in place: this repo (GitHub `bloodykheeng/fieldsense-ai`), its history and its Vercel project
   (`fieldsense-ai`, live at https://fieldsense-ai.vercel.app; the old `sales-core-field-force.vercel.app` still
   serves the same site). Local folders: `D:\coding\new wave\fieldsense ai\fieldsense-ai`. Older docs keep the old name where they record history.
-- **The Alpha edition**: `alpha.html`, the Investments industry only (`_src/invest.py`: Financial Advisors, Prospect → Lead → Investor,
-  appointments, the field map; it also draws the sign-in every edition uses), for an investment fund manager. Decisions: [docs/decisions.md](docs/decisions.md) (18 Dec rows).
+- **The Alpha edition**: `alpha.html`, the Investments industry only (`_src/invest.py`, 41 screens), for an investment
+  fund manager. Two roles (Admin, Financial Advisor); the **client pipeline** Prospect → Lead (Alpha's application number)
+  → Investor (account number); **additional accounts**; appointments; field map; reports with stage and place filters.
+  **Read [docs/lessons-alpha-edition.md](docs/lessons-alpha-edition.md) before any new edition**, then the 18 Dec rows of
+  [docs/decisions.md](docs/decisions.md).
+- **One sign-in per platform** (`web_login` / `phone_login` in `_src/invest.py`, drawn for `w00` and `m02`): the industry
+  chips live there and every industry signs out to it. Lending's two app roles are chosen on `m02c`. Alpha's own
+  sign-ins (`i00`, `i00b`) exist only in `alpha.html` (`write_prototype` in `build.py`).
 - **This repo is public.** Working notes with names (the client's WhatsApp requests, meeting walkthroughs,
   screenshots, the Alpha brainstorm and the requests log) live **outside** it, next to it: `..\notes\` (start with
   `requests.md` and `2026-12-18-alpha-demo-brainstorm.md`) and `..\walk through\`. Read them before working on a
@@ -43,6 +49,10 @@ python check_text.py         # text past the screen edge, out of its box, or int
 - A filtered build does not rewrite `prototype.html`: **always run the full build before committing**.
 - **Look at what you changed**: render the PNG and read it before saying a screen is done.
 - **The text check must say "no problems"** before a commit (the user saw words overflowing, 1 Dec 2026).
+- **Every link must resolve and every screen must be reachable**: run the link checker in
+  [docs/lessons-alpha-edition.md](docs/lessons-alpha-edition.md) (and the coding notes) before pushing. Every button opens a
+  screen; a dialog clears its page's hotspots.
+- **Render light and dark** of what changed (`web-dark/`, `mobile-dark/`) and look at both.
 
 ## Rules
 
